@@ -66,6 +66,8 @@ class Reply:
     prompt: list
     span: tuple | None
     depth: int
+    diagnostics: bool = False
+    tag: str = ""
     tokens: list = field(default_factory=list)
     eos_probability: list = field(default_factory=list)
     finish: str = "running"
@@ -76,6 +78,8 @@ class Reply:
         self.source = None
         self.key = f"{self.case['prefix']}:{self.arm}"
         self.resume_length = 0
+        self.traces = []
+        self.last_layer_stats = []
 
     def add(self, token, probability, eos):
         self.eos_probability.append(probability)
@@ -91,22 +95,37 @@ class Reply:
 
     def results(self, tokenizer, limits):
         slices = answer_slices(tokenizer, self.tokens, self.eos_probability, self.finish, self.case["quote"], limits)
-        return {"case": self.case["prefix"], "arm": self.arm, "token_ids": self.tokens,
+        result = {"case": self.case["prefix"], "arm": self.arm + self.tag, "token_ids": self.tokens,
                 "answer": tokenizer.decode(self.tokens), "finish": self.finish,
                 "eos_probability": self.eos_probability, "first_seconds_from_run": self.first_seconds,
                 "attested_prefix_tokens": self.resume_length, "slices": slices}
+        if self.tag:
+            result["source_arm"] = self.arm
+        if self.diagnostics:
+            result["decoder_diagnostics"] = self.traces
+        return result
 
 
-def score_head(norm, head, hidden, eos):
+def score_head(norm, head, hidden, eos, reply, position):
     logits = head(norm(hidden[:, -1]))[0].astype(mx.float32)
     token = int(mx.argmax(logits).item())
     p = mx.exp(mx.logsumexp(logits[eos]) - mx.logsumexp(logits)).item()
     if not math.isfinite(p):
         raise RuntimeError("Nonfinite EOS probability")
+    if reply.diagnostics:
+        lprob = logits - mx.logsumexp(logits)
+        entropy = -mx.sum(mx.exp(lprob)*lprob).item()
+        stats = reply.last_layer_stats[position]
+        reply.traces.append({"entropy_nats":entropy,"final_hidden_rms":rms_scalar(hidden[:, -1]),**stats})
     return token, p
 
 
-def advance(replies, segments, reader, guard, arms, modules, label, prefill=False, trial=False, spool=None):
+def rms_scalar(hidden):
+    return mx.sqrt(mx.mean(hidden.astype(mx.float32)**2)).item()
+
+
+def advance(replies, segments, reader, guard, arms, modules, label, prefill=False, trial=False, spool=None,
+            lora_config=LORA):
     rewind_states = [[] for _ in replies]
     depth = replies[0].depth
     with staged_layers(range(depth), reader, prefetched=True) as staged:
@@ -114,7 +133,7 @@ def advance(replies, segments, reader, guard, arms, modules, label, prefill=Fals
             layer = raw.block(index)
             last = index == depth - 1
             if last and "lora" in arms:
-                layer = attach(layer, LORA)
+                layer = attach(layer, lora_config)
                 base = tree_unflatten(snapshot(layer))
             transformed = []
             for slot, (reply, sequence) in enumerate(zip(replies, segments, strict=True)):
@@ -122,7 +141,10 @@ def advance(replies, segments, reader, guard, arms, modules, label, prefill=Fals
                     layer.update(arms["lora"] if reply.arm == "lora" else base)
                 cache = reply.caches[index]
                 outputs, rollback = [], []
+                if last and reply.diagnostics:
+                    reply.last_layer_stats = []
                 for i, hidden in enumerate(sequence):
+                    entry = hidden[:, -1] if last and reply.diagnostics else None
                     if last and reply.arm == "cross":
                         module = modules[reply.arm]
                         first = 0
@@ -132,6 +154,10 @@ def advance(replies, segments, reader, guard, arms, modules, label, prefill=Fals
                         hidden = module.read(hidden, reply.source, first)
                     elif last and reply.arm in modules:
                         hidden = modules[reply.arm](hidden)
+                    if entry is not None:
+                        update = hidden[:, -1].astype(mx.float32)-entry.astype(mx.float32)
+                        reply.last_layer_stats.append({"pre_adapter_hidden_rms":rms_scalar(entry),
+                                                       "adapter_delta_rms":rms_scalar(update) if reply.arm in modules else None})
                     activation = step(layer, hidden, cache)
                     mx.eval(activation, cache.state)
                     outputs.append(activation)
@@ -160,7 +186,7 @@ def previous_history(path, checkpoint, holdout):
     shards = verified.get("resolved_shards",verified.get("shards"))
     if shards is not None and shards != checkpoint.file_paths:
         raise ValueError("Resolved target shards changed")
-    return {(r["case"], r["arm"]): r["token_ids"] for r in prior["responses"]}
+    return {(r["case"], r.get("source_arm",r["arm"])): r["token_ids"] for r in prior["responses"]}
 
 
 
@@ -180,6 +206,8 @@ def run(args):
         raise FileExistsError(args.output)
     if (args.draft or args.lookup) and len(args.arms) > 2:
         raise ValueError("Speculative snapshots are limited to two target streams per experiment")
+    if args.diagnostics and (args.draft or args.lookup):
+        raise ValueError("Use ordinary greedy decoding for per-position diagnostics")
     begun = monotonic()
     with ExitStack() as stack:
         checkpoint = open_checkpoint(args.model)
@@ -190,6 +218,7 @@ def run(args):
         tokenizer = load_tokenizer(checkpoint.root, {"trust_remote_code": False})
         eos = mx.array(sorted(tokenizer.eos_token_ids))
         variants, neural = load_arms(checkpoint, args.adapter, args.arms)
+        lora_config = json.loads((args.adapter/"result.json").read_text())["recipe"].get("lora", LORA)
         held = json.loads(args.holdout.read_text())["cases"]
         case, = [c for c in held if c["prefix"] == args.case]
         if args.verdict_first:
@@ -203,8 +232,9 @@ def run(args):
                     or (args.verdict_first and matched is None)):
                 raise ValueError("Cannot reuse a generation prefix with a different rendered prompt")
         span = source_span(tokenizer, case, prompt) if "cross" in neural else None
-        reader = StageReader(checkpoint, args.adapter / "inference-cache", args.cache_mib)
-        replies = [Reply(case, name, prompt, span, checkpoint.args.num_hidden_layers) for name in args.arms]
+        reader = StageReader(checkpoint, args.cache or args.adapter / "inference-cache", args.cache_mib)
+        replies = [Reply(case, name, prompt, span, checkpoint.args.num_hidden_layers,args.diagnostics,args.arm_tag)
+                   for name in args.arms]
         draft = Draft(args.draft, checkpoint.root / "tokenizer.json") if args.draft else None
         if draft:
             stack.callback(draft.close)
@@ -220,10 +250,10 @@ def run(args):
             size = len(prompt)
             inputs.append([embedded[:, :size], *(embedded[:, i:i+1] for i in range(size, embedded.shape[1]))])
             traced.append(history)
-        hidden, _ = advance(replies, inputs, reader, guard, variants, neural, "prefill", prefill=True)
+        hidden, _ = advance(replies, inputs, reader, guard, variants, neural, "prefill", prefill=True,lora_config=lora_config)
         for reply, path, history in zip(replies, hidden, traced, strict=True):
             for i, tensor in enumerate(path):
-                token, p = score_head(norm, head, tensor, eos)
+                token, p = score_head(norm, head, tensor, eos,reply,i)
                 if history and token != history[i]:
                     raise RuntimeError(f"{reply.key} prefix diverged at {i+1}: {token} != {history[i]}")
                 reply.add(token, p, tokenizer.eos_token_ids)
@@ -276,12 +306,12 @@ def run(args):
                 if spool:
                     iteration.callback(spool.close)
                 chunk, recover = advance(active, segment, reader, guard, variants, neural, "target",
-                                         trial=any(proposals), spool=spool)
+                                         trial=any(proposals), spool=spool,lora_config=lora_config)
                 totals["target_passes"] += 1
                 for reply, candidate, states, tensors in zip(active, proposals, recover, chunk, strict=True):
                     accepted = consumed = 0
                     for pos, tensor in enumerate(tensors):
-                        picked, probability = score_head(norm, head, tensor, eos)
+                        picked, probability = score_head(norm, head, tensor, eos,reply,pos)
                         reply.add(picked, probability, tokenizer.eos_token_ids)
                         totals["continued_tokens"] += 1
                         consumed += 1
@@ -320,6 +350,9 @@ if __name__ == "__main__":
     cli.add_argument("--case", required=True)
     cli.add_argument("--arms", nargs="+", required=True, choices=("base", "reasoning", "lora", "recurrent", "cross", "additive"))
     cli.add_argument("--prefix", type=Path)
+    cli.add_argument("--cache",type=Path)
+    cli.add_argument("--arm-tag",default="")
+    cli.add_argument("--diagnostics",action="store_true")
     cli.add_argument("--verdict-first", action="store_true")
     proposer = cli.add_mutually_exclusive_group()
     proposer.add_argument("--draft", type=Path)

@@ -5,15 +5,6 @@ import json
 from pathlib import Path
 import re
 
-import mlx.core as mx
-
-from model.evidence_v3 import EvidenceHead
-from model.evidence_v4 import encoded
-from model.stream27 import load_tokenizer, open_checkpoint, step
-from model.stream_engine import ActivationStore, HostBudget, atomic_json
-from model.training_v4 import prefix
-
-
 CLAIMS = re.compile(r"[^\n].*?[.!?](?=\s|$)")
 LEGAL = re.compile(r"\b(?:суд|инстанц\w+|признал\w*|заключени\w+|срок\w*|отказал\w*)\b",re.I)
 
@@ -30,6 +21,13 @@ def select_claims(answer, maximum):
 
 
 def run(args):
+    import mlx.core as mx
+    from model.evidence_v3 import EvidenceHead
+    from model.evidence_v4 import encoded
+    from model.stream27 import load_tokenizer, open_checkpoint, step
+    from model.stream_engine import ActivationStore, HostBudget, atomic_json
+    from model.training_v4 import prefix
+
     generation=json.loads(args.generation.read_text())
     if generation.get("state")!="complete":
         raise ValueError("Evidence integration requires a finished generation report")

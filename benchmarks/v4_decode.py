@@ -103,7 +103,8 @@ def load_arms(checkpoint, adapter, names):
         weights[name] = tree_unflatten(mx.load(str(path)))
         if name != "lora":
             module = (LegalSourceAttention(checkpoint.args.hidden_size) if name == "cross" else
-                      ReasoningV4(checkpoint.args.hidden_size, iterations=1 if name == "reasoning" else 2,
+                      ReasoningV4(checkpoint.args.hidden_size, width=settings["recipe"].get("recurrent_width",128),
+                                  iterations=1 if name == "reasoning" else settings["recipe"].get("recurrent_iterations",2),
                                   fixed_input=name == "additive"))
             module.update(weights[name])
             modules[name] = module

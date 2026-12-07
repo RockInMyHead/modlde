@@ -52,6 +52,8 @@ def pack(args):
     for key, answers in sorted(by_case.items()):
         source=cases[key]
         group={field:source[field] for field in ("docket","question","criteria","document","quote")}
+        if "critical" in source:
+            group["critical"]=source["critical"]
         group["answers"]={}
         order.shuffle(answers)
         for label,text in answers:
