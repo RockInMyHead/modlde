@@ -13,6 +13,7 @@ from time import monotonic
 import mlx.core as mx
 from mlx.utils import tree_unflatten
 
+from benchmarks.generation_metrics import repeated
 from model.cross_attention_v4 import LegalSourceAttention
 from model.stream27 import MIB, load_tokenizer, log, new_cache, open_checkpoint, step
 from model.stream_engine import HostBudget, StagedNativeBlock, atomic_json, fetch_native_block, staged_layers
@@ -88,12 +89,6 @@ class Stream:
         return {"case": self.case["prefix"], "arm": self.arm, "answer": answer, "token_ids": self.tokens,
                 "prompt_tokens": len(self.prompt), "first_token_seconds": self.first_token_seconds,
                 "exact_requested_quote": self.case["quote"] in answer, "finish": self.finish}
-
-
-def repeated(tokens):
-    return any(len(tokens) >= size * 3 and
-               tokens[-size:] == tokens[-size*2:-size] == tokens[-size*3:-size*2]
-               for size in range(2, 33))
 
 
 def load_arms(checkpoint, adapter, names):

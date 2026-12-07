@@ -1,0 +1,18 @@
+{
+  "repo": "mlx-community/Qwen4-35B-A3B-3bit-text",
+  "revision": "4516e87f30a760cf71d80a71b3f36fbdd866242a",
+  "files": [
+    "chat_template.jinja",
+    "config.json",
+    "model-00001-of-00005.safetensors",
+    "model-00002-of-00005.safetensors",
+    "model-00003-of-00005.safetensors",
+    "model-00004-of-00005.safetensors",
+    "model-00005-of-00005.safetensors",
+    "model.safetensors.index.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ],
+  "weight_bytes": 24324861839,
+  "verified": true
+}

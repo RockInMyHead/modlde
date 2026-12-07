@@ -1,0 +1,18 @@
+{
+  "device": "Device(gpu, 0)",
+  "hybrid_layers": 4,
+  "cases": {
+    "1": {
+      "rejected_tokens": 2,
+      "exact_output_bits": true
+    },
+    "2": {
+      "rejected_tokens": 1,
+      "exact_output_bits": true
+    },
+    "3": {
+      "rejected_tokens": 0,
+      "exact_output_bits": true
+    }
+  }
+}

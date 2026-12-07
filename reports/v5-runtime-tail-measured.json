@@ -1,0 +1,14 @@
+{
+  "case": "009e4cb2a3c1",
+  "arm": "base",
+  "attested_before": 271,
+  "tokens_in_measured_tail": 35,
+  "target_passes_in_measured_tail": 12,
+  "proposed": 27,
+  "accepted": 23,
+  "tokens_per_pass": 2.9166666666666665,
+  "decode_seconds_excluding_replay": 127.64677737501916,
+  "elapsed_including_replay": 201.87518383399583,
+  "evidence": "guard stopped this segment after the measured part; different answer segments are not an end-to-end A/B speed comparison",
+  "speculative_spill_bytes": 4156489728
+}

@@ -1,0 +1,60 @@
+{
+  "train": {
+    "s1_distinct_fragments": 440,
+    "s2_families": 500,
+    "mirrored_s3_families": 250,
+    "s5_families": 100,
+    "s5_label_counts": {
+      "SUPPORTED": 400,
+      "CONTRADICTED": 400,
+      "PARTIALLY_SUPPORTED": 400,
+      "INSUFFICIENT_EVIDENCE": 400
+    },
+    "s5_balanced_claims": 400,
+    "s5_balanced_fact_sets": 400,
+    "max_s5_label_by_relative_group_position": 0.545,
+    "max_s3_preference_by_text_only": 0.5,
+    "max_s5_label_by_claim_or_question_only": 0.25,
+    "provenance_and_literal_span_verified": 500,
+    "distinct_literal_quotes": 441
+  },
+  "dev": {
+    "s1_distinct_fragments": 50,
+    "s2_families": 64,
+    "mirrored_s3_families": 31,
+    "s5_families": 31,
+    "s5_label_counts": {
+      "SUPPORTED": 124,
+      "CONTRADICTED": 124,
+      "PARTIALLY_SUPPORTED": 124,
+      "INSUFFICIENT_EVIDENCE": 124
+    },
+    "s5_balanced_claims": 124,
+    "s5_balanced_fact_sets": 124,
+    "max_s5_label_by_relative_group_position": 0.5564516129032258,
+    "max_s3_preference_by_text_only": 0.5,
+    "max_s5_label_by_claim_or_question_only": 0.25,
+    "provenance_and_literal_span_verified": 64,
+    "distinct_literal_quotes": 62
+  },
+  "test": {
+    "s1_distinct_fragments": 56,
+    "s2_families": 64,
+    "mirrored_s3_families": 31,
+    "s5_families": 31,
+    "s5_label_counts": {
+      "CONTRADICTED": 124,
+      "PARTIALLY_SUPPORTED": 124,
+      "INSUFFICIENT_EVIDENCE": 124,
+      "SUPPORTED": 124
+    },
+    "s5_balanced_claims": 124,
+    "s5_balanced_fact_sets": 124,
+    "max_s5_label_by_relative_group_position": 0.5645161290322581,
+    "max_s3_preference_by_text_only": 0.5,
+    "max_s5_label_by_claim_or_question_only": 0.25,
+    "provenance_and_literal_span_verified": 64,
+    "distinct_literal_quotes": 64
+  },
+  "total_unique_families": 628
+}

@@ -1,0 +1,10 @@
+{
+  "case": "24c33f571d99",
+  "source_sha256": "0c5a67dde877c27b374aee924afcc5a9cce0fc7986c10c2ae2446ea8c8a7b8c3",
+  "prompt_tokens": 639,
+  "eos_token_ids": [
+    248046
+  ],
+  "tokenizer_load_without_remote_code": true,
+  "scope": "preflight only, no weight load"
+}

@@ -1,0 +1,30 @@
+{"phase": "v5_decode", "sizes": {"base": 275}, "counters": {"target_passes": 2, "proposed": 3, "accepted": 3, "continued_tokens": 4, "spill_write_bytes": 461832192, "spill_read_bytes": 0}, "seconds": 85.04}
+{"phase": "v5_decode", "sizes": {"base": 279}, "counters": {"target_passes": 3, "proposed": 6, "accepted": 6, "continued_tokens": 8, "spill_write_bytes": 923664384, "spill_read_bytes": 0}, "seconds": 95.92}
+{"phase": "v5_decode", "sizes": {"base": 283}, "counters": {"target_passes": 4, "proposed": 9, "accepted": 9, "continued_tokens": 12, "spill_write_bytes": 1385496576, "spill_read_bytes": 0}, "seconds": 106.88}
+{"phase": "v5_decode", "sizes": {"base": 287}, "counters": {"target_passes": 5, "proposed": 12, "accepted": 12, "continued_tokens": 16, "spill_write_bytes": 1847328768, "spill_read_bytes": 0}, "seconds": 117.69}
+{"phase": "v5_decode", "sizes": {"base": 289}, "counters": {"target_passes": 6, "proposed": 15, "accepted": 13, "continued_tokens": 18, "spill_write_bytes": 2309160960, "spill_read_bytes": 153944064}, "seconds": 128.55}
+{"phase": "v5_decode", "sizes": {"base": 290}, "counters": {"target_passes": 7, "proposed": 15, "accepted": 13, "continued_tokens": 19, "spill_write_bytes": 2309160960, "spill_read_bytes": 153944064}, "seconds": 138.42}
+{"phase": "v5_decode", "sizes": {"base": 291}, "counters": {"target_passes": 8, "proposed": 15, "accepted": 13, "continued_tokens": 20, "spill_write_bytes": 2309160960, "spill_read_bytes": 153944064}, "seconds": 148.22}
+{"phase": "v5_decode", "sizes": {"base": 292}, "counters": {"target_passes": 9, "proposed": 15, "accepted": 13, "continued_tokens": 21, "spill_write_bytes": 2309160960, "spill_read_bytes": 153944064}, "seconds": 158.15}
+{"phase": "v5_decode", "sizes": {"base": 294}, "counters": {"target_passes": 10, "proposed": 18, "accepted": 14, "continued_tokens": 23, "spill_write_bytes": 2770993152, "spill_read_bytes": 307888128}, "seconds": 169.14}
+{"phase": "v5_decode", "sizes": {"base": 298}, "counters": {"target_passes": 11, "proposed": 21, "accepted": 17, "continued_tokens": 27, "spill_write_bytes": 3232825344, "spill_read_bytes": 307888128}, "seconds": 179.91}
+{"phase": "v5_decode", "sizes": {"base": 302}, "counters": {"target_passes": 12, "proposed": 24, "accepted": 20, "continued_tokens": 31, "spill_write_bytes": 3694657536, "spill_read_bytes": 307888128}, "seconds": 191.0}
+{"phase": "v5_decode", "sizes": {"base": 306}, "counters": {"target_passes": 13, "proposed": 27, "accepted": 23, "continued_tokens": 35, "spill_write_bytes": 4156489728, "spill_read_bytes": 307888128}, "seconds": 201.88}
+{"phase": "guard_stop", "stage": "target_32", "pressure_level": 2, "free_percent": 44, "swap_mib": 2330.94, "swap_delta_mib": -8.0, "mlx_peak_mib": 1191.2}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 336, in <module>
+    cli.add_argument("--cache-mib", type=int, default=6144)
+    ^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 280, in run
+    with ExitStack() as iteration:
+                         ^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 153, in advance
+    guard.check(f"{label}_{index}", health=index == 0)
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream_engine.py", line 27, in check
+    result = super().check(phase, health)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream27.py", line 60, in check
+    raise RuntimeError("Experiment stopped by Studio memory guard")
+RuntimeError: Experiment stopped by Studio memory guard

@@ -1,0 +1,105 @@
+{
+  "archive": {
+    "archive_rows": 309178,
+    "structured_elements": 3889885,
+    "qualified_rule_offers": 38431
+  },
+  "detected_document_features": {
+    "transition": 117289,
+    "condition": 67068,
+    "exception": 39560,
+    "duty": 32757,
+    "ban": 16123,
+    "permission": 32773,
+    "reference": 115669,
+    "revision": 57685
+  },
+  "excluded_source_urls": 43,
+  "splits": {
+    "train": {
+      "count": 500,
+      "rules": {
+        "commencement_date": 80,
+        "commencement_publication": 70,
+        "numeric_threshold": 90,
+        "approval": 60,
+        "repeal": 70,
+        "first_reading": 80,
+        "exclusive_condition": 50
+      },
+      "act_types": {
+        "Постановление": 161,
+        "Постановление Правления": 23,
+        "Приказ": 102,
+        "Распоряжение": 69,
+        "Указ": 68,
+        "Циркулярное письмо": 14,
+        "Договор": 3,
+        "Закон": 12,
+        "Изменения и дополнения": 4,
+        "Инструкция": 6,
+        "Кодекс": 4,
+        "Конституция": 1,
+        "Основы законодательства": 1,
+        "Письмо": 3,
+        "Положение": 5,
+        "Порядок": 4,
+        "Послание": 2,
+        "Правила": 1,
+        "Решение": 2,
+        "Соглашение": 3,
+        "Тарифное соглашение": 1,
+        "Указание": 10,
+        "Выписка из приказа": 1
+      },
+      "sha256": "0216ac35d7803cd6b94a6e0578725989ee4d02e7a6377fa2ba602236f166d728"
+    },
+    "dev": {
+      "count": 62,
+      "rules": {
+        "commencement_date": 10,
+        "commencement_publication": 9,
+        "numeric_threshold": 12,
+        "approval": 8,
+        "repeal": 9,
+        "first_reading": 10,
+        "exclusive_condition": 4
+      },
+      "act_types": {
+        "Приказ": 16,
+        "Распоряжение": 10,
+        "Указ": 8,
+        "Постановление": 22,
+        "Закон": 3,
+        "Постановление Правления": 2,
+        "Циркулярное письмо": 1
+      },
+      "sha256": "a87534fc6063a07d6eca03fe1147fec3230628d25bd499f6da85bbe57b15b8bc"
+    },
+    "test": {
+      "count": 58,
+      "rules": {
+        "commencement_date": 10,
+        "commencement_publication": 9,
+        "numeric_threshold": 12,
+        "approval": 8,
+        "repeal": 9,
+        "first_reading": 10
+      },
+      "act_types": {
+        "Постановление": 24,
+        "Приказ": 10,
+        "Распоряжение": 9,
+        "Указ": 9,
+        "Закон": 3,
+        "Постановление Правления": 2,
+        "Циркулярное письмо": 1
+      },
+      "sha256": "7408bb41b07fc1c234342361719b33c5900c602fcf27aa0456a6d344f41cd9fb"
+    }
+  },
+  "gold": 0,
+  "tier": "SILVER",
+  "remarks": "Structured historical excerpt tasks. Current validity and non-local exceptions are unverified.",
+  "seconds": 502.4410041249939
+}

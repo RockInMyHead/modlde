@@ -1,0 +1,22 @@
+38654705664
+2
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   460Gi   158Gi   276Gi    37%    652k  2.9G    0%   /System/Volumes/Data
+/Users/admin/vindex-studio/updates/galina-vs-qwen4.iHe3Hr
+HTTP 404 bytes 0 sec 0.203344 bytes_per_sec 0
+2.6.0 0.32.2
+HTTP 206 bytes 8388608 sec 1.595801 bytes_per_sec 5256675
+mlx-lm 0.32.2
+hf-xet True
+ 40K	/Users/admin/vindex-legal-v5-lab/qwen4-3bit-text
+drwx------  9 admin  staff  288 Dec  8 01:15 /Users/admin/vindex-legal-v5-lab
+lrwxr-xr-x  1 admin  staff   80 Dec  6 23:19 /Users/admin/vindex-studio/venv/bin/python -> /Users/admin/vindex-studio/python/cpython-3.12-macos-aarch64-none/bin/python3.12
+/usr/bin/python3
+/usr/bin/git
+255M	/Users/admin/vindex-legal-v5-lab/qwen4-3bit-text
+2026-12-07T22:18:15Z
+6063788	/Users/admin/vindex-legal-v5-lab/qwen4-3bit-text
+/Users/admin/vindex-legal-v5-lab/qwen4-3bit-text/config.json
+/Users/admin/vindex-legal-v5-lab/qwen4-3bit-text/chat_template.jinja
+2
+{"ready": true, "model": "Виндекс-Юрист", "parameters_billion": 27, "ranks": 1, "context_tokens": 76288, "verified_dating": true, "memory_turns": 32}

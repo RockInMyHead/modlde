@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 290, in <module>
+    if __name__ == "__main__":
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 209, in run
+    for i, tensor in enumerate(path):
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 38, in send
+
+OSError: Draft worker stopped before answering

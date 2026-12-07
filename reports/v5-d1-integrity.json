@@ -1,0 +1,24 @@
+{
+  "verification": {
+    "train": {
+      "rows": 500,
+      "xml_text_and_exact_span_verified": 500,
+      "distinct_literal_quotes": 439,
+      "question_forms": 8
+    },
+    "dev": {
+      "rows": 64,
+      "xml_text_and_exact_span_verified": 64,
+      "distinct_literal_quotes": 62,
+      "question_forms": 8
+    },
+    "test": {
+      "rows": 64,
+      "xml_text_and_exact_span_verified": 64,
+      "distinct_literal_quotes": 63,
+      "question_forms": 8
+    }
+  },
+  "unique_canonical_families": 628,
+  "unique_rendered_pairs": 628
+}

@@ -1,0 +1,5 @@
+/Users/admin/vindex-studio/updates/galina-norm.QAiORB/model27-candidate
+14b65a0ee06517060a6bbd979bb1a8ff54e7b304b1a1f01d54344b88b8285e85  /Users/admin/vindex-studio/model27-current/config.json
+13b840162b4cb35c66fef7df072f7dbb4717908204364f5e5d9f9655a2758fa8  /Users/admin/vindex-studio/model27-current/model.safetensors.index.json
+9695
+{"ready": true, "model": "Виндекс-Юрист", "parameters_billion": 27, "ranks": 1, "context_tokens": 76288, "verified_dating": true, "memory_turns": 32}

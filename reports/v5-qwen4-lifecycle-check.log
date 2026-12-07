@@ -1,0 +1,2 @@
+Isolated Qwen4 controller verified a normal child exit and timeout cleanup with real processes.
+Standalone watchdog reaped its process on SIGTERM.

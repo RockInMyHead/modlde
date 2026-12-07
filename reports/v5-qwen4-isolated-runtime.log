@@ -1,0 +1,231 @@
+pip 26.3 from /Users/admin/vindex-legal-v5-lab/.venv-qwen4/lib/python3.12/site-packages/pip (python 3.12)
+Collecting mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17
+  Downloading 7b35ab57159442082a64f0a8282ea61b4940cd17
+     \ 629.0 kB 4.9 MB/s 0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+
+  × Getting requirements to build wheel did not run successfully.
+  │ exit code: 1
+  ╰─> [51 lines of output]
+      Traceback (most recent call last):
+        File "/Users/admin/vindex-legal-v5-lab/.venv-qwen4/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 406, in <module>
+          main()
+        File "/Users/admin/vindex-legal-v5-lab/.venv-qwen4/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 381, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/Users/admin/vindex-legal-v5-lab/.venv-qwen4/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 149, in get_requires_for_build_wheel
+          return hook(config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 333, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 317, in run_setup
+          exec(code, locals())  # noqa: S102 # exec is intentional here
+          ^^^^^^^^^^^^^^^^^^^^
+        File "<string>", line 1, in <module>
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools/__init__.py", line 117, in setup
+          return distutils.core.setup(**attrs)  # type: ignore[return-value]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools/_distutils/core.py", line 130, in setup
+          _setup_distribution = dist = klass(attrs)
+                                       ^^^^^^^^^^^^
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools/dist.py", line 321, in __init__
+          _Distribution.__init__(self, dist_attrs)
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools/_distutils/dist.py", line 338, in __init__
+          self.finalize_options()
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools/dist.py", line 790, in finalize_options
+          ep(self)
+        File "/Users/admin/vindex-studio/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/contextlib.py", line 81, in inner
+          return func(*args, **kwds)
+                 ^^^^^^^^^^^^^^^^^^^
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools_scm/_integration/setuptools.py", line 267, in infer_version
+          _infer_version_impl(
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools_scm/_integration/setuptools.py", line 300, in _infer_version_impl
+          result.apply(dist)
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools_scm/_integration/version_inference.py", line 199, in apply
+          data = infer_version_with_config(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/setuptools_scm/_integration/version_inference.py", line 139, in infer_version_with_config
+          _version_missing(config)
+        File "/private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-build-env-ncr57zf5/overlay/lib/python3.12/site-packages/vcs_versioning/_get_version_impl.py", line 306, in _version_missing
+          raise LookupError(error_msg)
+      LookupError: setuptools-scm was unable to detect version for /private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-install-q_llnnkz/mlx-lm_df6e79d174e548bcaa887fa699482ccb.
+
+      Make sure you're either building from a fully intact git repository or PyPI tarballs. Most other sources (such as GitHub's tarballs, a git checkout without the .git folder) don't contain the necessary metadata and will not work.
+
+      For example, if you're using pip, instead of https://github.com/user/proj/archive/master.zip use git+https://github.com/user/proj.git#egg=proj
+
+      Alternatively, set the version in the environment with SETUPTOOLS_SCM_PRETEND_VERSION_FOR_MLX_LM or VCS_VERSIONING_PRETEND_VERSION_FOR_MLX_LM, as described in https://setuptools-scm.readthedocs.io/en/latest/config/
+      [end of output]
+
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'mlx-lm' when getting requirements to build wheel
+Collecting mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17
+  Using cached 7b35ab57159442082a64f0a8282ea61b4940cd17
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting mlx==0.32.5
+  Downloading mlx-0.32.5-cp312-cp312-macosx_27_0_arm64.whl.metadata (6.2 kB)
+Collecting numpy (from mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading numpy-2.5.5-cp312-cp312-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Collecting transformers>=5.7.0 (from mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading transformers-5.27.0-py3-none-any.whl.metadata (27 kB)
+Collecting sentencepiece (from mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading sentencepiece-0.2.3-cp312-cp312-macosx_11_0_arm64.whl.metadata (34 kB)
+Collecting pillow (from mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading pillow-13.0.0-cp312-cp312-macosx_11_0_arm64.whl.metadata (9.1 kB)
+Collecting protobuf (from mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading protobuf-7.36.2-cp310-abi3-macosx_10_9_universal2.whl.metadata (595 bytes)
+Collecting pyyaml (from mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading pyyaml-6.0.4-cp312-cp312-macosx_11_0_arm64.whl.metadata (2.3 kB)
+Collecting jinja2 (from mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting mlx-metal==0.32.5 (from mlx==0.32.5)
+  Downloading mlx_metal-0.32.5-py3-none-macosx_27_0_arm64.whl.metadata (5.1 kB)
+Collecting huggingface-hub<3.0,>=2.4.0 (from transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading huggingface_hub-2.6.0-py3-none-any.whl.metadata (16 kB)
+Collecting packaging>=20.0 (from transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting regex>=2025.10.22 (from transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading regex-2026.12.6-cp312-cp312-macosx_11_0_arm64.whl.metadata (42 kB)
+Collecting tokenizers<0.24.0,>=0.23.1 (from transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading tokenizers-0.23.3-cp310-abi3-macosx_11_0_arm64.whl.metadata (9.8 kB)
+Collecting typer (from transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading typer-0.29.3-py3-none-any.whl.metadata (16 kB)
+Collecting safetensors>=0.8.0 (from transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl.metadata (4.2 kB)
+Collecting tqdm>=4.60 (from transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting kernels<0.20,>=0.19.1 (from transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading kernels-0.19.1-cp310-abi3-macosx_11_0_arm64.whl.metadata (3.2 kB)
+Collecting click<9.0.0,>=8.4.2 (from huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting filelock>=3.10.0 (from huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading filelock-4.3.3-py3-none-any.whl.metadata (2.3 kB)
+Collecting fsspec>=2023.5.0 (from huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting hf-xet<2.0.0,>=1.8.0 (from huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading hf_xet-1.8.0-cp38-abi3-macosx_11_0_arm64.whl.metadata (4.9 kB)
+Collecting httpx2<3,>=2.0.0 (from huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)
+Collecting typing-extensions>=4.1.0 (from huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting anyio>=4.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting httpcore2==2.18.1 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)
+Collecting idna>=3.18 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+Collecting h11>=0.16 (from httpcore2==2.18.1->httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting tomlkit>=0.13.3 (from kernels<0.20,>=0.19.1->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading markupsafe-3.0.4-cp312-cp312-macosx_11_0_arm64.whl.metadata (2.7 kB)
+Collecting pydantic>=2.5.3 (from typer->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Collecting shellingham>=1.3.0 (from typer->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting rich>=13.8.0 (from typer->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting annotated-doc>=0.0.2 (from typer->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.5.3->typer->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.50.5 (from pydantic>=2.5.3->typer->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading pydantic_core-2.50.5-cp312-cp312-macosx_11_0_arm64.whl.metadata (6.6 kB)
+Collecting typing-inspection>=0.4.4 (from pydantic>=2.5.3->typer->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich>=13.8.0->typer->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer->transformers>=5.7.0->mlx-lm @ https://codeload.github.com/jundot/mlx-lm/tar.gz/7b35ab57159442082a64f0a8282ea61b4940cd17)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Downloading mlx-0.32.5-cp312-cp312-macosx_27_0_arm64.whl (675 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 675.8/675.8 kB 23.4 MB/s  0:00:00
+Downloading mlx_metal-0.32.5-py3-none-macosx_27_0_arm64.whl (80.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.3/80.3 MB 39.8 MB/s  0:00:02
+Downloading transformers-5.27.0-py3-none-any.whl (14.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.0/14.0 MB 49.8 MB/s  0:00:00
+Downloading huggingface_hub-2.6.0-py3-none-any.whl (867 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 867.1/867.1 kB 35.8 MB/s  0:00:00
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading hf_xet-1.8.0-cp38-abi3-macosx_11_0_arm64.whl (3.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.6/3.6 MB 41.7 MB/s  0:00:00
+Downloading httpx2-2.18.1-py3-none-any.whl (99 kB)
+Downloading httpcore2-2.18.1-py3-none-any.whl (87 kB)
+Downloading kernels-0.19.1-cp310-abi3-macosx_11_0_arm64.whl (2.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 53.1 MB/s  0:00:00
+Downloading tokenizers-0.23.3-cp310-abi3-macosx_11_0_arm64.whl (3.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 43.2 MB/s  0:00:00
+Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Downloading filelock-4.3.3-py3-none-any.whl (245 kB)
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading idna-3.21-py3-none-any.whl (69 kB)
+Downloading numpy-2.5.5-cp312-cp312-macosx_14_0_arm64.whl (5.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 30.4 MB/s  0:00:00
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pyyaml-6.0.4-cp312-cp312-macosx_11_0_arm64.whl (179 kB)
+Downloading regex-2026.12.6-cp312-cp312-macosx_11_0_arm64.whl (299 kB)
+Downloading safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl (484 kB)
+Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp312-cp312-macosx_11_0_arm64.whl (12 kB)
+Downloading pillow-13.0.0-cp312-cp312-macosx_11_0_arm64.whl (4.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 21.7 MB/s  0:00:00
+Downloading protobuf-7.36.2-cp310-abi3-macosx_10_9_universal2.whl (456 kB)
+Downloading sentencepiece-0.2.3-cp312-cp312-macosx_11_0_arm64.whl (1.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 23.6 MB/s  0:00:00
+Downloading typer-0.29.3-py3-none-any.whl (121 kB)
+Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Downloading pydantic_core-2.50.5-cp312-cp312-macosx_11_0_arm64.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 29.2 MB/s  0:00:00
+Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 16.6 MB/s  0:00:00
+Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Building wheels for collected packages: mlx-lm
+  Building wheel for mlx-lm (pyproject.toml): started
+  Building wheel for mlx-lm (pyproject.toml): finished with status 'done'
+  Created wheel for mlx-lm: filename=mlx_lm-0.32.3.dev27+g7b35ab571-py3-none-any.whl size=832267 sha256=978a9f5ed198d62f200eea05611728642e2876b42084d2e10c19c5f972a7787b
+  Stored in directory: /private/var/folders/l7/c1smk42x11xcsxgs63qlvn080000gn/T/pip-ephem-wheel-cache-5tuv922d/wheels/3d/f4/07/2c5881a7e07afac43028dd0ab8223eaee6f1c49cab5a9d0493
+Successfully built mlx-lm
+Installing collected packages: typing-extensions, truststore, tqdm, tomlkit, shellingham, sentencepiece, safetensors, regex, pyyaml, pygments, protobuf, pillow, packaging, numpy, mlx-metal, mdurl, MarkupSafe, idna, hf-xet, h11, fsspec, filelock, click, annotated-types, annotated-doc, typing-inspection, pydantic-core, mlx, markdown-it-py, jinja2, httpcore2, anyio, rich, pydantic, httpx2, typer, huggingface-hub, tokenizers, kernels, transformers, mlx-lm
+
+Successfully installed MarkupSafe-3.0.4 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 filelock-4.3.3 fsspec-2026.9.0 h11-0.16.0 hf-xet-1.8.0 httpcore2-2.18.1 httpx2-2.18.1 huggingface-hub-2.6.0 idna-3.21 jinja2-3.1.6 kernels-0.19.1 markdown-it-py-4.3.0 mdurl-0.1.2 mlx-0.32.5 mlx-lm-0.32.3.dev27+g7b35ab571 mlx-metal-0.32.5 numpy-2.5.5 packaging-26.4 pillow-13.0.0 protobuf-7.36.2 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pyyaml-6.0.4 regex-2026.12.6 rich-15.0.0 safetensors-0.8.0 sentencepiece-0.2.3 shellingham-1.5.4 tokenizers-0.23.3 tomlkit-0.15.3 tqdm-4.70.1 transformers-5.27.0 truststore-0.10.5 typer-0.29.3 typing-extensions-4.16.0 typing-inspection-0.4.5
+mlx 0.32.5 mlx-lm 0.32.3.dev27+g7b35ab571
+module mlx_lm/models/qwen4_exp/__init__.py
+module mlx_lm/models/qwen4_exp/__pycache__/__init__.cpython-312.pyc
+module mlx_lm/models/qwen4_exp/__pycache__/checkpoint.cpython-312.pyc
+module mlx_lm/models/qwen4_exp/__pycache__/config.cpython-312.pyc
+module mlx_lm/models/qwen4_exp/__pycache__/layers.cpython-312.pyc
+module mlx_lm/models/qwen4_exp/__pycache__/model.cpython-312.pyc
+module mlx_lm/models/qwen4_exp/checkpoint.py
+module mlx_lm/models/qwen4_exp/config.py
+module mlx_lm/models/qwen4_exp/layers.py
+module mlx_lm/models/qwen4_exp/model.py
+format qwen4_moe native class mlx_lm.models.qwen4_exp.model Model ModelArgs
+loader /Users/admin/vindex-legal-v5-lab/.venv-qwen4/lib/python3.12/site-packages/mlx_lm/models/qwen4_exp/model.py
+6326672	qwen4-3bit-text

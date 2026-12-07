@@ -1,0 +1,17 @@
+{"phase": "guard_stop", "stage": "target_32", "pressure_level": 2, "free_percent": 41, "swap_mib": 2338.94, "swap_delta_mib": -8.0, "mlx_peak_mib": 1459.63}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 336, in <module>
+    run(args)
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 280, in run
+    chunk, recover = advance(active, segment, reader, guard, variants, neural, "target",
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 153, in advance
+    guard.check(f"{label}_{index}", health=index == 0)
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream_engine.py", line 27, in check
+    result = super().check(phase, health)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream27.py", line 60, in check
+    raise RuntimeError("Experiment stopped by Studio memory guard")
+RuntimeError: Experiment stopped by Studio memory guard

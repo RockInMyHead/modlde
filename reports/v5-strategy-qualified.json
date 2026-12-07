@@ -1,0 +1,91 @@
+{
+  "train": {
+    "families": 500,
+    "s1": {
+      "records": 440,
+      "families": 440,
+      "sha256": "6c0ecc85c673e92d08140eccc28666bd7e02b0dca1afc8208b0300e1e8514152"
+    },
+    "s2": {
+      "records": 500,
+      "families": 500,
+      "sha256": "8f70d1f7be7bb9392357bcfd8ce82d0554f0286b7ed8a900ebb7a439cd61d035"
+    },
+    "s3": {
+      "records": 500,
+      "families": 250,
+      "sha256": "815102f784e5c2f787c94e7097833690e5910cf50d26d3a35577bf8de5b381cf"
+    },
+    "s5": {
+      "records": 1600,
+      "families": 100,
+      "sha256": "6243b3cc4853f203844a2d651b7d0a1ed3af4250714235779c9276482214871c",
+      "label_counts": {
+        "SUPPORTED": 400,
+        "CONTRADICTED": 400,
+        "PARTIALLY_SUPPORTED": 400,
+        "INSUFFICIENT_EVIDENCE": 400
+      }
+    }
+  },
+  "dev": {
+    "families": 64,
+    "s1": {
+      "records": 50,
+      "families": 50,
+      "sha256": "99120f239078d3ab45e67fad219f5158076aad150fa90b5567e8dcfffe14c43c"
+    },
+    "s2": {
+      "records": 64,
+      "families": 64,
+      "sha256": "08d09918872cb81fa4817b9afc94ebe09cd7b9dc14caec24fdf700f0a937d56c"
+    },
+    "s3": {
+      "records": 62,
+      "families": 31,
+      "sha256": "b97eb4fca5b583a74865b0419167e5521e34c12adc861273f9a7c0f84582363a"
+    },
+    "s5": {
+      "records": 496,
+      "families": 31,
+      "sha256": "747d6383cc2efe851b2cb759261d1232d08e3a5579b0aa0451e153379173cd92",
+      "label_counts": {
+        "SUPPORTED": 124,
+        "CONTRADICTED": 124,
+        "PARTIALLY_SUPPORTED": 124,
+        "INSUFFICIENT_EVIDENCE": 124
+      }
+    }
+  },
+  "test": {
+    "families": 64,
+    "s1": {
+      "records": 56,
+      "families": 56,
+      "sha256": "92ab4924f56099d8e6df81145747234d9ca34822502d7f35e265bd9a83d60616"
+    },
+    "s2": {
+      "records": 64,
+      "families": 64,
+      "sha256": "d89f1f574f48f083f93c45d05b4f1ba418081733ea9668c7cf8dbd4cea32e42f"
+    },
+    "s3": {
+      "records": 62,
+      "families": 31,
+      "sha256": "e42a439c2d53221b04306a3ff7cef9c09fb320bdb964777f9d400e1760e1b82a"
+    },
+    "s5": {
+      "records": 496,
+      "families": 31,
+      "sha256": "77b2df1fcfd21e4edfdf45eb32f5ba7a981a682d46162a8d4d32757616dc8963",
+      "label_counts": {
+        "SUPPORTED": 124,
+        "CONTRADICTED": 124,
+        "PARTIALLY_SUPPORTED": 124,
+        "INSUFFICIENT_EVIDENCE": 124
+      }
+    }
+  },
+  "s4": "pending qualified distillation source",
+  "status": "source-scoped, matched counterfactual inputs only; no training was started"
+}

@@ -1,0 +1,196 @@
+{
+  "run_status": "budget only; legal baseline qualification precedes training",
+  "microbatch": 1,
+  "gradient_accumulation": 4,
+  "epochs_for_budget_comparison": 3,
+  "data": {
+    "s1": {
+      "records": 500,
+      "text_token_count_without_chat_markup": 20017,
+      "target_token_positions_per_epoch": 19517,
+      "updates_if_all_records_once_per_epoch": 375
+    },
+    "s2": {
+      "records": 500,
+      "text_token_count_without_chat_markup": 91239,
+      "target_token_positions_per_epoch": 46356,
+      "updates_if_all_records_once_per_epoch": 375
+    },
+    "s3": {
+      "records": 500,
+      "text_token_count_without_chat_markup": 166083,
+      "target_token_positions_per_epoch": 76317,
+      "updates_if_all_records_once_per_epoch": 375
+    },
+    "s5": {
+      "records": 500,
+      "text_token_count_without_chat_markup": 179669,
+      "target_token_positions_per_epoch": 48981,
+      "updates_if_all_records_once_per_epoch": 375
+    }
+  },
+  "matched_target_position_budget": 19517,
+  "configurations": {
+    "tail8": {
+      "1": {
+        "layer_count": 8,
+        "attention_qv_or_gdn_qkv_z": 206848,
+        "ffn_up_down": 360448,
+        "attention_plus_ffn": 567296
+      },
+      "4": {
+        "layer_count": 8,
+        "attention_qv_or_gdn_qkv_z": 827392,
+        "ffn_up_down": 1441792,
+        "attention_plus_ffn": 2269184
+      },
+      "8": {
+        "layer_count": 8,
+        "attention_qv_or_gdn_qkv_z": 1654784,
+        "ffn_up_down": 2883584,
+        "attention_plus_ffn": 4538368
+      },
+      "16": {
+        "layer_count": 8,
+        "attention_qv_or_gdn_qkv_z": 3309568,
+        "ffn_up_down": 5767168,
+        "attention_plus_ffn": 9076736
+      }
+    },
+    "tail16": {
+      "1": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 413696,
+        "ffn_up_down": 720896,
+        "attention_plus_ffn": 1134592
+      },
+      "4": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 1654784,
+        "ffn_up_down": 2883584,
+        "attention_plus_ffn": 4538368
+      },
+      "8": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 3309568,
+        "ffn_up_down": 5767168,
+        "attention_plus_ffn": 9076736
+      },
+      "16": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 6619136,
+        "ffn_up_down": 11534336,
+        "attention_plus_ffn": 18153472
+      }
+    },
+    "middle16_31": {
+      "1": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 413696,
+        "ffn_up_down": 720896,
+        "attention_plus_ffn": 1134592
+      },
+      "4": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 1654784,
+        "ffn_up_down": 2883584,
+        "attention_plus_ffn": 4538368
+      },
+      "8": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 3309568,
+        "ffn_up_down": 5767168,
+        "attention_plus_ffn": 9076736
+      },
+      "16": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 6619136,
+        "ffn_up_down": 11534336,
+        "attention_plus_ffn": 18153472
+      }
+    },
+    "middle32_47": {
+      "1": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 413696,
+        "ffn_up_down": 720896,
+        "attention_plus_ffn": 1134592
+      },
+      "4": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 1654784,
+        "ffn_up_down": 2883584,
+        "attention_plus_ffn": 4538368
+      },
+      "8": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 3309568,
+        "ffn_up_down": 5767168,
+        "attention_plus_ffn": 9076736
+      },
+      "16": {
+        "layer_count": 16,
+        "attention_qv_or_gdn_qkv_z": 6619136,
+        "ffn_up_down": 11534336,
+        "attention_plus_ffn": 18153472
+      }
+    },
+    "middle_plus_tail": {
+      "1": {
+        "layer_count": 24,
+        "attention_qv_or_gdn_qkv_z": 620544,
+        "ffn_up_down": 1081344,
+        "attention_plus_ffn": 1701888
+      },
+      "4": {
+        "layer_count": 24,
+        "attention_qv_or_gdn_qkv_z": 2482176,
+        "ffn_up_down": 4325376,
+        "attention_plus_ffn": 6807552
+      },
+      "8": {
+        "layer_count": 24,
+        "attention_qv_or_gdn_qkv_z": 4964352,
+        "ffn_up_down": 8650752,
+        "attention_plus_ffn": 13615104
+      },
+      "16": {
+        "layer_count": 24,
+        "attention_qv_or_gdn_qkv_z": 9928704,
+        "ffn_up_down": 17301504,
+        "attention_plus_ffn": 27230208
+      }
+    },
+    "all64": {
+      "1": {
+        "layer_count": 64,
+        "attention_qv_or_gdn_qkv_z": 1654784,
+        "ffn_up_down": 2883584,
+        "attention_plus_ffn": 4538368
+      },
+      "4": {
+        "layer_count": 64,
+        "attention_qv_or_gdn_qkv_z": 6619136,
+        "ffn_up_down": 11534336,
+        "attention_plus_ffn": 18153472
+      },
+      "8": {
+        "layer_count": 64,
+        "attention_qv_or_gdn_qkv_z": 13238272,
+        "ffn_up_down": 23068672,
+        "attention_plus_ffn": 36306944
+      },
+      "16": {
+        "layer_count": 64,
+        "attention_qv_or_gdn_qkv_z": 26476544,
+        "ffn_up_down": 46137344,
+        "attention_plus_ffn": 72613888
+      }
+    }
+  },
+  "notes": [
+    "Equal target positions are not equal device time. S3 processes both completions.",
+    "Use the same archived source families and evaluate on an independently frozen open set.",
+    "S4 needs an independently qualified teacher source. Expert routing needs diverse confirmed domains."
+  ]
+}

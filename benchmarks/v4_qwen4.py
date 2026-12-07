@@ -9,7 +9,8 @@ import socket
 import subprocess
 from time import monotonic
 
-from model.v4_prompts import prompt_tokens
+from benchmarks.generation_metrics import answer_slices, repeated
+from model.v4_prompts import prompt_tokens, verdict_first_case
 
 
 GIB = 1024**3
@@ -32,6 +33,8 @@ def verify_assets(bundle, model_dir, tokenizer_manifest):
     weight_map = json.loads((model_dir / "model.safetensors.index.json").read_text())["weight_map"]
     if set(weight_map.values()) != set(bundle["shards"]):
         raise ValueError("Weight index differs from the pinned manifest")
+    if {path.name for path in model_dir.glob("model*.safetensors")} != set(bundle["shards"]):
+        raise ValueError("On-disk model shard set differs from the pinned manifest")
     by_file = {filename: set() for filename in bundle["shards"]}
     for key, filename in weight_map.items():
         by_file[filename].add(key)
@@ -94,24 +97,50 @@ def probe(args, report):
     from mlx_lm import load, stream_generate
     from mlx_lm.models.cache import make_prompt_cache
 
+    case_data = args.cases.read_bytes()
+    cases = json.loads(case_data)["cases"]
+    if args.case:
+        cases = [row for row in cases if row["prefix"] == args.case]
+        if len(cases) != 1:
+            raise ValueError("The selected case must identify one frozen source")
+    report.update(holdout_sha256=sha256(case_data).hexdigest(), max_tokens=args.max_tokens,
+                  verdict_first=args.verdict_first, selected_cases=[row["prefix"] for row in cases],
+                  v5_trace=args.v5_trace, state="running")
+    report["identity"] = {key: report[key] for key in ("holdout_sha256", "repo", "revision")}
+    write_report(args.output, report)
     start = monotonic()
     mx.reset_peak_memory()
     model, tokenizer = load(str(args.snapshot), lazy=False, trust_remote_code=False,
                             tokenizer_config={"trust_remote_code": False})
     report["load_seconds"] = monotonic() - start
     report["mlx_peak_after_load_bytes"] = mx.get_peak_memory()
-    cases = json.loads(args.cases.read_text())["cases"]
+    eos = mx.array(sorted(tokenizer.eos_token_ids)) if args.v5_trace else None
+    limits = sorted({min(args.max_tokens, cap) for cap in (128, 256, 512)})
     for row in cases:
+        if args.verdict_first:
+            row = verdict_first_case(row)
         tokens = prompt_tokens(tokenizer, row)
         cache = make_prompt_cache(model)
         started = monotonic()
         result = stream_generate(model, tokenizer, tokens, prompt_cache=cache, max_tokens=args.max_tokens)
         answer, first, final = [], None, None
+        generated_ids, eos_probability = [], []
+        finish = "length"
         for event in result:
             if first is None and event.text:
                 first = monotonic() - started
             answer.append(event.text)
             final = event
+            if args.v5_trace:
+                eos_probability.append(mx.exp(event.logprobs[eos].astype(mx.float32)).sum().item())
+                if int(event.token) in tokenizer.eos_token_ids:
+                    finish = "eos"
+                else:
+                    generated_ids.append(int(event.token))
+                    if repeated(generated_ids):
+                        finish = "repetition"
+                        result.close()
+                        break
         payload = {"case": row["prefix"], "answer": "".join(answer), "first_visible_seconds": first,
                    "elapsed_seconds": monotonic() - started, "prompt_tokens": final.prompt_tokens,
                    "prompt_tps": final.prompt_tps, "generation_tokens": final.generation_tokens,
@@ -121,10 +150,20 @@ def probe(args, report):
                    "rss_peak_bytes": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
                    "memory_pressure": sysctl("kern.memorystatus_vm_pressure_level")}
         payload["exact_requested_quote"] = row["quote"] in payload["answer"]
+        if args.v5_trace:
+            text = tokenizer.decode(generated_ids)
+            slices = answer_slices(tokenizer, generated_ids, eos_probability, finish, row["quote"], limits)
+            payload.update(answer=text, exact_requested_quote=row["quote"] in text, finish=finish,
+                           generation_tokens=len(generated_ids))
+            report.setdefault("responses", []).append({"case": row["prefix"], "arm": "qwen4", "answer": text,
+                "token_ids": generated_ids, "eos_probability": eos_probability, "finish": finish, "slices": slices})
         report.setdefault("cases", []).append(payload)
         write_report(args.output, report)
         if payload["memory_pressure"] != 1:
             raise RuntimeError("macOS pressure increased")
+    report["generation_complete"] = True
+    report["state"] = "complete"
+    write_report(args.output, report)
 
 
 def write_report(path, data):
@@ -138,11 +177,15 @@ if __name__ == "__main__":
     for item in ("catalog", "tokenizer_manifest", "snapshot", "cases", "output"):
         cli.add_argument(item, type=Path)
     cli.add_argument("--probe", action="store_true")
+    cli.add_argument("--case", help="Run only the selected case prefix")
+    cli.add_argument("--verdict-first", action="store_true")
+    cli.add_argument("--v5-trace", action="store_true", help="Use V5 repetition stop, EOS trace and answer slices")
     cli.add_argument("--max-tokens", type=int, choices=range(16, 513), default=128)
     args = cli.parse_args()
     bundle = json.loads(args.catalog.read_text())[0]
     tokenizer_manifest = json.loads(args.tokenizer_manifest.read_text())["bundles"][bundle["repo"]]
     report = preflight(bundle, args.snapshot.resolve())
+    report["generation_complete"] = False
     write_report(args.output, report)
     if args.probe:
         if report["blocked"]:

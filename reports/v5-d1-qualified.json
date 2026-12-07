@@ -1,0 +1,76 @@
+{
+  "index_source": "data-v5/engine-pilot/structure.jsonl.gz",
+  "reservoir_limits": {
+    "default": 700,
+    "numeric_threshold": 1200
+  },
+  "raw_candidates": {
+    "numeric_threshold": 3917,
+    "exclusive_condition": 55,
+    "approval": 20122,
+    "repeal": 4102,
+    "commencement_date": 4453,
+    "first_reading": 4252,
+    "commencement_publication": 1530
+  },
+  "screen_rejections": {
+    "protected_family_or_record": 43,
+    "descriptive_advisory_or_footnoted_threshold": 963,
+    "more_than_one_nearby_limit_in_same_units": 53,
+    "non_originating_document_type": 24,
+    "compound_limit_or_alternative_in_same_excerpt": 21,
+    "nearby_transition_or_exception": 48,
+    "nearby_effective_date_for_repeal": 213,
+    "repeal_clause_has_possible_effective_date_or_exception": 18,
+    "contextual_alternative_to_the_exclusive_condition": 1
+  },
+  "distinct_selected_families": 628,
+  "detected_lineage_edges": 1094,
+  "protected_urls": 43,
+  "protected_families": 43,
+  "gold": 0,
+  "partitions": {
+    "dev": {
+      "count": 64,
+      "rules": {
+        "commencement_date": 10,
+        "commencement_publication": 9,
+        "numeric_threshold": 12,
+        "approval": 8,
+        "repeal": 9,
+        "first_reading": 10,
+        "exclusive_condition": 6
+      },
+      "sha256": "db09bf1e593f94e6da8e528702ae89dc0acd350be5b47c6e0c61cb32afc6c04a"
+    },
+    "test": {
+      "count": 64,
+      "rules": {
+        "commencement_date": 10,
+        "commencement_publication": 9,
+        "numeric_threshold": 12,
+        "approval": 8,
+        "repeal": 9,
+        "first_reading": 10,
+        "exclusive_condition": 6
+      },
+      "sha256": "bec0c2e1af08668eb3c2de27f66a3f2e8234e767fb6fccc13c010718a6946aee"
+    },
+    "train": {
+      "count": 500,
+      "rules": {
+        "commencement_date": 84,
+        "commencement_publication": 74,
+        "numeric_threshold": 93,
+        "approval": 64,
+        "repeal": 73,
+        "first_reading": 83,
+        "exclusive_condition": 29
+      },
+      "sha256": "6d724a7cf6e55595f86ce6c9ffd21f743961cc7ac346c62e817ab2340a98a799"
+    }
+  },
+  "qualification": "SILVER; historical excerpt with verified provenance and limited rule semantics",
+  "scope": "No professional expert certification and no current-law validation",
+  "ready_to_scale": false
+}

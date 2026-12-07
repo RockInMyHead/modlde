@@ -1,0 +1,61 @@
+{
+  "train": {
+    "families": 500,
+    "s1": {
+      "records": 500,
+      "sha256": "1261e59c7705ad3f81a167ac7be5704e4ee2f04339e9b8078a09406407eea73e"
+    },
+    "s2": {
+      "records": 500,
+      "sha256": "4c123e411d9423ba57ed629cfcf7bb4ad07cca6680d2a084861fe7c984be4553"
+    },
+    "s3": {
+      "records": 500,
+      "sha256": "fc0a3d701f0bde89b8d8304ff5d9e12e069c52f9237e58d6028d89d8851152e7"
+    },
+    "s5": {
+      "records": 500,
+      "sha256": "8e6c566b80e873747a3c536c4690bfc03a5dd11cc6fe0a642da50932cc2e9ba9"
+    }
+  },
+  "dev": {
+    "families": 64,
+    "s1": {
+      "records": 64,
+      "sha256": "4d8ca962e2fb1df4f6f30faa382857603ccc34d92324243dcfbb766e0d2973c6"
+    },
+    "s2": {
+      "records": 64,
+      "sha256": "ca5b3a1a2870afad1ade94011f8905b0820016c5a58024a1e4c7bebe54f73c65"
+    },
+    "s3": {
+      "records": 64,
+      "sha256": "fa992680d61216361e26f88a68e7fba1dafdc6405faa18e81d9470a7e2a74faa"
+    },
+    "s5": {
+      "records": 64,
+      "sha256": "1543e760db6dbb3f10afeeb782410e0ca850477fd608989fbe62edec28c18fbd"
+    }
+  },
+  "test": {
+    "families": 64,
+    "s1": {
+      "records": 64,
+      "sha256": "390e8ea3c95567382dd626c0dcebb34e0635cbb2e4f3253c895cb0cce39e17f2"
+    },
+    "s2": {
+      "records": 64,
+      "sha256": "d392ee446503b4d0c551e39e9af50e6db4c4fbfc51f6ca018e447395944bedd2"
+    },
+    "s3": {
+      "records": 64,
+      "sha256": "72a2936cf6a8f324b6213a4d3b201fde2672107f840103adcd700a79672236fd"
+    },
+    "s5": {
+      "records": 64,
+      "sha256": "1c6d39aa03d97b5868269b03fe752c114b13c6e5624101a274ee4ad82e7a5aaf"
+    }
+  },
+  "s4": "pending qualified distillation source",
+  "status": "lab inputs only; no training was started"
+}

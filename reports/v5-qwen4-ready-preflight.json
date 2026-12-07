@@ -1,0 +1,14 @@
+{
+  "memory_bytes": 38654705664,
+  "pressure": 2,
+  "free_disk_bytes": 265010667520,
+  "model_disk_bytes": 24324861839,
+  "min_estimated_physical_bytes": 31841054607,
+  "repo": "mlx-community/Qwen4-35B-A3B-3bit-text",
+  "revision": "4516e87f30a760cf71d80a71b3f36fbdd866242a",
+  "blocked": [
+    "macos_memory_pressure_is_not_normal",
+    "windex_legal_listener_is_active"
+  ],
+  "generation_complete": false
+}

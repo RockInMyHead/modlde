@@ -1,0 +1,64 @@
+{
+  "index_source": "data-v5/engine-pilot/structure.jsonl.gz",
+  "raw_candidates": {
+    "numeric_threshold": 3917,
+    "exclusive_condition": 55,
+    "approval": 20122,
+    "repeal": 4102,
+    "commencement_date": 4453,
+    "first_reading": 4252,
+    "commencement_publication": 1530
+  },
+  "screen_rejections": {
+    "protected_family_or_record": 43,
+    "nearby_transition_or_exception": 48,
+    "repeal_clause_has_possible_effective_date_or_exception": 18
+  },
+  "verified_source_families": 621,
+  "protected_urls": 43,
+  "protected_families": 43,
+  "gold": 0,
+  "partitions": {
+    "train": {
+      "count": 500,
+      "rules": {
+        "commencement_date": 80,
+        "commencement_publication": 70,
+        "numeric_threshold": 90,
+        "approval": 60,
+        "repeal": 70,
+        "first_reading": 80,
+        "exclusive_condition": 50
+      },
+      "sha256": "d9ea340ea111617c89b19d69ed5a2d9598163ec7b6bb7e39546bd3bfee977d6e"
+    },
+    "dev": {
+      "count": 63,
+      "rules": {
+        "commencement_date": 10,
+        "commencement_publication": 9,
+        "numeric_threshold": 12,
+        "approval": 8,
+        "repeal": 9,
+        "first_reading": 10,
+        "exclusive_condition": 5
+      },
+      "sha256": "66607286ac287a4d7fc7677a5cda4423ee4e5f291a4fa501e83a000ed286e851"
+    },
+    "test": {
+      "count": 58,
+      "rules": {
+        "commencement_date": 10,
+        "commencement_publication": 9,
+        "numeric_threshold": 12,
+        "approval": 8,
+        "repeal": 9,
+        "first_reading": 10
+      },
+      "sha256": "c124cadcfc780bd7b128301a3d8eb90b9422957f9cddf2e90d1aa9ddc293678c"
+    }
+  },
+  "qualification": "SILVER; historical excerpt with verified provenance and limited rule semantics",
+  "scope": "No professional expert certification and no current-law validation",
+  "ready_to_scale": false
+}

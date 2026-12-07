@@ -1,0 +1,138 @@
+{
+  "case": "009e4cb2a3c1",
+  "claims": [
+    {
+      "id": "009e4cb2a3c1:base:0",
+      "arm": "base",
+      "claim": "Суд признал пункт 2 Приказа ФНС от 15.12.2010 № ММВ-7-3730 не соответствующим Налоговому кодексу РФ и недействующим.",
+      "answer_span": [
+        181,
+        298
+      ],
+      "source_sha256": "ac790dc398e20bd8c4f65be5a26ac9d541842a757d2ef0538a70f345f065c9a9",
+      "linear": {
+        "label": "SUPPORTED",
+        "probabilities": {
+          "SUPPORTED": 0.49694839119911194,
+          "PARTIALLY_SUPPORTED": 0.2553153932094574,
+          "CONTRADICTED": 0.013726883567869663,
+          "INSUFFICIENT_EVIDENCE": 0.23400934040546417
+        }
+      },
+      "mlp": {
+        "label": "PARTIALLY_SUPPORTED",
+        "probabilities": {
+          "SUPPORTED": 0.17475543916225433,
+          "PARTIALLY_SUPPORTED": 0.763565719127655,
+          "CONTRADICTED": 0.06008487939834595,
+          "INSUFFICIENT_EVIDENCE": 0.0015940585872158408
+        }
+      }
+    },
+    {
+      "id": "009e4cb2a3c1:base:1",
+      "arm": "base",
+      "claim": "Суд признал приложение № 4 к порядку заполнения декларации соответствующим Налоговому кодексу РФ.",
+      "answer_span": [
+        384,
+        482
+      ],
+      "source_sha256": "ac790dc398e20bd8c4f65be5a26ac9d541842a757d2ef0538a70f345f065c9a9",
+      "linear": {
+        "label": "SUPPORTED",
+        "probabilities": {
+          "SUPPORTED": 0.8494439125061035,
+          "PARTIALLY_SUPPORTED": 4.2823983676498756e-05,
+          "CONTRADICTED": 0.0894761011004448,
+          "INSUFFICIENT_EVIDENCE": 0.06103716045618057
+        }
+      },
+      "mlp": {
+        "label": "CONTRADICTED",
+        "probabilities": {
+          "SUPPORTED": 0.37581637501716614,
+          "PARTIALLY_SUPPORTED": 0.01513740886002779,
+          "CONTRADICTED": 0.5914810299873352,
+          "INSUFFICIENT_EVIDENCE": 0.017565244808793068
+        }
+      }
+    },
+    {
+      "id": "009e4cb2a3c1:lora:0",
+      "arm": "lora",
+      "claim": "Компания полагала, что суд удовлетворил её требование и признал пункт 2 Приказа недействующим.",
+      "answer_span": [
+        63,
+        158
+      ],
+      "source_sha256": "ac790dc398e20bd8c4f65be5a26ac9d541842a757d2ef0538a70f345f065c9a9",
+      "linear": {
+        "label": "CONTRADICTED",
+        "probabilities": {
+          "SUPPORTED": 0.10809081047773361,
+          "PARTIALLY_SUPPORTED": 0.0004993259208276868,
+          "CONTRADICTED": 0.8146116733551025,
+          "INSUFFICIENT_EVIDENCE": 0.07679823786020279
+        }
+      },
+      "mlp": {
+        "label": "CONTRADICTED",
+        "probabilities": {
+          "SUPPORTED": 0.008901959285140038,
+          "PARTIALLY_SUPPORTED": 0.0036544911563396454,
+          "CONTRADICTED": 0.986143946647644,
+          "INSUFFICIENT_EVIDENCE": 0.0012995878932997584
+        }
+      }
+    },
+    {
+      "id": "009e4cb2a3c1:lora:1",
+      "arm": "lora",
+      "claim": "По первому требованию (признание пункта 2 недействующим) суд отказал, указав, что ФНС действовала в пределах компетенции.",
+      "answer_span": [
+        185,
+        307
+      ],
+      "source_sha256": "ac790dc398e20bd8c4f65be5a26ac9d541842a757d2ef0538a70f345f065c9a9",
+      "linear": {
+        "label": "PARTIALLY_SUPPORTED",
+        "probabilities": {
+          "SUPPORTED": 0.46530312299728394,
+          "PARTIALLY_SUPPORTED": 0.5287384390830994,
+          "CONTRADICTED": 0.0002615250996313989,
+          "INSUFFICIENT_EVIDENCE": 0.005696860142052174
+        }
+      },
+      "mlp": {
+        "label": "PARTIALLY_SUPPORTED",
+        "probabilities": {
+          "SUPPORTED": 0.30458176136016846,
+          "PARTIALLY_SUPPORTED": 0.6918861269950867,
+          "CONTRADICTED": 0.003464985638856888,
+          "INSUFFICIENT_EVIDENCE": 6.712627509841695e-05
+        }
+      }
+    }
+  ],
+  "generation_sha256": "699184964d8039b90c4b9f7c040296fcc44e9e624b60b39a286c1edfd467f253",
+  "qualification": "experimental predictions on generated text; no human truth labels",
+  "prefix_io": {
+    "boundary": 63,
+    "bytes": 19650886,
+    "network_weight_bytes": 13493059584,
+    "ssd_written_bytes": 1257656704,
+    "ssd_read_bytes": 1238005818,
+    "seconds": 37.50572216697037,
+    "identity": "bcfce30a43425146f1e296c6975d5c35eb1ac6d4945c7b2fed8300a6add06219"
+  },
+  "memory": {
+    "stage": "finished_evidence_trace",
+    "pressure_level": 1,
+    "free_percent": 59,
+    "swap_mib": 2330.94,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 352.21,
+    "process_peak_rss_mib": 1174.14,
+    "scratch_free_mib": 2187
+  }
+}

@@ -6,6 +6,12 @@ SYSTEM = (
 )
 
 
+def verdict_first_case(row):
+    instruction = ("Начни с короткого вердикта. Затем дай обоснование и, если запрошена, "
+                   "одну короткую дословную цитату.")
+    return {**row, "question": f"{row['question']}\n{instruction}"}
+
+
 def render_prompt(tokenizer, row):
     text = row["question"]
     if row["document"]:

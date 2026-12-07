@@ -1,0 +1,26 @@
+{
+  "train": {
+    "deduplicated_s1_quotes": 438,
+    "s2_source_families": 500,
+    "mirrored_s3_source_families": 238,
+    "identical_claims_for_four_labels": 238,
+    "maximum_completion_only_accuracy": 0.5,
+    "maximum_claim_only_accuracy": 0.25
+  },
+  "dev": {
+    "deduplicated_s1_quotes": 51,
+    "s2_source_families": 64,
+    "mirrored_s3_source_families": 31,
+    "identical_claims_for_four_labels": 31,
+    "maximum_completion_only_accuracy": 0.5,
+    "maximum_claim_only_accuracy": 0.25
+  },
+  "test": {
+    "deduplicated_s1_quotes": 55,
+    "s2_source_families": 64,
+    "mirrored_s3_source_families": 31,
+    "identical_claims_for_four_labels": 31,
+    "maximum_completion_only_accuracy": 0.5,
+    "maximum_claim_only_accuracy": 0.25
+  }
+}
