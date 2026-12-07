@@ -1,0 +1,865 @@
+{
+  "training": {
+    "base": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+    "selected_epoch": 1,
+    "before_dev": {
+      "correct_verdicts": 12,
+      "verdicts": 12,
+      "both_dates_correct": 6,
+      "families": 6,
+      "other_tokens": 0,
+      "first_token_nll": 0.47198865935206413
+    },
+    "after_dev": {
+      "correct_verdicts": 12,
+      "verdicts": 12,
+      "both_dates_correct": 6,
+      "families": 6,
+      "other_tokens": 0,
+      "first_token_nll": 0.21539408342020275
+    },
+    "training_documents": 12,
+    "training_scenarios": 24,
+    "parameters_changed": 1315841,
+    "sha256": "a886d6264420fd80fc9fe19f36350c4cf3a706fa18066d13697e8a7e3bff12de",
+    "train_ssd": {
+      "identity": "381637554bd4d7f4c96e1d6e37cc69c7145ba337dc86bf00b45f41e4b2b3a308",
+      "boundary": 63,
+      "bytes": 64350970,
+      "total_written": 4054111110
+    }
+  },
+  "metrics": {
+    "baseline": {
+      "correct_verdicts": 24,
+      "verdicts": 24,
+      "both_dates_correct": 12,
+      "families": 12,
+      "other_tokens": 0,
+      "first_token_nll": 0.006976569828111678
+    },
+    "old_reasoning": {
+      "correct_verdicts": 24,
+      "verdicts": 24,
+      "both_dates_correct": 12,
+      "families": 12,
+      "other_tokens": 0,
+      "first_token_nll": 0.22379804526766142
+    },
+    "verdict_reasoning": {
+      "correct_verdicts": 24,
+      "verdicts": 24,
+      "both_dates_correct": 12,
+      "families": 12,
+      "other_tokens": 0,
+      "first_token_nll": 0.005683525926239478
+    },
+    "lora": {
+      "correct_verdicts": 24,
+      "verdicts": 24,
+      "both_dates_correct": 12,
+      "families": 12,
+      "other_tokens": 0,
+      "first_token_nll": 0.06677623993406694
+    }
+  },
+  "rows": {
+    "baseline": [
+      {
+        "id": "ruslawod:607222066:3411a71fe533338ba199",
+        "boundary": "2024-07-01",
+        "event": "2024-08-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102444207:f57d74378cd904d8221a",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102442348:c8d0f40d238383dcee12",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102151714:8e74a7c957a5a557017e",
+        "boundary": "2012-01-01",
+        "event": "2012-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102444207:f57d74378cd904d8221a",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102483177:9e31eceba87968724429",
+        "boundary": "2019-01-01",
+        "event": "2018-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102908155:a9438a61b6c6ab3a1ee1",
+        "boundary": "2020-12-01",
+        "event": "2021-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:602078370:2df7bd0038ffb9b766eb",
+        "boundary": "2021-07-01",
+        "event": "2021-08-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102483177:9e31eceba87968724429",
+        "boundary": "2019-01-01",
+        "event": "2019-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102411641:ff94ba4a0d27ba85e0bc",
+        "boundary": "2017-01-01",
+        "event": "2017-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102908155:a9438a61b6c6ab3a1ee1",
+        "boundary": "2020-12-01",
+        "event": "2020-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102411641:ff94ba4a0d27ba85e0bc",
+        "boundary": "2017-01-01",
+        "event": "2016-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:602078370:2df7bd0038ffb9b766eb",
+        "boundary": "2021-07-01",
+        "event": "2021-06-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102456720:40c43b32576590be1e1f",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102426197:c748cac20551a731577f",
+        "boundary": "2017-05-01",
+        "event": "2017-06-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102426197:c748cac20551a731577f",
+        "boundary": "2017-05-01",
+        "event": "2017-04-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102151714:8e74a7c957a5a557017e",
+        "boundary": "2012-01-01",
+        "event": "2011-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102067638:bb791ab9688859ccaf37",
+        "boundary": "2001-01-01",
+        "event": "2000-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102456720:40c43b32576590be1e1f",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102515088:211f5ec77db3956307cf",
+        "boundary": "2019-02-04",
+        "event": "2019-01-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:607222066:3411a71fe533338ba199",
+        "boundary": "2024-07-01",
+        "event": "2024-06-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102515088:211f5ec77db3956307cf",
+        "boundary": "2019-02-04",
+        "event": "2019-03-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102442348:c8d0f40d238383dcee12",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102067638:bb791ab9688859ccaf37",
+        "boundary": "2001-01-01",
+        "event": "2001-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      }
+    ],
+    "old_reasoning": [
+      {
+        "id": "ruslawod:607222066:3411a71fe533338ba199",
+        "boundary": "2024-07-01",
+        "event": "2024-08-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102444207:f57d74378cd904d8221a",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102442348:c8d0f40d238383dcee12",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102151714:8e74a7c957a5a557017e",
+        "boundary": "2012-01-01",
+        "event": "2012-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102444207:f57d74378cd904d8221a",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102483177:9e31eceba87968724429",
+        "boundary": "2019-01-01",
+        "event": "2018-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102908155:a9438a61b6c6ab3a1ee1",
+        "boundary": "2020-12-01",
+        "event": "2021-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:602078370:2df7bd0038ffb9b766eb",
+        "boundary": "2021-07-01",
+        "event": "2021-08-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102483177:9e31eceba87968724429",
+        "boundary": "2019-01-01",
+        "event": "2019-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102411641:ff94ba4a0d27ba85e0bc",
+        "boundary": "2017-01-01",
+        "event": "2017-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102908155:a9438a61b6c6ab3a1ee1",
+        "boundary": "2020-12-01",
+        "event": "2020-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102411641:ff94ba4a0d27ba85e0bc",
+        "boundary": "2017-01-01",
+        "event": "2016-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:602078370:2df7bd0038ffb9b766eb",
+        "boundary": "2021-07-01",
+        "event": "2021-06-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102456720:40c43b32576590be1e1f",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102426197:c748cac20551a731577f",
+        "boundary": "2017-05-01",
+        "event": "2017-06-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102426197:c748cac20551a731577f",
+        "boundary": "2017-05-01",
+        "event": "2017-04-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102151714:8e74a7c957a5a557017e",
+        "boundary": "2012-01-01",
+        "event": "2011-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102067638:bb791ab9688859ccaf37",
+        "boundary": "2001-01-01",
+        "event": "2000-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102456720:40c43b32576590be1e1f",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102515088:211f5ec77db3956307cf",
+        "boundary": "2019-02-04",
+        "event": "2019-01-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:607222066:3411a71fe533338ba199",
+        "boundary": "2024-07-01",
+        "event": "2024-06-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102515088:211f5ec77db3956307cf",
+        "boundary": "2019-02-04",
+        "event": "2019-03-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102442348:c8d0f40d238383dcee12",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102067638:bb791ab9688859ccaf37",
+        "boundary": "2001-01-01",
+        "event": "2001-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      }
+    ],
+    "verdict_reasoning": [
+      {
+        "id": "ruslawod:607222066:3411a71fe533338ba199",
+        "boundary": "2024-07-01",
+        "event": "2024-08-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102444207:f57d74378cd904d8221a",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102442348:c8d0f40d238383dcee12",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102151714:8e74a7c957a5a557017e",
+        "boundary": "2012-01-01",
+        "event": "2012-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102444207:f57d74378cd904d8221a",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102483177:9e31eceba87968724429",
+        "boundary": "2019-01-01",
+        "event": "2018-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102908155:a9438a61b6c6ab3a1ee1",
+        "boundary": "2020-12-01",
+        "event": "2021-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:602078370:2df7bd0038ffb9b766eb",
+        "boundary": "2021-07-01",
+        "event": "2021-08-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102483177:9e31eceba87968724429",
+        "boundary": "2019-01-01",
+        "event": "2019-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102411641:ff94ba4a0d27ba85e0bc",
+        "boundary": "2017-01-01",
+        "event": "2017-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102908155:a9438a61b6c6ab3a1ee1",
+        "boundary": "2020-12-01",
+        "event": "2020-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102411641:ff94ba4a0d27ba85e0bc",
+        "boundary": "2017-01-01",
+        "event": "2016-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:602078370:2df7bd0038ffb9b766eb",
+        "boundary": "2021-07-01",
+        "event": "2021-06-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102456720:40c43b32576590be1e1f",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102426197:c748cac20551a731577f",
+        "boundary": "2017-05-01",
+        "event": "2017-06-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102426197:c748cac20551a731577f",
+        "boundary": "2017-05-01",
+        "event": "2017-04-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102151714:8e74a7c957a5a557017e",
+        "boundary": "2012-01-01",
+        "event": "2011-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102067638:bb791ab9688859ccaf37",
+        "boundary": "2001-01-01",
+        "event": "2000-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102456720:40c43b32576590be1e1f",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102515088:211f5ec77db3956307cf",
+        "boundary": "2019-02-04",
+        "event": "2019-01-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:607222066:3411a71fe533338ba199",
+        "boundary": "2024-07-01",
+        "event": "2024-06-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102515088:211f5ec77db3956307cf",
+        "boundary": "2019-02-04",
+        "event": "2019-03-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102442348:c8d0f40d238383dcee12",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102067638:bb791ab9688859ccaf37",
+        "boundary": "2001-01-01",
+        "event": "2001-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      }
+    ],
+    "lora": [
+      {
+        "id": "ruslawod:607222066:3411a71fe533338ba199",
+        "boundary": "2024-07-01",
+        "event": "2024-08-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102444207:f57d74378cd904d8221a",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102442348:c8d0f40d238383dcee12",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102151714:8e74a7c957a5a557017e",
+        "boundary": "2012-01-01",
+        "event": "2012-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102444207:f57d74378cd904d8221a",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102483177:9e31eceba87968724429",
+        "boundary": "2019-01-01",
+        "event": "2018-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102908155:a9438a61b6c6ab3a1ee1",
+        "boundary": "2020-12-01",
+        "event": "2021-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:602078370:2df7bd0038ffb9b766eb",
+        "boundary": "2021-07-01",
+        "event": "2021-08-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102483177:9e31eceba87968724429",
+        "boundary": "2019-01-01",
+        "event": "2019-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102411641:ff94ba4a0d27ba85e0bc",
+        "boundary": "2017-01-01",
+        "event": "2017-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102908155:a9438a61b6c6ab3a1ee1",
+        "boundary": "2020-12-01",
+        "event": "2020-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102411641:ff94ba4a0d27ba85e0bc",
+        "boundary": "2017-01-01",
+        "event": "2016-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:602078370:2df7bd0038ffb9b766eb",
+        "boundary": "2021-07-01",
+        "event": "2021-06-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102456720:40c43b32576590be1e1f",
+        "boundary": "2017-12-30",
+        "event": "2017-11-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102426197:c748cac20551a731577f",
+        "boundary": "2017-05-01",
+        "event": "2017-06-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102426197:c748cac20551a731577f",
+        "boundary": "2017-05-01",
+        "event": "2017-04-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102151714:8e74a7c957a5a557017e",
+        "boundary": "2012-01-01",
+        "event": "2011-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102067638:bb791ab9688859ccaf37",
+        "boundary": "2001-01-01",
+        "event": "2000-12-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102456720:40c43b32576590be1e1f",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102515088:211f5ec77db3956307cf",
+        "boundary": "2019-02-04",
+        "event": "2019-01-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:607222066:3411a71fe533338ba199",
+        "boundary": "2024-07-01",
+        "event": "2024-06-15",
+        "expected": "нет",
+        "predicted": "нет",
+        "token": 226798
+      },
+      {
+        "id": "ruslawod:102515088:211f5ec77db3956307cf",
+        "boundary": "2019-02-04",
+        "event": "2019-03-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102442348:c8d0f40d238383dcee12",
+        "boundary": "2017-12-30",
+        "event": "2018-01-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      },
+      {
+        "id": "ruslawod:102067638:bb791ab9688859ccaf37",
+        "boundary": "2001-01-01",
+        "event": "2001-02-15",
+        "expected": "да",
+        "predicted": "да",
+        "token": 181250
+      }
+    ]
+  },
+  "versus_old": {
+    "gained_families": 0,
+    "lost_families": 0,
+    "exact_mcnemar_p": 1.0
+  },
+  "versus_lora": {
+    "gained_families": 0,
+    "lost_families": 0,
+    "exact_mcnemar_p": 1.0
+  },
+  "seconds": 214.15,
+  "memory": {
+    "stage": "verdict_done",
+    "pressure_level": 1,
+    "free_percent": 69,
+    "swap_mib": 2522.94,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 1303.23,
+    "process_peak_rss_mib": 2210.39,
+    "scratch_free_mib": 15364
+  }
+}

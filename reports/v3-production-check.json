@@ -1,0 +1,33 @@
+{
+  "file_hashes_match": true,
+  "active_weights_match": true,
+  "status": {
+    "ready": true,
+    "model": "Виндекс-Юрист",
+    "parameters_billion": 27,
+    "ranks": 1,
+    "context_tokens": 76288,
+    "verified_dating": true,
+    "memory_turns": 32
+  },
+  "macos_pressure": 2,
+  "studio_disk": [
+    "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on",
+    "/dev/disk3s5   460Gi   158Gi   276Gi    37%    652k  2.9G    0%   /System/Volumes/Data"
+  ],
+  "latest_check": {
+    "time": "2026-12-07T10:34:49-08:00",
+    "file_hashes_match": true,
+    "active_weights_match": true,
+    "status": {
+      "ready": true,
+      "model": "Виндекс-Юрист",
+      "parameters_billion": 27,
+      "ranks": 1,
+      "context_tokens": 76288,
+      "verified_dating": true,
+      "memory_turns": 32
+    },
+    "macos_pressure": 2
+  }
+}

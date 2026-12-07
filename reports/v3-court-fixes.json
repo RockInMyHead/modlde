@@ -1,0 +1,11 @@
+{
+  "count": 4,
+  "sha256": "295b28cb330852738823a1a797fd85f39f4a8038a5fdb710edc6ae1d847c722e",
+  "reworked_ids": [
+    "15b9b8acd5f8356f9f39e50b67a8543914a66b0b0824e077771d26930e055ad5",
+    "7166b619c3532dad9de297aa4207a416b732b1a0ebc72dc060e10c7fedc882e3",
+    "a9f8def3fe69af011b9ce93709036dd5682115fc2185321d9775798be54d9e7b",
+    "ae02376c2febd66a162cc97e7c973354024c2c7716a090f7bb938c9b7fe7d1cd"
+  ],
+  "scope": "reviewed against full archival acts; not scored on models"
+}

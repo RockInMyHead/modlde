@@ -1,0 +1,294 @@
+{
+  "bundles": {
+    "mlx-community/Qwen4-35B-A3B-3bit-text": {
+      "rev": "4516e87f30a760cf71d80a71b3f36fbdd866242a",
+      "files": {
+        "tokenizer.json": {
+          "size": 13305274,
+          "sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+        },
+        "tokenizer_config.json": {
+          "size": 8645,
+          "sha256": "316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9"
+        },
+        "chat_template.jinja": {
+          "size": 11897,
+          "sha256": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0"
+        }
+      },
+      "auto_map": null,
+      "russian_roundtrip": [
+        {
+          "input": "Суд удовлетворил требование частично.",
+          "token_ids": [
+            18727,
+            34723,
+            165556,
+            149086,
+            61057,
+            236266,
+            210107,
+            13
+          ],
+          "roundtrip_exact": true
+        },
+        {
+          "input": "С 1 января 2024 года.",
+          "token_ids": [
+            18727,
+            220,
+            16,
+            174530,
+            220,
+            17,
+            15,
+            17,
+            19,
+            159067,
+            13
+          ],
+          "roundtrip_exact": true
+        },
+        {
+          "input": "Цитата: «пункт 2» и \"пункт 3\".",
+          "token_ids": [
+            89602,
+            9080,
+            40710,
+            25,
+            12129,
+            7754,
+            38629,
+            1729,
+            220,
+            17,
+            12620,
+            7347,
+            328,
+            7754,
+            38629,
+            1729,
+            220,
+            18,
+            3158
+          ],
+          "roundtrip_exact": true
+        },
+        {
+          "input": "Укажите дату вступления в силу.\n",
+          "token_ids": [
+            39243,
+            214229,
+            202442,
+            5624,
+            175247,
+            5624,
+            174545,
+            13,
+            198
+          ],
+          "roundtrip_exact": true
+        }
+      ]
+    },
+    "mlx-community/Qwen4-35B-A3B-oQ3e-mtp": {
+      "rev": "95e250a45e26d247056b33964ccea908bc3ac1cf",
+      "files": {
+        "tiktoken.model": {
+          "size": 4827458,
+          "sha256": "0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315"
+        },
+        "tokenization_qwen4.py": {
+          "size": 14766,
+          "sha256": "ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18"
+        },
+        "tokenizer_config.json": {
+          "size": 7334,
+          "sha256": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15"
+        }
+      },
+      "auto_map": {
+        "AutoTokenizer": [
+          "tokenization_qwen4.Qwen4Tokenizer",
+          null
+        ]
+      },
+      "russian_roundtrip": [
+        {
+          "input": "Суд удовлетворил требование частично.",
+          "token_ids": [
+            18727,
+            34723,
+            165556,
+            149086,
+            61057,
+            236266,
+            210107,
+            13
+          ],
+          "roundtrip_exact": true
+        },
+        {
+          "input": "С 1 января 2024 года.",
+          "token_ids": [
+            18727,
+            220,
+            16,
+            174530,
+            220,
+            17,
+            15,
+            17,
+            19,
+            159067,
+            13
+          ],
+          "roundtrip_exact": true
+        },
+        {
+          "input": "Цитата: «пункт 2» и \"пункт 3\".",
+          "token_ids": [
+            89602,
+            9080,
+            40710,
+            25,
+            12129,
+            7754,
+            38629,
+            1729,
+            220,
+            17,
+            12620,
+            7347,
+            328,
+            7754,
+            38629,
+            1729,
+            220,
+            18,
+            3158
+          ],
+          "roundtrip_exact": true
+        },
+        {
+          "input": "Укажите дату вступления в силу.\n",
+          "token_ids": [
+            39243,
+            214229,
+            202442,
+            5624,
+            175247,
+            5624,
+            174545,
+            13,
+            198
+          ],
+          "roundtrip_exact": true
+        }
+      ],
+      "same_ids_as_3bit_text": true
+    },
+    "mlx-community/Qwen4-35B-A3B-oQ4e-mtp": {
+      "rev": "b2ba2a33a33b9885ec2795ad418bcf54735499d1",
+      "files": {
+        "tiktoken.model": {
+          "size": 4827458,
+          "sha256": "0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315"
+        },
+        "tokenization_qwen4.py": {
+          "size": 14766,
+          "sha256": "ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18"
+        },
+        "tokenizer_config.json": {
+          "size": 7334,
+          "sha256": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15"
+        }
+      },
+      "auto_map": {
+        "AutoTokenizer": [
+          "tokenization_qwen4.Qwen4Tokenizer",
+          null
+        ]
+      },
+      "russian_roundtrip": [
+        {
+          "input": "Суд удовлетворил требование частично.",
+          "token_ids": [
+            18727,
+            34723,
+            165556,
+            149086,
+            61057,
+            236266,
+            210107,
+            13
+          ],
+          "roundtrip_exact": true
+        },
+        {
+          "input": "С 1 января 2024 года.",
+          "token_ids": [
+            18727,
+            220,
+            16,
+            174530,
+            220,
+            17,
+            15,
+            17,
+            19,
+            159067,
+            13
+          ],
+          "roundtrip_exact": true
+        },
+        {
+          "input": "Цитата: «пункт 2» и \"пункт 3\".",
+          "token_ids": [
+            89602,
+            9080,
+            40710,
+            25,
+            12129,
+            7754,
+            38629,
+            1729,
+            220,
+            17,
+            12620,
+            7347,
+            328,
+            7754,
+            38629,
+            1729,
+            220,
+            18,
+            3158
+          ],
+          "roundtrip_exact": true
+        },
+        {
+          "input": "Укажите дату вступления в силу.\n",
+          "token_ids": [
+            39243,
+            214229,
+            202442,
+            5624,
+            175247,
+            5624,
+            174545,
+            13,
+            198
+          ],
+          "roundtrip_exact": true
+        }
+      ],
+      "same_ids_as_3bit_text": true
+    }
+  },
+  "identical_mixed_assets": {
+    "tiktoken.model": true,
+    "tokenization_qwen4.py": true,
+    "tokenizer_config.json": true
+  }
+}

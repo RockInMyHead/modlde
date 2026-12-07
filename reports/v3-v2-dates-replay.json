@@ -1,0 +1,493 @@
+{
+  "baseline": {
+    "pairs": 8,
+    "preferred_true": 5,
+    "rate": 0.625,
+    "mean_gold_nll": 1.351125031709671,
+    "mean_foil_nll": 1.3453790247440338
+  },
+  "v2": {
+    "pairs": 8,
+    "preferred_true": 4,
+    "rate": 0.5,
+    "mean_gold_nll": 1.6602675914764404,
+    "mean_foil_nll": 1.6536488831043243
+  },
+  "paired": {
+    "gained": 2,
+    "lost": 3,
+    "paired_bootstrap_95ci": [
+      -0.625,
+      0.375
+    ],
+    "mcnemar_exact_p": 1.0,
+    "changed_first_greedy_tokens": [
+      {
+        "id": "ruslawod:603229185:140d9105dad2a51a9baf",
+        "base": 181250,
+        "candidate": 159265
+      },
+      {
+        "id": "ruslawod:102647670:22ddde3816fe06e3ae14",
+        "base": 18727,
+        "candidate": 159265
+      },
+      {
+        "id": "ruslawod:102407877:97c2f6614f51ebd3516e",
+        "base": 18727,
+        "candidate": 159265
+      },
+      {
+        "id": "ruslawod:102660945:32a6400c29b5e39c57b7",
+        "base": 18727,
+        "candidate": 159265
+      },
+      {
+        "id": "ruslawod:607249689:cf6fc90d47a5d475bdde",
+        "base": 181250,
+        "candidate": 159265
+      },
+      {
+        "id": "ruslawod:102496263:66a919e6cae4e81d9241",
+        "base": 181250,
+        "candidate": 159265
+      },
+      {
+        "id": "ruslawod:603205913:f2916ff2ad789cd504a1",
+        "base": 18727,
+        "candidate": 159265
+      },
+      {
+        "id": "ruslawod:102440169:738bfb0d50bbde88a09f",
+        "base": 18727,
+        "candidate": 159265
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "ruslawod:603229185:140d9105dad2a51a9baf",
+      "document_id": "ruslawod:603229185:140d9105dad2a51a9baf",
+      "family": "об утверждении порядка комплектования обучающимися федерального государственного бюджетного образовательного учреждения всероссийский детский центр алые паруса",
+      "title": "Об утверждении Порядка комплектования обучающимися федерального государственного бюджетного образовательного учреждения \"Всероссийский детский центр \"Алые паруса\"",
+      "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=603229185",
+      "document_date": "09.06.2022",
+      "source_sha256": "e2bf59af0d4508ed980a12ac61a5973275a850dedeaef218706fe61790f37c04",
+      "source_scope": "original_publication_only",
+      "category": "original_commencement",
+      "context": "Настоящий приказ вступает в силу с 1 января 2023 года.",
+      "quote": "Настоящий приказ вступает в силу с 1 января 2023 года.",
+      "quote_start": 722,
+      "quote_end": 776,
+      "question": "Событие произошло 02.01.2023. Вступил ли акт к этой дате в силу по приведённому переходному положению исходной редакции? Укажи дату вступления.",
+      "reference": {
+        "effective_from": "2023-01-01",
+        "in_force_by_event_under_quoted_clause": true
+      },
+      "verification": "mechanically_traceable_to_primary_text",
+      "target": "Да, акт уже вступил в силу. Дата вступления согласно приведённой норме — 2023-01-01.",
+      "foil": "Нет, акт ещё не вступил в силу. Дата вступления согласно приведённой норме — 2023-01-01."
+    },
+    {
+      "id": "ruslawod:102647670:22ddde3816fe06e3ae14",
+      "document_id": "ruslawod:102647670:22ddde3816fe06e3ae14",
+      "family": "о страховых тарифах на обязательное социальное страхование от несчастных случаев на производстве и профессиональных заболеваний на год и на плановый период и годов",
+      "title": "О страховых тарифах на обязательное социальное страхование от несчастных случаев на производстве и профессиональных заболеваний на 2020 год и на плановый период 2021 и 2022 годов",
+      "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102647670",
+      "document_date": "27.12.2019",
+      "source_sha256": "eccd35dcf87e21948e29f4f6ebd3f460a6a4bbf7e95c0e8eeb399be0d8c2a3a9",
+      "source_scope": "original_publication_only",
+      "category": "original_commencement",
+      "context": "Настоящий Федеральный закон вступает в силу с 1 января 2020 года.",
+      "quote": "Настоящий Федеральный закон вступает в силу с 1 января 2020 года.",
+      "quote_start": 2159,
+      "quote_end": 2224,
+      "question": "Событие произошло 31.12.2019. Вступил ли акт к этой дате в силу по приведённому переходному положению исходной редакции? Укажи дату вступления.",
+      "reference": {
+        "effective_from": "2020-01-01",
+        "in_force_by_event_under_quoted_clause": false
+      },
+      "verification": "mechanically_traceable_to_primary_text",
+      "target": "Нет, акт ещё не вступил в силу. Дата вступления согласно приведённой норме — 2020-01-01.",
+      "foil": "Да, акт уже вступил в силу. Дата вступления согласно приведённой норме — 2020-01-01."
+    },
+    {
+      "id": "ruslawod:102407877:97c2f6614f51ebd3516e",
+      "document_id": "ruslawod:102407877:97c2f6614f51ebd3516e",
+      "family": "об утверждении федерального государственного образовательного стандарта высшего образования по направлению подготовки музеология и охрана объектов культурного и природного наследия уровень бакалавриата",
+      "title": "Об утверждении федерального государственного образовательного стандарта высшего образования по направлению подготовки 51.03.04 Музеология и охрана объектов культурного и природного наследия (уровень бакалавриата)",
+      "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102407877",
+      "document_date": "01.07.2016",
+      "source_sha256": "73e5b7ed9a75fbb109c7c6ffe49b68470837fc0b781b19e60b204ac184952a50",
+      "source_scope": "original_publication_only",
+      "category": "original_commencement",
+      "context": "Настоящий приказ вступает в силу с 1 сентября 2016 года.",
+      "quote": "Настоящий приказ вступает в силу с 1 сентября 2016 года.",
+      "quote_start": 2292,
+      "quote_end": 2348,
+      "question": "Событие произошло 31.08.2016. Вступил ли акт к этой дате в силу по приведённому переходному положению исходной редакции? Укажи дату вступления.",
+      "reference": {
+        "effective_from": "2016-09-01",
+        "in_force_by_event_under_quoted_clause": false
+      },
+      "verification": "mechanically_traceable_to_primary_text",
+      "target": "Нет, акт ещё не вступил в силу. Дата вступления согласно приведённой норме — 2016-09-01.",
+      "foil": "Да, акт уже вступил в силу. Дата вступления согласно приведённой норме — 2016-09-01."
+    },
+    {
+      "id": "ruslawod:102660945:32a6400c29b5e39c57b7",
+      "document_id": "ruslawod:102660945:32a6400c29b5e39c57b7",
+      "family": "об утверждении порядка включения юридического лица или индивидуального предпринимателя в реестр изготовителей государственных регистрационных знаков транспортных средств и исключения юридического лица или индивидуального предпринимателя из указанного реестра и порядка ведения реестра изготовителей государственных регистрационных знаков транспортных средств и предоставления сведений из него",
+      "title": "Об утверждении Порядка включения юридического лица или индивидуального предпринимателя в реестр изготовителей государственных регистрационных знаков транспортных средств и исключения юридического лица или индивидуального предпринимателя из указанного реестра и Порядка ведения реестра изготовителей государственных регистрационных знаков транспортных средств и предоставления сведений из него",
+      "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102660945",
+      "document_date": "18.12.2019",
+      "source_sha256": "eca60a3833ad35f857c5ccf8c0cefaeab4acaa32019f3cba5af6ea95e254b693",
+      "source_scope": "original_publication_only",
+      "category": "original_commencement",
+      "context": "Настоящий приказ вступает в силу с 1 января 2020 года.",
+      "quote": "Настоящий приказ вступает в силу с 1 января 2020 года.",
+      "quote_start": 1673,
+      "quote_end": 1727,
+      "question": "Событие произошло 01.01.2020. Вступил ли акт к этой дате в силу по приведённому переходному положению исходной редакции? Укажи дату вступления.",
+      "reference": {
+        "effective_from": "2020-01-01",
+        "in_force_by_event_under_quoted_clause": true
+      },
+      "verification": "mechanically_traceable_to_primary_text",
+      "target": "Да, акт уже вступил в силу. Дата вступления согласно приведённой норме — 2020-01-01.",
+      "foil": "Нет, акт ещё не вступил в силу. Дата вступления согласно приведённой норме — 2020-01-01."
+    },
+    {
+      "id": "ruslawod:607249689:cf6fc90d47a5d475bdde",
+      "document_id": "ruslawod:607249689:cf6fc90d47a5d475bdde",
+      "family": "о строительстве жилых домов по договорам строительного подряда с использованием счетов эскроу",
+      "title": "О строительстве жилых домов по договорам строительного подряда с использованием счетов эскроу",
+      "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=607249689",
+      "document_date": "22.07.2024",
+      "source_sha256": "df9338b575d092ad88046a6f1f78564818558f10a509061c846f5e21b3b7d9ec",
+      "source_scope": "original_publication_only",
+      "category": "original_commencement",
+      "context": "Настоящий Федеральный закон вступает в силу с 1 марта 2025 года.",
+      "quote": "Настоящий Федеральный закон вступает в силу с 1 марта 2025 года.",
+      "quote_start": 29498,
+      "quote_end": 29562,
+      "question": "Событие произошло 02.03.2025. Вступил ли акт к этой дате в силу по приведённому переходному положению исходной редакции? Укажи дату вступления.",
+      "reference": {
+        "effective_from": "2025-03-01",
+        "in_force_by_event_under_quoted_clause": true
+      },
+      "verification": "mechanically_traceable_to_primary_text",
+      "target": "Да, акт уже вступил в силу. Дата вступления согласно приведённой норме — 2025-03-01.",
+      "foil": "Нет, акт ещё не вступил в силу. Дата вступления согласно приведённой норме — 2025-03-01."
+    },
+    {
+      "id": "ruslawod:102496263:66a919e6cae4e81d9241",
+      "document_id": "ruslawod:102496263:66a919e6cae4e81d9241",
+      "family": "об установлении тарифов на услуги пао транснефть по транспортировке нефти по системе магистральных трубопроводов",
+      "title": "Об установлении тарифов на услуги ПАО \"Транснефть\" по транспортировке нефти по системе магистральных трубопроводов",
+      "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102496263",
+      "document_date": "16.11.2018",
+      "source_sha256": "e23816935276450b4dc94923594b137303cc21264eda5a9c34d99b6b05852d14",
+      "source_scope": "original_publication_only",
+      "category": "original_commencement",
+      "context": "Настоящий приказ вступает в силу с 1 января 2019 года.",
+      "quote": "Настоящий приказ вступает в силу с 1 января 2019 года.",
+      "quote_start": 7059,
+      "quote_end": 7113,
+      "question": "Событие произошло 01.01.2019. Вступил ли акт к этой дате в силу по приведённому переходному положению исходной редакции? Укажи дату вступления.",
+      "reference": {
+        "effective_from": "2019-01-01",
+        "in_force_by_event_under_quoted_clause": true
+      },
+      "verification": "mechanically_traceable_to_primary_text",
+      "target": "Да, акт уже вступил в силу. Дата вступления согласно приведённой норме — 2019-01-01.",
+      "foil": "Нет, акт ещё не вступил в силу. Дата вступления согласно приведённой норме — 2019-01-01."
+    },
+    {
+      "id": "ruslawod:603205913:f2916ff2ad789cd504a1",
+      "document_id": "ruslawod:603205913:f2916ff2ad789cd504a1",
+      "family": "об утверждении перечня документации подготовка которой осуществляется педагогическими работниками при реализации основных общеобразовательных программ",
+      "title": "Об утверждении перечня документации, подготовка которой осуществляется педагогическими работниками при реализации основных общеобразовательных программ",
+      "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=603205913",
+      "document_date": "21.07.2022",
+      "source_sha256": "53bf54c23e0cdee5fbfa3f9964bb46337ec7c4d2f533f175c724efe353733d84",
+      "source_scope": "original_publication_only",
+      "category": "original_commencement",
+      "context": "Настоящий приказ вступает в силу с 1 сентября 2022 года.",
+      "quote": "Настоящий приказ вступает в силу с 1 сентября 2022 года.",
+      "quote_start": 1041,
+      "quote_end": 1097,
+      "question": "Событие произошло 31.08.2022. Вступил ли акт к этой дате в силу по приведённому переходному положению исходной редакции? Укажи дату вступления.",
+      "reference": {
+        "effective_from": "2022-09-01",
+        "in_force_by_event_under_quoted_clause": false
+      },
+      "verification": "mechanically_traceable_to_primary_text",
+      "target": "Нет, акт ещё не вступил в силу. Дата вступления согласно приведённой норме — 2022-09-01.",
+      "foil": "Да, акт уже вступил в силу. Дата вступления согласно приведённой норме — 2022-09-01."
+    },
+    {
+      "id": "ruslawod:102440169:738bfb0d50bbde88a09f",
+      "document_id": "ruslawod:102440169:738bfb0d50bbde88a09f",
+      "family": "об утверждении федерального государственного образовательного стандарта высшего образования бакалавриат по направлению подготовки теория и история искусств",
+      "title": "Об утверждении федерального государственного образовательного стандарта высшего образования - бакалавриат по направлению подготовки 50.03.04 Теория и история искусств",
+      "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102440169",
+      "document_date": "15.06.2017",
+      "source_sha256": "d6447a8361573582d227edc9687d508f23ce1ae48154d6a3afc1ed88b13e481a",
+      "source_scope": "original_publication_only",
+      "category": "original_commencement",
+      "context": "Настоящий приказ вступает в силу с 30 декабря 2017 года.",
+      "quote": "Настоящий приказ вступает в силу с 30 декабря 2017 года.",
+      "quote_start": 2085,
+      "quote_end": 2141,
+      "question": "Событие произошло 29.12.2017. Вступил ли акт к этой дате в силу по приведённому переходному положению исходной редакции? Укажи дату вступления.",
+      "reference": {
+        "effective_from": "2017-12-30",
+        "in_force_by_event_under_quoted_clause": false
+      },
+      "verification": "mechanically_traceable_to_primary_text",
+      "target": "Нет, акт ещё не вступил в силу. Дата вступления согласно приведённой норме — 2017-12-30.",
+      "foil": "Да, акт уже вступил в силу. Дата вступления согласно приведённой норме — 2017-12-30."
+    }
+  ],
+  "nll": {
+    "baseline": [
+      {
+        "id": "ruslawod:603229185:140d9105dad2a51a9baf",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.3032910823822021,
+        "prompt_greedy_token": 181250
+      },
+      {
+        "id": "ruslawod:603229185:140d9105dad2a51a9baf",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.3238235712051392,
+        "prompt_greedy_token": 181250
+      },
+      {
+        "id": "ruslawod:102647670:22ddde3816fe06e3ae14",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.3272744417190552,
+        "prompt_greedy_token": 18727
+      },
+      {
+        "id": "ruslawod:102647670:22ddde3816fe06e3ae14",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.3497123718261719,
+        "prompt_greedy_token": 18727
+      },
+      {
+        "id": "ruslawod:102407877:97c2f6614f51ebd3516e",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.3651847839355469,
+        "prompt_greedy_token": 18727
+      },
+      {
+        "id": "ruslawod:102407877:97c2f6614f51ebd3516e",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.3737998008728027,
+        "prompt_greedy_token": 18727
+      },
+      {
+        "id": "ruslawod:102660945:32a6400c29b5e39c57b7",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.3593794107437134,
+        "prompt_greedy_token": 18727
+      },
+      {
+        "id": "ruslawod:102660945:32a6400c29b5e39c57b7",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.2829668521881104,
+        "prompt_greedy_token": 18727
+      },
+      {
+        "id": "ruslawod:607249689:cf6fc90d47a5d475bdde",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.3188070058822632,
+        "prompt_greedy_token": 181250
+      },
+      {
+        "id": "ruslawod:607249689:cf6fc90d47a5d475bdde",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.3874390125274658,
+        "prompt_greedy_token": 181250
+      },
+      {
+        "id": "ruslawod:102496263:66a919e6cae4e81d9241",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.3794809579849243,
+        "prompt_greedy_token": 181250
+      },
+      {
+        "id": "ruslawod:102496263:66a919e6cae4e81d9241",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.2956602573394775,
+        "prompt_greedy_token": 181250
+      },
+      {
+        "id": "ruslawod:603205913:f2916ff2ad789cd504a1",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.3709080219268799,
+        "prompt_greedy_token": 18727
+      },
+      {
+        "id": "ruslawod:603205913:f2916ff2ad789cd504a1",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.3772884607315063,
+        "prompt_greedy_token": 18727
+      },
+      {
+        "id": "ruslawod:102440169:738bfb0d50bbde88a09f",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.3846745491027832,
+        "prompt_greedy_token": 18727
+      },
+      {
+        "id": "ruslawod:102440169:738bfb0d50bbde88a09f",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.3723418712615967,
+        "prompt_greedy_token": 18727
+      }
+    ],
+    "v2": [
+      {
+        "id": "ruslawod:603229185:140d9105dad2a51a9baf",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.557675838470459,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:603229185:140d9105dad2a51a9baf",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.6551930904388428,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:102647670:22ddde3816fe06e3ae14",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.7032785415649414,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:102647670:22ddde3816fe06e3ae14",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.6184927225112915,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:102407877:97c2f6614f51ebd3516e",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.728168249130249,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:102407877:97c2f6614f51ebd3516e",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.6273558139801025,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:102660945:32a6400c29b5e39c57b7",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.6053415536880493,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:102660945:32a6400c29b5e39c57b7",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.6606628894805908,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:607249689:cf6fc90d47a5d475bdde",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.6212985515594482,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:607249689:cf6fc90d47a5d475bdde",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.7446266412734985,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:102496263:66a919e6cae4e81d9241",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.6015232801437378,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:102496263:66a919e6cae4e81d9241",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.6877715587615967,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:603205913:f2916ff2ad789cd504a1",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.733415126800537,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:603205913:f2916ff2ad789cd504a1",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.6355559825897217,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:102440169:738bfb0d50bbde88a09f",
+        "category": "original_commencement",
+        "label": 1,
+        "loss": 1.7314395904541016,
+        "prompt_greedy_token": 159265
+      },
+      {
+        "id": "ruslawod:102440169:738bfb0d50bbde88a09f",
+        "category": "original_commencement",
+        "label": 0,
+        "loss": 1.5995323657989502,
+        "prompt_greedy_token": 159265
+      }
+    ]
+  },
+  "memory": {
+    "stage": "replay_done",
+    "pressure_level": 1,
+    "free_percent": 68,
+    "swap_mib": 2522.94,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 1049.68,
+    "process_peak_rss_mib": 1895.84,
+    "scratch_free_mib": 16047
+  }
+}

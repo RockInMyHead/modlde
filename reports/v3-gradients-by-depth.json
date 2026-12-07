@@ -1,0 +1,35 @@
+{
+  "scope": "FFN LoRA rank8 gradient norm on one training act, not quality attribution",
+  "median_by_layer_band": {
+    "0-15": 0.10342143103480339,
+    "16-31": 0.135837160050869,
+    "32-47": 0.25122396647930145,
+    "48-63": 0.19095385074615479
+  },
+  "largest": [
+    {
+      "block": 48,
+      "gradient_l2": 0.4229452610015869
+    },
+    {
+      "block": 45,
+      "gradient_l2": 0.31352391839027405
+    },
+    {
+      "block": 44,
+      "gradient_l2": 0.30944013595581055
+    },
+    {
+      "block": 49,
+      "gradient_l2": 0.2977343499660492
+    },
+    {
+      "block": 47,
+      "gradient_l2": 0.2877233624458313
+    },
+    {
+      "block": 34,
+      "gradient_l2": 0.2850795090198517
+    }
+  ]
+}

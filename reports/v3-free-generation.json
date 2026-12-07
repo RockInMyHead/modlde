@@ -1,0 +1,79 @@
+{
+  "category": "commencement",
+  "document_id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+  "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102395248",
+  "prompt_shortened": true,
+  "max_tokens": 18,
+  "reference": {
+    "signing": "2016-03-09",
+    "boundary": "2016-04-28",
+    "event": "2016-05-15",
+    "qualifies": true
+  },
+  "seconds": 188.171,
+  "memory": {
+    "stage": "free_decode_finished",
+    "pressure_level": 1,
+    "free_percent": 70,
+    "swap_mib": 2522.94,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 1448.27,
+    "process_peak_rss_mib": 2177.3,
+    "scratch_free_mib": 16033
+  },
+  "responses": [
+    {
+      "arm": "base",
+      "answer": "Да, действовало.",
+      "token_ids": [
+        181250,
+        11,
+        149855,
+        158479,
+        150182,
+        13
+      ],
+      "exact_quote": false,
+      "first_token_seconds": 23.363,
+      "finish": "eos"
+    },
+    {
+      "arm": "reasoning",
+      "answer": "28.04.2016.\n28.04.",
+      "token_ids": [
+        17,
+        23,
+        13,
+        15,
+        19,
+        13,
+        17,
+        15,
+        16,
+        21,
+        13,
+        198,
+        17,
+        23,
+        13,
+        15,
+        19,
+        13
+      ],
+      "exact_quote": false,
+      "first_token_seconds": 23.37,
+      "finish": "length"
+    },
+    {
+      "arm": "lora",
+      "answer": "Да.",
+      "token_ids": [
+        181250,
+        13
+      ],
+      "exact_quote": false,
+      "first_token_seconds": 23.378,
+      "finish": "eos"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "seed": 271263,
+  "counts_per_category": {
+    "deferred": {
+      "train": 4,
+      "dev": 2,
+      "test": 4
+    },
+    "retroactive": {
+      "train": 4,
+      "dev": 2,
+      "test": 4
+    },
+    "commencement": {
+      "train": 4,
+      "dev": 2,
+      "test": 4
+    },
+    "publication_unknown": {
+      "train": 4,
+      "dev": 2,
+      "test": 2
+    }
+  },
+  "method": "original clauses, date-order counterfactuals",
+  "train": {
+    "count": 16,
+    "sha256": "3f46e084782916b706b47ffe2c8f1d91a7d55dd615d72c176b0c24dbebf4f2b6"
+  },
+  "dev": {
+    "count": 8,
+    "sha256": "633124857fc588b384fb8354faed2cf3c3975d3ec9bc4a9c33f335182f78b537"
+  },
+  "test": {
+    "count": 14,
+    "sha256": "ec0cdba74e52a6f8f7e981e92c89afbb7a93bf40404d725c9f7f2f4f3f842f3c"
+  }
+}

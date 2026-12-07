@@ -1,0 +1,61 @@
+{
+  "layerwise": {
+    "False": {
+      "loss_max_abs": 0.0,
+      "input_gradient_max_abs": 0.0,
+      "parameter_gradient_max_abs": 0.0
+    },
+    "True": {
+      "loss_max_abs": 0.0,
+      "input_gradient_max_abs": 0.0,
+      "parameter_gradient_max_abs": 0.0
+    }
+  },
+  "native_delta": {
+    "1": {
+      "outputs_y_conv_state": [
+        2.682209014892578e-07,
+        2.384185791015625e-07,
+        4.470348358154297e-08
+      ],
+      "gradients_input_conv_state_weights": [
+        3.725290298461914e-07,
+        5.21540641784668e-08,
+        5.960464477539063e-08,
+        6.258487701416016e-07,
+        1.1920928955078125e-07
+      ],
+      "parameter_sgd_max_abs": 1.4901161193847656e-08
+    },
+    "3": {
+      "outputs_y_conv_state": [
+        9.685754776000977e-08,
+        1.4901161193847656e-07,
+        2.2351741790771484e-08
+      ],
+      "gradients_input_conv_state_weights": [
+        1.1920928955078125e-07,
+        0.0,
+        0.0,
+        8.940696716308594e-08,
+        2.9802322387695312e-08
+      ],
+      "parameter_sgd_max_abs": 1.4901161193847656e-08
+    },
+    "4": {
+      "outputs_y_conv_state": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradients_input_conv_state_weights": [
+        2.9802322387695312e-08,
+        0.0,
+        0.0,
+        5.960464477539063e-08,
+        1.4901161193847656e-08
+      ],
+      "parameter_sgd_max_abs": 1.4901161193847656e-08
+    }
+  }
+}

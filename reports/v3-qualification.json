@@ -1,0 +1,51 @@
+{
+  "archival": {
+    "free_quote": {
+      "count": 300,
+      "exact_source_verified": 300,
+      "question_templates": 1,
+      "labels": {},
+      "qualification": "literal exact-match control"
+    },
+    "analysis_extension": {
+      "count": 80,
+      "exact_source_verified": 80,
+      "question_templates": 1,
+      "labels": {},
+      "qualification": "legal-effect gold needs independent semantic review"
+    },
+    "contradiction": {
+      "count": 200,
+      "exact_source_verified": 200,
+      "question_templates": 1,
+      "labels": {
+        "А": 113,
+        "Б": 87
+      },
+      "qualification": "syntactic contrast only; legal semantics unreviewed"
+    },
+    "insufficiency": {
+      "count": 200,
+      "exact_source_verified": 200,
+      "question_templates": 1,
+      "labels": {},
+      "qualification": "single repeated missing-date pattern"
+    },
+    "original_commencement": {
+      "count": 100,
+      "exact_source_verified": 100,
+      "question_templates": 1,
+      "labels": {
+        "False": 44,
+        "True": 56
+      },
+      "qualification": "date comparison within the quoted original clause"
+    }
+  },
+  "count_rechecked": 880,
+  "court": {
+    "open_candidates": 500,
+    "multi_step_candidates": 200,
+    "independently_reworked_against_full_act": 2
+  }
+}

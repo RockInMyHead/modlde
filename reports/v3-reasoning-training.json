@@ -1,0 +1,78 @@
+{
+  "identity": {
+    "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+    "train": "3f46e084782916b706b47ffe2c8f1d91a7d55dd615d72c176b0c24dbebf4f2b6",
+    "dev": "633124857fc588b384fb8354faed2cf3c3975d3ec9bc4a9c33f335182f78b537",
+    "width": 128,
+    "iterations": 1,
+    "rate": 0.0002,
+    "epochs": 2
+  },
+  "baseline": {
+    "pairs": 8,
+    "preferred_true": 3,
+    "rate": 0.375,
+    "mean_gold_nll": 1.1033448353409767,
+    "mean_foil_nll": 1.0640659481287003
+  },
+  "ssd": {
+    "identity": "4dae2a995b6423e5919d2b590c1e9faac7d7905ef9557f7fda504f6e8fa7d5d9",
+    "boundary": 63,
+    "bytes": 123078329,
+    "total_written": 7753934727
+  },
+  "reasoning": {
+    "epoch": 2,
+    "updates": 8,
+    "resumed_at": 0,
+    "parameters": 1315841,
+    "parameters_changed": 1315841,
+    "sha256": "5343b59a4e89e4e634d051a1d2b3ea8a1f6888e0425c364a9a6a7aaa6df81b65",
+    "initial_nll": 1.4319067001342773,
+    "dev": {
+      "pairs": 8,
+      "preferred_true": 6,
+      "rate": 0.75,
+      "mean_gold_nll": 0.48737766221165657,
+      "mean_foil_nll": 0.6264174319803715
+    },
+    "seconds": 45.39,
+    "memory": {
+      "stage": "reasoning_finished",
+      "pressure_level": 1,
+      "free_percent": 67,
+      "swap_mib": 2538.94,
+      "swap_delta_mib": -8.0,
+      "mlx_peak_mib": 1683.35,
+      "process_peak_rss_mib": 1962.12,
+      "scratch_free_mib": 17120
+    }
+  },
+  "lora": {
+    "epoch": 2,
+    "updates": 8,
+    "resumed_at": 0,
+    "parameters": 1318912,
+    "parameters_changed": 1318912,
+    "sha256": "2486824cdd0be252de4d3b3cc44307f3845e80d6cfd99caca4197534095df9d8",
+    "initial_nll": 1.4319067001342773,
+    "dev": {
+      "pairs": 8,
+      "preferred_true": 7,
+      "rate": 0.875,
+      "mean_gold_nll": 0.16779702622443438,
+      "mean_foil_nll": 0.38589200377464294
+    },
+    "seconds": 44.89,
+    "memory": {
+      "stage": "lora_finished",
+      "pressure_level": 1,
+      "free_percent": 67,
+      "swap_mib": 2538.94,
+      "swap_delta_mib": -8.0,
+      "mlx_peak_mib": 1703.47,
+      "process_peak_rss_mib": 1962.12,
+      "scratch_free_mib": 17084
+    }
+  }
+}

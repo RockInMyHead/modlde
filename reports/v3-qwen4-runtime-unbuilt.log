@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/checkpoints/qwen4-runtime-source/mlx_lm/__init__.py", line 5, in <module>
+    from ._version import __version__
+ModuleNotFoundError: No module named 'mlx_lm._version'

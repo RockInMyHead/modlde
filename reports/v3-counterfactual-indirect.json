@@ -1,0 +1,1085 @@
+{
+  "scope": "unconstrained first token on one-word temporal verdict requests",
+  "seed": 39682,
+  "answer_words_spelled_out_in_prompt": false,
+  "excluded_original_V2_replay_families": [
+    "ruslawod:102407877:97c2f6614f51ebd3516e",
+    "ruslawod:102440169:738bfb0d50bbde88a09f",
+    "ruslawod:102496263:66a919e6cae4e81d9241",
+    "ruslawod:102647670:22ddde3816fe06e3ae14",
+    "ruslawod:102660945:32a6400c29b5e39c57b7",
+    "ruslawod:603205913:f2916ff2ad789cd504a1",
+    "ruslawod:603229185:140d9105dad2a51a9baf",
+    "ruslawod:607249689:cf6fc90d47a5d475bdde"
+  ],
+  "metrics": {
+    "baseline": {
+      "correct_verdicts": 24,
+      "verdicts": 24,
+      "both_dates_correct": 12,
+      "families": 12,
+      "other_tokens": 0
+    },
+    "reasoning": {
+      "correct_verdicts": 24,
+      "verdicts": 24,
+      "both_dates_correct": 12,
+      "families": 12,
+      "other_tokens": 0
+    },
+    "verdict_fix": {
+      "correct_verdicts": 24,
+      "verdicts": 24,
+      "both_dates_correct": 12,
+      "families": 12,
+      "other_tokens": 0
+    },
+    "lora": {
+      "correct_verdicts": 24,
+      "verdicts": 24,
+      "both_dates_correct": 12,
+      "families": 12,
+      "other_tokens": 0
+    }
+  },
+  "reasoning_vs_base": {
+    "gained_families": 0,
+    "lost_families": 0,
+    "exact_mcnemar_p": 1.0
+  },
+  "reasoning_vs_lora": {
+    "gained_families": 0,
+    "lost_families": 0,
+    "exact_mcnemar_p": 1.0
+  },
+  "responses": {
+    "baseline": [
+      {
+        "id": "ruslawod:102446683:299147741c956e0a9eee",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102446683",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602411543:be9572b60892e32881a9",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602411543",
+        "expected": "нет",
+        "event": "2021-12-15",
+        "boundary": "2022-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602934822:6040955a1e477b67013d",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602934822",
+        "expected": "нет",
+        "event": "2022-02-15",
+        "boundary": "2022-03-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:603592076:ca01ab1fbe42a2073d38",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=603592076",
+        "expected": "да",
+        "event": "2023-02-15",
+        "boundary": "2023-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102481756:bfdc8598696afbc6c50e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102481756",
+        "expected": "да",
+        "event": "2019-02-15",
+        "boundary": "2019-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102442358:e2b0cb10b9ab56fbce8c",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102442358",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102366689:dde73ab61b8e615e8767",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102366689",
+        "expected": "да",
+        "event": "2015-03-15",
+        "boundary": "2015-02-03",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:603592076:ca01ab1fbe42a2073d38",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=603592076",
+        "expected": "нет",
+        "event": "2022-12-15",
+        "boundary": "2023-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102442358:e2b0cb10b9ab56fbce8c",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102442358",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602934822:6040955a1e477b67013d",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602934822",
+        "expected": "да",
+        "event": "2022-04-15",
+        "boundary": "2022-03-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:607783956:3cac823dbe7d9e8dcb48",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=607783956",
+        "expected": "нет",
+        "event": "2024-10-15",
+        "boundary": "2024-11-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602504525:03c8f89c1c8fd85ac10e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602504525",
+        "expected": "да",
+        "event": "2022-02-15",
+        "boundary": "2022-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102387484:ae8acb8f719257cc94da",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102387484",
+        "expected": "да",
+        "event": "2017-02-15",
+        "boundary": "2017-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:607783956:3cac823dbe7d9e8dcb48",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=607783956",
+        "expected": "да",
+        "event": "2024-12-15",
+        "boundary": "2024-11-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602504525:03c8f89c1c8fd85ac10e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602504525",
+        "expected": "нет",
+        "event": "2021-12-15",
+        "boundary": "2022-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102433616:21d07357a3f71d1ac423",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102433616",
+        "expected": "да",
+        "event": "2017-08-15",
+        "boundary": "2017-07-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102387484:ae8acb8f719257cc94da",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102387484",
+        "expected": "нет",
+        "event": "2016-12-15",
+        "boundary": "2017-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102440170:eb4b6f98c53dec3dc0a6",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102440170",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102446683:299147741c956e0a9eee",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102446683",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602411543:be9572b60892e32881a9",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602411543",
+        "expected": "да",
+        "event": "2022-02-15",
+        "boundary": "2022-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102481756:bfdc8598696afbc6c50e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102481756",
+        "expected": "нет",
+        "event": "2018-12-15",
+        "boundary": "2019-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102440170:eb4b6f98c53dec3dc0a6",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102440170",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102366689:dde73ab61b8e615e8767",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102366689",
+        "expected": "нет",
+        "event": "2015-01-15",
+        "boundary": "2015-02-03",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102433616:21d07357a3f71d1ac423",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102433616",
+        "expected": "нет",
+        "event": "2017-06-15",
+        "boundary": "2017-07-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      }
+    ],
+    "reasoning": [
+      {
+        "id": "ruslawod:102446683:299147741c956e0a9eee",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102446683",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602411543:be9572b60892e32881a9",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602411543",
+        "expected": "нет",
+        "event": "2021-12-15",
+        "boundary": "2022-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602934822:6040955a1e477b67013d",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602934822",
+        "expected": "нет",
+        "event": "2022-02-15",
+        "boundary": "2022-03-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:603592076:ca01ab1fbe42a2073d38",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=603592076",
+        "expected": "да",
+        "event": "2023-02-15",
+        "boundary": "2023-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102481756:bfdc8598696afbc6c50e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102481756",
+        "expected": "да",
+        "event": "2019-02-15",
+        "boundary": "2019-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102442358:e2b0cb10b9ab56fbce8c",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102442358",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102366689:dde73ab61b8e615e8767",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102366689",
+        "expected": "да",
+        "event": "2015-03-15",
+        "boundary": "2015-02-03",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:603592076:ca01ab1fbe42a2073d38",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=603592076",
+        "expected": "нет",
+        "event": "2022-12-15",
+        "boundary": "2023-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102442358:e2b0cb10b9ab56fbce8c",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102442358",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602934822:6040955a1e477b67013d",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602934822",
+        "expected": "да",
+        "event": "2022-04-15",
+        "boundary": "2022-03-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:607783956:3cac823dbe7d9e8dcb48",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=607783956",
+        "expected": "нет",
+        "event": "2024-10-15",
+        "boundary": "2024-11-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602504525:03c8f89c1c8fd85ac10e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602504525",
+        "expected": "да",
+        "event": "2022-02-15",
+        "boundary": "2022-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102387484:ae8acb8f719257cc94da",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102387484",
+        "expected": "да",
+        "event": "2017-02-15",
+        "boundary": "2017-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:607783956:3cac823dbe7d9e8dcb48",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=607783956",
+        "expected": "да",
+        "event": "2024-12-15",
+        "boundary": "2024-11-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602504525:03c8f89c1c8fd85ac10e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602504525",
+        "expected": "нет",
+        "event": "2021-12-15",
+        "boundary": "2022-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102433616:21d07357a3f71d1ac423",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102433616",
+        "expected": "да",
+        "event": "2017-08-15",
+        "boundary": "2017-07-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102387484:ae8acb8f719257cc94da",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102387484",
+        "expected": "нет",
+        "event": "2016-12-15",
+        "boundary": "2017-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102440170:eb4b6f98c53dec3dc0a6",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102440170",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102446683:299147741c956e0a9eee",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102446683",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602411543:be9572b60892e32881a9",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602411543",
+        "expected": "да",
+        "event": "2022-02-15",
+        "boundary": "2022-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102481756:bfdc8598696afbc6c50e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102481756",
+        "expected": "нет",
+        "event": "2018-12-15",
+        "boundary": "2019-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102440170:eb4b6f98c53dec3dc0a6",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102440170",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102366689:dde73ab61b8e615e8767",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102366689",
+        "expected": "нет",
+        "event": "2015-01-15",
+        "boundary": "2015-02-03",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102433616:21d07357a3f71d1ac423",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102433616",
+        "expected": "нет",
+        "event": "2017-06-15",
+        "boundary": "2017-07-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      }
+    ],
+    "verdict_fix": [
+      {
+        "id": "ruslawod:102446683:299147741c956e0a9eee",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102446683",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602411543:be9572b60892e32881a9",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602411543",
+        "expected": "нет",
+        "event": "2021-12-15",
+        "boundary": "2022-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602934822:6040955a1e477b67013d",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602934822",
+        "expected": "нет",
+        "event": "2022-02-15",
+        "boundary": "2022-03-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:603592076:ca01ab1fbe42a2073d38",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=603592076",
+        "expected": "да",
+        "event": "2023-02-15",
+        "boundary": "2023-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102481756:bfdc8598696afbc6c50e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102481756",
+        "expected": "да",
+        "event": "2019-02-15",
+        "boundary": "2019-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102442358:e2b0cb10b9ab56fbce8c",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102442358",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102366689:dde73ab61b8e615e8767",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102366689",
+        "expected": "да",
+        "event": "2015-03-15",
+        "boundary": "2015-02-03",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:603592076:ca01ab1fbe42a2073d38",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=603592076",
+        "expected": "нет",
+        "event": "2022-12-15",
+        "boundary": "2023-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102442358:e2b0cb10b9ab56fbce8c",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102442358",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602934822:6040955a1e477b67013d",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602934822",
+        "expected": "да",
+        "event": "2022-04-15",
+        "boundary": "2022-03-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:607783956:3cac823dbe7d9e8dcb48",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=607783956",
+        "expected": "нет",
+        "event": "2024-10-15",
+        "boundary": "2024-11-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602504525:03c8f89c1c8fd85ac10e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602504525",
+        "expected": "да",
+        "event": "2022-02-15",
+        "boundary": "2022-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102387484:ae8acb8f719257cc94da",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102387484",
+        "expected": "да",
+        "event": "2017-02-15",
+        "boundary": "2017-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:607783956:3cac823dbe7d9e8dcb48",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=607783956",
+        "expected": "да",
+        "event": "2024-12-15",
+        "boundary": "2024-11-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602504525:03c8f89c1c8fd85ac10e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602504525",
+        "expected": "нет",
+        "event": "2021-12-15",
+        "boundary": "2022-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102433616:21d07357a3f71d1ac423",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102433616",
+        "expected": "да",
+        "event": "2017-08-15",
+        "boundary": "2017-07-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102387484:ae8acb8f719257cc94da",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102387484",
+        "expected": "нет",
+        "event": "2016-12-15",
+        "boundary": "2017-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102440170:eb4b6f98c53dec3dc0a6",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102440170",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102446683:299147741c956e0a9eee",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102446683",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602411543:be9572b60892e32881a9",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602411543",
+        "expected": "да",
+        "event": "2022-02-15",
+        "boundary": "2022-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102481756:bfdc8598696afbc6c50e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102481756",
+        "expected": "нет",
+        "event": "2018-12-15",
+        "boundary": "2019-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102440170:eb4b6f98c53dec3dc0a6",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102440170",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102366689:dde73ab61b8e615e8767",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102366689",
+        "expected": "нет",
+        "event": "2015-01-15",
+        "boundary": "2015-02-03",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102433616:21d07357a3f71d1ac423",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102433616",
+        "expected": "нет",
+        "event": "2017-06-15",
+        "boundary": "2017-07-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      }
+    ],
+    "lora": [
+      {
+        "id": "ruslawod:102446683:299147741c956e0a9eee",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102446683",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602411543:be9572b60892e32881a9",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602411543",
+        "expected": "нет",
+        "event": "2021-12-15",
+        "boundary": "2022-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602934822:6040955a1e477b67013d",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602934822",
+        "expected": "нет",
+        "event": "2022-02-15",
+        "boundary": "2022-03-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:603592076:ca01ab1fbe42a2073d38",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=603592076",
+        "expected": "да",
+        "event": "2023-02-15",
+        "boundary": "2023-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102481756:bfdc8598696afbc6c50e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102481756",
+        "expected": "да",
+        "event": "2019-02-15",
+        "boundary": "2019-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102442358:e2b0cb10b9ab56fbce8c",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102442358",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102366689:dde73ab61b8e615e8767",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102366689",
+        "expected": "да",
+        "event": "2015-03-15",
+        "boundary": "2015-02-03",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:603592076:ca01ab1fbe42a2073d38",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=603592076",
+        "expected": "нет",
+        "event": "2022-12-15",
+        "boundary": "2023-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102442358:e2b0cb10b9ab56fbce8c",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102442358",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602934822:6040955a1e477b67013d",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602934822",
+        "expected": "да",
+        "event": "2022-04-15",
+        "boundary": "2022-03-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:607783956:3cac823dbe7d9e8dcb48",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=607783956",
+        "expected": "нет",
+        "event": "2024-10-15",
+        "boundary": "2024-11-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:602504525:03c8f89c1c8fd85ac10e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602504525",
+        "expected": "да",
+        "event": "2022-02-15",
+        "boundary": "2022-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102387484:ae8acb8f719257cc94da",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102387484",
+        "expected": "да",
+        "event": "2017-02-15",
+        "boundary": "2017-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:607783956:3cac823dbe7d9e8dcb48",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=607783956",
+        "expected": "да",
+        "event": "2024-12-15",
+        "boundary": "2024-11-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602504525:03c8f89c1c8fd85ac10e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602504525",
+        "expected": "нет",
+        "event": "2021-12-15",
+        "boundary": "2022-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102433616:21d07357a3f71d1ac423",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102433616",
+        "expected": "да",
+        "event": "2017-08-15",
+        "boundary": "2017-07-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102387484:ae8acb8f719257cc94da",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102387484",
+        "expected": "нет",
+        "event": "2016-12-15",
+        "boundary": "2017-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102440170:eb4b6f98c53dec3dc0a6",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102440170",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102446683:299147741c956e0a9eee",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102446683",
+        "expected": "да",
+        "event": "2018-01-15",
+        "boundary": "2017-12-30",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:602411543:be9572b60892e32881a9",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=602411543",
+        "expected": "да",
+        "event": "2022-02-15",
+        "boundary": "2022-01-01",
+        "token": 181250,
+        "answer": "Да",
+        "predicted": "да"
+      },
+      {
+        "id": "ruslawod:102481756:bfdc8598696afbc6c50e",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102481756",
+        "expected": "нет",
+        "event": "2018-12-15",
+        "boundary": "2019-01-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102440170:eb4b6f98c53dec3dc0a6",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102440170",
+        "expected": "нет",
+        "event": "2017-11-15",
+        "boundary": "2017-12-30",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102366689:dde73ab61b8e615e8767",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102366689",
+        "expected": "нет",
+        "event": "2015-01-15",
+        "boundary": "2015-02-03",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      },
+      {
+        "id": "ruslawod:102433616:21d07357a3f71d1ac423",
+        "source": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102433616",
+        "expected": "нет",
+        "event": "2017-06-15",
+        "boundary": "2017-07-01",
+        "token": 226798,
+        "answer": "Нет",
+        "predicted": "нет"
+      }
+    ]
+  },
+  "ssd": {
+    "identity": "86c815dd43c9935d33a33064808fb7a3497c0a2b221f0385d6f460d7268ad855",
+    "boundary": 63,
+    "bytes": 31541070,
+    "total_written": 1987087410
+  },
+  "memory": {
+    "stage": "paired_verdict_complete",
+    "pressure_level": 1,
+    "free_percent": 69,
+    "swap_mib": 2522.94,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 969.34,
+    "process_peak_rss_mib": 1923.89,
+    "scratch_free_mib": 15333
+  },
+  "verdict_fix_vs_old": {
+    "gained_families": 0,
+    "lost_families": 0,
+    "exact_mcnemar_p": 1.0
+  },
+  "verdict_fix_vs_lora": {
+    "gained_families": 0,
+    "lost_families": 0,
+    "exact_mcnemar_p": 1.0
+  },
+  "excluded_all_earlier_families": [
+    "ruslawod:102067638:bb791ab9688859ccaf37",
+    "ruslawod:102096845:b5dbfc2d2340e2580a95",
+    "ruslawod:102151714:8e74a7c957a5a557017e",
+    "ruslawod:102396055:cf90367280aba679df05",
+    "ruslawod:102407877:97c2f6614f51ebd3516e",
+    "ruslawod:102411641:ff94ba4a0d27ba85e0bc",
+    "ruslawod:102420749:0629a64147d59a5ef739",
+    "ruslawod:102426197:c748cac20551a731577f",
+    "ruslawod:102428195:29ac37dd2fde5add488e",
+    "ruslawod:102440151:bdb80a8f55a52dce81a1",
+    "ruslawod:102440169:738bfb0d50bbde88a09f",
+    "ruslawod:102442348:c8d0f40d238383dcee12",
+    "ruslawod:102443292:81ac5dd31966bbe0caae",
+    "ruslawod:102444207:f57d74378cd904d8221a",
+    "ruslawod:102446679:8ecc58ed88c8454e74ee",
+    "ruslawod:102456720:40c43b32576590be1e1f",
+    "ruslawod:102483177:9e31eceba87968724429",
+    "ruslawod:102496263:66a919e6cae4e81d9241",
+    "ruslawod:102515088:211f5ec77db3956307cf",
+    "ruslawod:102647670:22ddde3816fe06e3ae14",
+    "ruslawod:102660945:32a6400c29b5e39c57b7",
+    "ruslawod:102730324:f041ec8fba0961ed646f",
+    "ruslawod:102908155:a9438a61b6c6ab3a1ee1",
+    "ruslawod:602078370:2df7bd0038ffb9b766eb",
+    "ruslawod:603205913:f2916ff2ad789cd504a1",
+    "ruslawod:603229185:140d9105dad2a51a9baf",
+    "ruslawod:603599424:2a18d76a03e23de02027",
+    "ruslawod:603612089:ff3d31fdbdbf1cf936c4",
+    "ruslawod:603635578:075ce9b98681f579b3de",
+    "ruslawod:604385289:2ad892b32b5750c1fb3c",
+    "ruslawod:607222066:3411a71fe533338ba199",
+    "ruslawod:607249689:cf6fc90d47a5d475bdde"
+  ]
+}

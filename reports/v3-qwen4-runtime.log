@@ -1,0 +1,7 @@
+{"commit": "9e1accb772d078c8702a5173b0ba4dfc3d50d030", "module": "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/.venv-qwen4/lib/python3.12/site-packages/mlx_lm/models/qwen4_exp/__init__.py", "alias": "qwen4_exp", "device": "Device(cpu, 0)", "version": "0.1.dev1+g9e1accb77"}
+test_qwen4_exp (<run_path>.TestModels.test_qwen4_exp) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 11.022s
+
+OK

@@ -1,0 +1,35 @@
+{
+  "layers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "same_activation_bits": true,
+  "maximum_buffer_mib": 256,
+  "number_of_buffers": 2,
+  "seconds": {
+    "serial": [
+      1.0438947079819627,
+      0.8695109160034917
+    ],
+    "double_buffered": [
+      0.6551610830356367,
+      0.6364105840330012
+    ]
+  },
+  "median_seconds": {
+    "serial": 0.9567028119927272,
+    "double_buffered": 0.645785833534319
+  },
+  "memory": {
+    "stage": "prefetch_done",
+    "pressure_level": 1,
+    "free_percent": 75,
+    "swap_mib": 2522.94,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 256.94,
+    "process_peak_rss_mib": 1000.25,
+    "scratch_free_mib": 15364
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "archive": "../legal-local-pilot/recovery/data/all_acts.sqlite",
+  "provenance": "RusLawOD original public acts",
+  "excluded_manifests": [
+    {
+      "path": "../../outputs/vindex-law-sft/data/provenance.jsonl",
+      "sha256": "c19956104f4d5d33f73edbf39c1c4a255b09dca769c6ef3ec34a3ae23dcff6b9"
+    },
+    {
+      "path": "data/train.jsonl",
+      "sha256": "071ca3aebee9cff79188c11705f56a1ba53923e5586d79e6f1f406e802933d67"
+    },
+    {
+      "path": "data/validation.jsonl",
+      "sha256": "b43863b4ebf2facc6b42ecb7c0cc6cc1502baf2e8d8fdb0464c2a5e7831da9f5"
+    },
+    {
+      "path": "data/test.jsonl",
+      "sha256": "6ab8548d77688f0322b2889ee45f84695fae6c21cc6d84ffa948b1690e33b38a"
+    },
+    {
+      "path": "data-open27/train.jsonl",
+      "sha256": "ffc968cfa6b7067065a9c6ab42dd697d6cf3e37efa9614ac3c33117640c237d0"
+    },
+    {
+      "path": "data-open27/dev.jsonl",
+      "sha256": "5624cc18613d133c0483cf83371675223fed583054a12162c3dbb445d0d70c06"
+    },
+    {
+      "path": "data-open27/test.jsonl",
+      "sha256": "009983e66c2405864f4cd68cff6311246b89a91086dafe14a982bdf730176e4d"
+    },
+    {
+      "path": "data-open27/free_quote.jsonl",
+      "sha256": "7b7f57c9c500f0c649c9a940f001b665eeddf273d19452d05c7240b63fe844f9"
+    },
+    {
+      "path": "data-open27/analysis_extension.jsonl",
+      "sha256": "da32b5f1c0d9512245924987dc4568d8eb687cb3afd180f55a77dfe209c6dfcc"
+    },
+    {
+      "path": "data-open27-expanded/contradiction.jsonl",
+      "sha256": "743662c003527f4bb86d40c01bd2b9d8161ca51046f408657735d00d5b2fdb01"
+    },
+    {
+      "path": "data-open27-expanded/insufficiency.jsonl",
+      "sha256": "0f686ad5270350ba4c10166d2a02417b242ffca2bad57dbd162b53ac63199390"
+    },
+    {
+      "path": "data-open27-expanded/original_commencement.jsonl",
+      "sha256": "e023b721ffd069022192f7c81c6e549566a26f565d114cc32612a08bdd88c80f"
+    }
+  ],
+  "accepted": {
+    "seed": 271263,
+    "counts_per_category": {
+      "deferred": {
+        "train": 4,
+        "dev": 2,
+        "test": 4
+      },
+      "retroactive": {
+        "train": 4,
+        "dev": 2,
+        "test": 4
+      },
+      "commencement": {
+        "train": 4,
+        "dev": 2,
+        "test": 4
+      },
+      "publication_unknown": {
+        "train": 4,
+        "dev": 2,
+        "test": 2
+      }
+    },
+    "method": "original clauses, date-order counterfactuals",
+    "train": {
+      "count": 16,
+      "sha256": "3f46e084782916b706b47ffe2c8f1d91a7d55dd615d72c176b0c24dbebf4f2b6"
+    },
+    "dev": {
+      "count": 8,
+      "sha256": "633124857fc588b384fb8354faed2cf3c3975d3ec9bc4a9c33f335182f78b537"
+    },
+    "test": {
+      "count": 14,
+      "sha256": "ec0cdba74e52a6f8f7e981e92c89afbb7a93bf40404d725c9f7f2f4f3f842f3c"
+    }
+  },
+  "rejected": {
+    "seed": 271263,
+    "counts_per_category": {
+      "train": 5,
+      "dev": 2,
+      "test": 4
+    },
+    "method": "original clauses, date-boundary counterfactuals",
+    "train": {
+      "count": 20,
+      "sha256": "b69d4a0f39bef96068e65ec24f31c4b8bc45fc3101957ec6c8e8106b82344e8f"
+    },
+    "dev": {
+      "count": 8,
+      "sha256": "ec836662ae083815f331123ac3a1d00467c591826900200a2dd013e68afb03fa"
+    },
+    "test": {
+      "count": 16,
+      "sha256": "e05a130dc89e50d2adc91ec4417e09cfe81a25cfbb5a867e2e3ce00b1dea14f1"
+    }
+  },
+  "rejection": "day-of-month shortcut and duplicated if compared with dev; discarded before all gradient updates"
+}

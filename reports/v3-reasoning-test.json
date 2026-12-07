@@ -1,0 +1,1343 @@
+{
+  "test_sha256": "ec0cdba74e52a6f8f7e981e92c89afbb7a93bf40404d725c9f7f2f4f3f842f3c",
+  "selected_primary": "reasoning_1",
+  "metrics": {
+    "baseline": {
+      "pairs": 14,
+      "preferred_true": 7,
+      "rate": 0.5,
+      "mean_gold_nll": 1.069081770522254,
+      "mean_foil_nll": 1.0380309224128723
+    },
+    "reasoning_1": {
+      "pairs": 14,
+      "preferred_true": 11,
+      "rate": 0.7857142857142857,
+      "mean_gold_nll": 0.47068654213632855,
+      "mean_foil_nll": 0.5508085340261459
+    },
+    "reasoning_2": {
+      "pairs": 14,
+      "preferred_true": 11,
+      "rate": 0.7857142857142857,
+      "mean_gold_nll": 0.9849635320050376,
+      "mean_foil_nll": 1.0896871898855482
+    },
+    "reasoning_4": {
+      "pairs": 14,
+      "preferred_true": 10,
+      "rate": 0.7142857142857143,
+      "mean_gold_nll": 2.812925270625523,
+      "mean_foil_nll": 2.9277499743870328
+    },
+    "lora": {
+      "pairs": 14,
+      "preferred_true": 12,
+      "rate": 0.8571428571428571,
+      "mean_gold_nll": 0.16748334733503206,
+      "mean_foil_nll": 0.29186398376311573
+    }
+  },
+  "by_category": {
+    "baseline": {
+      "commencement": {
+        "pairs": 4,
+        "preferred_true": 3,
+        "rate": 0.75,
+        "mean_gold_nll": 0.9200637340545654,
+        "mean_foil_nll": 0.9461910724639893
+      },
+      "deferred": {
+        "pairs": 4,
+        "preferred_true": 2,
+        "rate": 0.5,
+        "mean_gold_nll": 1.1154445707798004,
+        "mean_foil_nll": 1.102640837430954
+      },
+      "publication_unknown": {
+        "pairs": 2,
+        "preferred_true": 0,
+        "rate": 0.0,
+        "mean_gold_nll": 1.3723691701889038,
+        "mean_foil_nll": 1.1064861416816711
+      },
+      "retroactive": {
+        "pairs": 4,
+        "preferred_true": 2,
+        "rate": 0.5,
+        "mean_gold_nll": 1.0200933068990707,
+        "mean_foil_nll": 1.0310332477092743
+      }
+    },
+    "reasoning_1": {
+      "commencement": {
+        "pairs": 4,
+        "preferred_true": 4,
+        "rate": 1.0,
+        "mean_gold_nll": 0.37431012839078903,
+        "mean_foil_nll": 0.4158899858593941
+      },
+      "deferred": {
+        "pairs": 4,
+        "preferred_true": 2,
+        "rate": 0.5,
+        "mean_gold_nll": 0.5715941190719604,
+        "mean_foil_nll": 0.5771998465061188
+      },
+      "publication_unknown": {
+        "pairs": 2,
+        "preferred_true": 2,
+        "rate": 1.0,
+        "mean_gold_nll": 0.5862070024013519,
+        "mean_foil_nll": 0.9910827577114105
+      },
+      "retroactive": {
+        "pairs": 4,
+        "preferred_true": 3,
+        "rate": 0.75,
+        "mean_gold_nll": 0.4083951488137245,
+        "mean_foil_nll": 0.43919865787029266
+      }
+    },
+    "reasoning_2": {
+      "commencement": {
+        "pairs": 4,
+        "preferred_true": 4,
+        "rate": 1.0,
+        "mean_gold_nll": 0.8948465436697006,
+        "mean_foil_nll": 0.9369580149650574
+      },
+      "deferred": {
+        "pairs": 4,
+        "preferred_true": 2,
+        "rate": 0.5,
+        "mean_gold_nll": 1.0614743530750275,
+        "mean_foil_nll": 1.0732431411743164
+      },
+      "publication_unknown": {
+        "pairs": 2,
+        "preferred_true": 2,
+        "rate": 1.0,
+        "mean_gold_nll": 1.1499453783035278,
+        "mean_foil_nll": 1.6857285499572754
+      },
+      "retroactive": {
+        "pairs": 4,
+        "preferred_true": 3,
+        "rate": 0.75,
+        "mean_gold_nll": 0.9160787761211395,
+        "mean_foil_nll": 0.9608397334814072
+      }
+    },
+    "reasoning_4": {
+      "commencement": {
+        "pairs": 4,
+        "preferred_true": 3,
+        "rate": 0.75,
+        "mean_gold_nll": 2.52994704246521,
+        "mean_foil_nll": 2.550144374370575
+      },
+      "deferred": {
+        "pairs": 4,
+        "preferred_true": 2,
+        "rate": 0.5,
+        "mean_gold_nll": 2.973556339740753,
+        "mean_foil_nll": 2.985434591770172
+      },
+      "publication_unknown": {
+        "pairs": 2,
+        "preferred_true": 2,
+        "rate": 1.0,
+        "mean_gold_nll": 3.1202789545059204,
+        "mean_foil_nll": 3.7599695920944214
+      },
+      "retroactive": {
+        "pairs": 4,
+        "preferred_true": 3,
+        "rate": 0.75,
+        "mean_gold_nll": 2.7815955877304077,
+        "mean_foil_nll": 2.8315611481666565
+      }
+    },
+    "lora": {
+      "commencement": {
+        "pairs": 4,
+        "preferred_true": 4,
+        "rate": 1.0,
+        "mean_gold_nll": 0.11200457811355591,
+        "mean_foil_nll": 0.15287046134471893
+      },
+      "deferred": {
+        "pairs": 4,
+        "preferred_true": 2,
+        "rate": 0.5,
+        "mean_gold_nll": 0.25374894216656685,
+        "mean_foil_nll": 0.2588763050734997
+      },
+      "publication_unknown": {
+        "pairs": 2,
+        "preferred_true": 2,
+        "rate": 1.0,
+        "mean_gold_nll": 0.2338007539510727,
+        "mean_foil_nll": 0.9411737620830536
+      },
+      "retroactive": {
+        "pairs": 4,
+        "preferred_true": 4,
+        "rate": 1.0,
+        "mean_gold_nll": 0.10353781841695309,
+        "mean_foil_nll": 0.1391902957111597
+      }
+    }
+  },
+  "versus_base": {
+    "gained": 4,
+    "lost": 0,
+    "paired_bootstrap_95ci": [
+      0.07142857142857142,
+      0.5
+    ],
+    "mcnemar_exact_p": 0.125,
+    "changed_first_greedy_tokens": [
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "base": 81573,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "base": 81573,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "base": 181250,
+        "candidate": 25497
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "base": 81573,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "base": 81573,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "base": 81573,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "base": 81573,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "base": 81573,
+        "candidate": 25497
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "base": 81573,
+        "candidate": 25497
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "base": 81573,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "base": 81573,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "base": 81573,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "base": 81573,
+        "candidate": 25497
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "base": 81573,
+        "candidate": 17
+      }
+    ]
+  },
+  "versus_matched_lora": {
+    "gained": 0,
+    "lost": 1,
+    "paired_bootstrap_95ci": [
+      -0.21428571428571427,
+      0.0
+    ],
+    "mcnemar_exact_p": 1.0,
+    "changed_first_greedy_tokens": [
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "base": 32868,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "base": 25497,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "base": 25497,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "base": 32868,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "base": 16362,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "base": 16362,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "base": 25497,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "base": 25497,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "base": 16362,
+        "candidate": 17
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "base": 16362,
+        "candidate": 17
+      }
+    ]
+  },
+  "rows": {
+    "baseline": [
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "category": "publication_unknown",
+        "label": 1,
+        "loss": 1.4048994779586792,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "category": "publication_unknown",
+        "label": 0,
+        "loss": 1.1157565116882324,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "category": "deferred",
+        "label": 1,
+        "loss": 1.1998111009597778,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "category": "deferred",
+        "label": 0,
+        "loss": 1.0958714485168457,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.962704598903656,
+        "prompt_greedy_token": 181250
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.9948539733886719,
+        "prompt_greedy_token": 181250
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "category": "deferred",
+        "label": 1,
+        "loss": 1.0141862630844116,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "category": "deferred",
+        "label": 0,
+        "loss": 1.0769388675689697,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "category": "publication_unknown",
+        "label": 1,
+        "loss": 1.3398388624191284,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "category": "publication_unknown",
+        "label": 0,
+        "loss": 1.0972157716751099,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 1.0595606565475464,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.9739300608634949,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.9688161611557007,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 1.0650004148483276,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.9316810369491577,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.9242904186248779,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.8948031067848206,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.8989869356155396,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "category": "deferred",
+        "label": 1,
+        "loss": 1.2218353748321533,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "category": "deferred",
+        "label": 0,
+        "loss": 1.1224408149719238,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "category": "deferred",
+        "label": 1,
+        "loss": 1.0259455442428589,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "category": "deferred",
+        "label": 0,
+        "loss": 1.1153122186660767,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.9916302561759949,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 1.1402571201324463,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.8910661935806274,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.9666329622268677,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 1.060366153717041,
+        "prompt_greedy_token": 81573
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.9449453949928284,
+        "prompt_greedy_token": 81573
+      }
+    ],
+    "reasoning_1": [
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "category": "publication_unknown",
+        "label": 1,
+        "loss": 0.8286846280097961,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "category": "publication_unknown",
+        "label": 0,
+        "loss": 1.0255645513534546,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "category": "deferred",
+        "label": 1,
+        "loss": 0.604851484298706,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "category": "deferred",
+        "label": 0,
+        "loss": 0.557030439376831,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.4177013039588928,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.48739710450172424,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "category": "deferred",
+        "label": 1,
+        "loss": 0.5080419182777405,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "category": "deferred",
+        "label": 0,
+        "loss": 0.5556187033653259,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "category": "publication_unknown",
+        "label": 1,
+        "loss": 0.3437293767929077,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "category": "publication_unknown",
+        "label": 0,
+        "loss": 0.9566009640693665,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.4207436144351959,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.4467000365257263,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.4217282831668854,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.44116780161857605,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.3674277067184448,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.37103796005249023,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.3584848940372467,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.36322009563446045,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "category": "deferred",
+        "label": 1,
+        "loss": 0.6196275353431702,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "category": "deferred",
+        "label": 0,
+        "loss": 0.585968554019928,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "category": "deferred",
+        "label": 1,
+        "loss": 0.5538555383682251,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "category": "deferred",
+        "label": 0,
+        "loss": 0.6101816892623901,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.40035897493362427,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.5134302377700806,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.3536266088485718,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.44190478324890137,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.3907497227191925,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.3554965555667877,
+        "prompt_greedy_token": 17
+      }
+    ],
+    "reasoning_2": [
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "category": "publication_unknown",
+        "label": 1,
+        "loss": 1.454967975616455,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "category": "publication_unknown",
+        "label": 0,
+        "loss": 1.7529067993164062,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "category": "deferred",
+        "label": 1,
+        "loss": 1.103227972984314,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "category": "deferred",
+        "label": 0,
+        "loss": 1.0397515296936035,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.9876670837402344,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "category": "commencement",
+        "label": 0,
+        "loss": 1.0405943393707275,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "category": "deferred",
+        "label": 1,
+        "loss": 0.9542543888092041,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "category": "deferred",
+        "label": 0,
+        "loss": 1.0350651741027832,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "category": "publication_unknown",
+        "label": 1,
+        "loss": 0.8449227809906006,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "category": "publication_unknown",
+        "label": 0,
+        "loss": 1.6185503005981445,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.9246179461479187,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.9619383215904236,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.9385672211647034,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.985666036605835,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.8676437735557556,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.8903226256370544,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.8732396364212036,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.8925033211708069,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "category": "deferred",
+        "label": 1,
+        "loss": 1.1413655281066895,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "category": "deferred",
+        "label": 0,
+        "loss": 1.1031635999679565,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "category": "deferred",
+        "label": 1,
+        "loss": 1.0470495223999023,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "category": "deferred",
+        "label": 0,
+        "loss": 1.1149922609329224,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.8892579674720764,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 1.052133321762085,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.8508356809616089,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.9244117736816406,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.9118719696998596,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.8436212539672852,
+        "prompt_greedy_token": 17
+      }
+    ],
+    "reasoning_4": [
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "category": "publication_unknown",
+        "label": 1,
+        "loss": 3.287957191467285,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "category": "publication_unknown",
+        "label": 0,
+        "loss": 3.9129035472869873,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "category": "deferred",
+        "label": 1,
+        "loss": 3.0212879180908203,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "category": "deferred",
+        "label": 0,
+        "loss": 2.9591805934906006,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "category": "commencement",
+        "label": 1,
+        "loss": 2.783987045288086,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "category": "commencement",
+        "label": 0,
+        "loss": 2.775378704071045,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "category": "deferred",
+        "label": 1,
+        "loss": 2.777803897857666,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "category": "deferred",
+        "label": 0,
+        "loss": 2.8696117401123047,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "category": "publication_unknown",
+        "label": 1,
+        "loss": 2.9526007175445557,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "category": "publication_unknown",
+        "label": 0,
+        "loss": 3.6070356369018555,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 2.7933013439178467,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 2.830035924911499,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 2.811046600341797,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 2.883652925491333,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "category": "commencement",
+        "label": 1,
+        "loss": 2.420496702194214,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "category": "commencement",
+        "label": 0,
+        "loss": 2.4450364112854004,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "category": "commencement",
+        "label": 1,
+        "loss": 2.479566812515259,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "category": "commencement",
+        "label": 0,
+        "loss": 2.511774778366089,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "category": "deferred",
+        "label": 1,
+        "loss": 3.079683780670166,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "category": "deferred",
+        "label": 0,
+        "loss": 3.0225701332092285,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "category": "deferred",
+        "label": 1,
+        "loss": 3.0154497623443604,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "category": "deferred",
+        "label": 0,
+        "loss": 3.0903759002685547,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 2.775843858718872,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 2.95196270942688,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "category": "commencement",
+        "label": 1,
+        "loss": 2.4357376098632812,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "category": "commencement",
+        "label": 0,
+        "loss": 2.4683876037597656,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 2.7461905479431152,
+        "prompt_greedy_token": 17
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 2.660593032836914,
+        "prompt_greedy_token": 17
+      }
+    ],
+    "lora": [
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "category": "publication_unknown",
+        "label": 1,
+        "loss": 0.32235702872276306,
+        "prompt_greedy_token": 32868
+      },
+      {
+        "id": "ruslawod:102094744:90c2b64e87bc48cedd0f",
+        "category": "publication_unknown",
+        "label": 0,
+        "loss": 1.003766655921936,
+        "prompt_greedy_token": 32868
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "category": "deferred",
+        "label": 1,
+        "loss": 0.25979945063591003,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:602929396:6492119344b60c717577",
+        "category": "deferred",
+        "label": 0,
+        "loss": 0.24999810755252838,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.1529621034860611,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102419960:7f77365ebdaf8a0ff20d",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.22378399968147278,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "category": "deferred",
+        "label": 1,
+        "loss": 0.2375701665878296,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:603353996:b1c6ca672c0abb7d99f5",
+        "category": "deferred",
+        "label": 0,
+        "loss": 0.24793115258216858,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "category": "publication_unknown",
+        "label": 1,
+        "loss": 0.14524447917938232,
+        "prompt_greedy_token": 32868
+      },
+      {
+        "id": "ruslawod:102717691:b3803846648b09c0197e",
+        "category": "publication_unknown",
+        "label": 0,
+        "loss": 0.8785808682441711,
+        "prompt_greedy_token": 32868
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.09287714213132858,
+        "prompt_greedy_token": 16362
+      },
+      {
+        "id": "ruslawod:102677965:670a6a7b16704cf61608",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.16317394375801086,
+        "prompt_greedy_token": 16362
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.12415062636137009,
+        "prompt_greedy_token": 16362
+      },
+      {
+        "id": "ruslawod:102139593:131e2311f710cb773b3c",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.1289200782775879,
+        "prompt_greedy_token": 16362
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.10948358476161957,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:603516375:24e35db9764a1ff6cfa7",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.11193902045488358,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.10100673884153366,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102478025:cd14abc442835605fdca",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.10126426070928574,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "category": "deferred",
+        "label": 1,
+        "loss": 0.2678484618663788,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:608944936:18e8e70702c980bc3a8e",
+        "category": "deferred",
+        "label": 0,
+        "loss": 0.26645833253860474,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "category": "deferred",
+        "label": 1,
+        "loss": 0.249777689576149,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102158012:9f54a31300882a699fd8",
+        "category": "deferred",
+        "label": 0,
+        "loss": 0.271117627620697,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.10056335479021072,
+        "prompt_greedy_token": 16362
+      },
+      {
+        "id": "ruslawod:102137901:ea6954622144bf984f07",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.15014348924160004,
+        "prompt_greedy_token": 16362
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "category": "commencement",
+        "label": 1,
+        "loss": 0.08456588536500931,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+        "category": "commencement",
+        "label": 0,
+        "loss": 0.17449456453323364,
+        "prompt_greedy_token": 25497
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "category": "retroactive",
+        "label": 1,
+        "loss": 0.09656015038490295,
+        "prompt_greedy_token": 16362
+      },
+      {
+        "id": "ruslawod:102366323:a237c12a91d2e999be81",
+        "category": "retroactive",
+        "label": 0,
+        "loss": 0.11452367156744003,
+        "prompt_greedy_token": 16362
+      }
+    ]
+  },
+  "ssd": {
+    "identity": "dba1192612d900c99769b730b12dd4c67423f080463eb21fdf6129fc5067ac7d",
+    "boundary": 63,
+    "bytes": 73433230,
+    "total_written": 4626293490
+  },
+  "memory": {
+    "stage": "test_complete",
+    "pressure_level": 1,
+    "free_percent": 66,
+    "swap_mib": 2522.94,
+    "swap_delta_mib": -16.0,
+    "mlx_peak_mib": 1370.21,
+    "process_peak_rss_mib": 1951.94,
+    "scratch_free_mib": 16966
+  }
+}

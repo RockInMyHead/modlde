@@ -1,0 +1,28 @@
+{
+  "dev_doc": "ruslawod:102106898:9f2234a74872e7b5a28b",
+  "vocabulary": 248320,
+  "prefix_tokens": 179,
+  "gate_disabled_identical_logit_bits": true,
+  "max_absolute_delta_enabled": 13.9453125,
+  "kl_base_to_candidate": 4.421875953674316,
+  "greedy_ids_base_enabled_disabled": [
+    81573,
+    17,
+    81573
+  ],
+  "greedy_strings_base_enabled_disabled": [
+    "На",
+    "2",
+    "На"
+  ],
+  "memory": {
+    "stage": "logit_probe_complete",
+    "pressure_level": 1,
+    "free_percent": 69,
+    "swap_mib": 2522.94,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 1038.61,
+    "process_peak_rss_mib": 1923.84,
+    "scratch_free_mib": 15333
+  }
+}
