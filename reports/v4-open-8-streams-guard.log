@@ -1,0 +1,15 @@
+{"phase": "decode_v4", "step": 1, "active": 8, "seconds": 63.853, "answers": [{"case": "f969e34b9645", "arm": "base", "finish": "length", "last": "**"}, {"case": "f969e34b9645", "arm": "reasoning", "finish": "length", "last": "С"}, {"case": "f969e34b9645", "arm": "lora", "finish": "length", "last": "В"}, {"case": "f969e34b9645", "arm": "recurrent", "finish": "length", "last": "С"}, {"case": "009e4cb2a3c1", "arm": "base", "finish": "length", "last": "На"}, {"case": "009e4cb2a3c1", "arm": "reasoning", "finish": "length", "last": "С"}, {"case": "009e4cb2a3c1", "arm": "lora", "finish": "length", "last": "П"}, {"case": "009e4cb2a3c1", "arm": "recurrent", "finish": "length", "last": "С"}]}
+{"phase": "guard_stop", "stage": "decode_1_layer_24", "pressure_level": 2, "free_percent": 39, "swap_mib": 2402.94, "swap_delta_mib": 0.0, "mlx_peak_mib": 2671.14}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v4_decode.py", line 193, in <module>
+    run(cli.parse_args())
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v4_decode.py", line 155, in run
+    guard.check(f"decode_{position}_layer_{index}", health=index == 0)
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream_engine.py", line 27, in check
+    result = super().check(phase, health)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream27.py", line 60, in check
+    raise RuntimeError("Experiment stopped by Studio memory guard")
+RuntimeError: Experiment stopped by Studio memory guard

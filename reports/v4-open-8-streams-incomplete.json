@@ -1,0 +1,111 @@
+{
+  "holdout_sha256": "941b2b2701d2b80e70c22aea30a612f08e3d672885b46c6ff3bbe754bf050e3b",
+  "checkpoint": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+  "decoder": "native greedy with separate caches",
+  "max_tokens": 128,
+  "steps": 1,
+  "seconds": 65.87,
+  "weight_io": {
+    "staged_weight_bytes": 5138425728,
+    "disk_weight_read_bytes": 8564042880,
+    "disk_weight_write_bytes": 0
+  },
+  "responses": [
+    {
+      "case": "f969e34b9645",
+      "arm": "base",
+      "answer": "**",
+      "token_ids": [
+        332
+      ],
+      "prompt_tokens": 425,
+      "first_token_seconds": 65.8,
+      "exact_requested_quote": false,
+      "finish": "length"
+    },
+    {
+      "case": "f969e34b9645",
+      "arm": "reasoning",
+      "answer": "С",
+      "token_ids": [
+        18727
+      ],
+      "prompt_tokens": 425,
+      "first_token_seconds": 65.81,
+      "exact_requested_quote": false,
+      "finish": "length"
+    },
+    {
+      "case": "f969e34b9645",
+      "arm": "lora",
+      "answer": "В",
+      "token_ids": [
+        15729
+      ],
+      "prompt_tokens": 425,
+      "first_token_seconds": 65.82,
+      "exact_requested_quote": false,
+      "finish": "length"
+    },
+    {
+      "case": "f969e34b9645",
+      "arm": "recurrent",
+      "answer": "С",
+      "token_ids": [
+        18727
+      ],
+      "prompt_tokens": 425,
+      "first_token_seconds": 65.831,
+      "exact_requested_quote": false,
+      "finish": "length"
+    },
+    {
+      "case": "009e4cb2a3c1",
+      "arm": "base",
+      "answer": "На",
+      "token_ids": [
+        81573
+      ],
+      "prompt_tokens": 442,
+      "first_token_seconds": 65.842,
+      "exact_requested_quote": false,
+      "finish": "length"
+    },
+    {
+      "case": "009e4cb2a3c1",
+      "arm": "reasoning",
+      "answer": "С",
+      "token_ids": [
+        18727
+      ],
+      "prompt_tokens": 442,
+      "first_token_seconds": 65.851,
+      "exact_requested_quote": false,
+      "finish": "length"
+    },
+    {
+      "case": "009e4cb2a3c1",
+      "arm": "lora",
+      "answer": "П",
+      "token_ids": [
+        16362
+      ],
+      "prompt_tokens": 442,
+      "first_token_seconds": 65.86,
+      "exact_requested_quote": false,
+      "finish": "length"
+    },
+    {
+      "case": "009e4cb2a3c1",
+      "arm": "recurrent",
+      "answer": "С",
+      "token_ids": [
+        18727
+      ],
+      "prompt_tokens": 442,
+      "first_token_seconds": 65.869,
+      "exact_requested_quote": false,
+      "finish": "length"
+    }
+  ]
+}

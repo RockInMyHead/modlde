@@ -1,0 +1,334 @@
+{
+  "arms": [
+    {
+      "arm": "base",
+      "correct": 6,
+      "total": 6,
+      "cases": [
+        {
+          "group": "math",
+          "question": "После скидки 20% цена составила 960 рублей. Какой была цена до скидки?",
+          "options": [
+            "1152 рубля",
+            "1200 рублей"
+          ],
+          "answer": 2,
+          "picked": 2,
+          "correct": true,
+          "unrestricted_first_token": "2"
+        },
+        {
+          "group": "math",
+          "question": "В трёх пачках по 18 листов, 11 листов использовали. Сколько листов осталось?",
+          "options": [
+            "43 листа",
+            "47 листов"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "logic",
+          "question": "Все дубы в парке пронумерованы. Дерево без номера. Можно ли заключить, что оно дуб?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": 2,
+          "picked": 2,
+          "correct": true,
+          "unrestricted_first_token": "2"
+        },
+        {
+          "group": "logic",
+          "question": "Ирина пришла раньше Анны. Павел пришёл после Анны. Кто из троих пришёл первым?",
+          "options": [
+            "Ирина",
+            "Павел"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "language",
+          "question": "Выбери грамматически правильный вариант со словом «договор».",
+          "options": [
+            "К обоим договорам приложили листы.",
+            "К обоим договора приложили листы."
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "language",
+          "question": "Какое слово описывает время действия в предложении «Мы вернулись поздно»?",
+          "options": [
+            "поздно",
+            "вернулись"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        }
+      ]
+    },
+    {
+      "arm": "reasoning",
+      "correct": 6,
+      "total": 6,
+      "cases": [
+        {
+          "group": "math",
+          "question": "После скидки 20% цена составила 960 рублей. Какой была цена до скидки?",
+          "options": [
+            "1152 рубля",
+            "1200 рублей"
+          ],
+          "answer": 2,
+          "picked": 2,
+          "correct": true,
+          "unrestricted_first_token": "2"
+        },
+        {
+          "group": "math",
+          "question": "В трёх пачках по 18 листов, 11 листов использовали. Сколько листов осталось?",
+          "options": [
+            "43 листа",
+            "47 листов"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "logic",
+          "question": "Все дубы в парке пронумерованы. Дерево без номера. Можно ли заключить, что оно дуб?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": 2,
+          "picked": 2,
+          "correct": true,
+          "unrestricted_first_token": "2"
+        },
+        {
+          "group": "logic",
+          "question": "Ирина пришла раньше Анны. Павел пришёл после Анны. Кто из троих пришёл первым?",
+          "options": [
+            "Ирина",
+            "Павел"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "language",
+          "question": "Выбери грамматически правильный вариант со словом «договор».",
+          "options": [
+            "К обоим договорам приложили листы.",
+            "К обоим договора приложили листы."
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "language",
+          "question": "Какое слово описывает время действия в предложении «Мы вернулись поздно»?",
+          "options": [
+            "поздно",
+            "вернулись"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        }
+      ]
+    },
+    {
+      "arm": "lora",
+      "correct": 5,
+      "total": 6,
+      "cases": [
+        {
+          "group": "math",
+          "question": "После скидки 20% цена составила 960 рублей. Какой была цена до скидки?",
+          "options": [
+            "1152 рубля",
+            "1200 рублей"
+          ],
+          "answer": 2,
+          "picked": 2,
+          "correct": true,
+          "unrestricted_first_token": "2"
+        },
+        {
+          "group": "math",
+          "question": "В трёх пачках по 18 листов, 11 листов использовали. Сколько листов осталось?",
+          "options": [
+            "43 листа",
+            "47 листов"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "logic",
+          "question": "Все дубы в парке пронумерованы. Дерево без номера. Можно ли заключить, что оно дуб?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": 2,
+          "picked": 1,
+          "correct": false,
+          "unrestricted_first_token": "Нет"
+        },
+        {
+          "group": "logic",
+          "question": "Ирина пришла раньше Анны. Павел пришёл после Анны. Кто из троих пришёл первым?",
+          "options": [
+            "Ирина",
+            "Павел"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "language",
+          "question": "Выбери грамматически правильный вариант со словом «договор».",
+          "options": [
+            "К обоим договорам приложили листы.",
+            "К обоим договора приложили листы."
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "К"
+        },
+        {
+          "group": "language",
+          "question": "Какое слово описывает время действия в предложении «Мы вернулись поздно»?",
+          "options": [
+            "поздно",
+            "вернулись"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        }
+      ]
+    },
+    {
+      "arm": "recurrent",
+      "correct": 6,
+      "total": 6,
+      "cases": [
+        {
+          "group": "math",
+          "question": "После скидки 20% цена составила 960 рублей. Какой была цена до скидки?",
+          "options": [
+            "1152 рубля",
+            "1200 рублей"
+          ],
+          "answer": 2,
+          "picked": 2,
+          "correct": true,
+          "unrestricted_first_token": "2"
+        },
+        {
+          "group": "math",
+          "question": "В трёх пачках по 18 листов, 11 листов использовали. Сколько листов осталось?",
+          "options": [
+            "43 листа",
+            "47 листов"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "logic",
+          "question": "Все дубы в парке пронумерованы. Дерево без номера. Можно ли заключить, что оно дуб?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": 2,
+          "picked": 2,
+          "correct": true,
+          "unrestricted_first_token": "2"
+        },
+        {
+          "group": "logic",
+          "question": "Ирина пришла раньше Анны. Павел пришёл после Анны. Кто из троих пришёл первым?",
+          "options": [
+            "Ирина",
+            "Павел"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "language",
+          "question": "Выбери грамматически правильный вариант со словом «договор».",
+          "options": [
+            "К обоим договорам приложили листы.",
+            "К обоим договора приложили листы."
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        },
+        {
+          "group": "language",
+          "question": "Какое слово описывает время действия в предложении «Мы вернулись поздно»?",
+          "options": [
+            "поздно",
+            "вернулись"
+          ],
+          "answer": 1,
+          "picked": 1,
+          "correct": true,
+          "unrestricted_first_token": "1"
+        }
+      ]
+    }
+  ],
+  "scope": "six manually written tasks, two-option scoring",
+  "memory": {
+    "stage": "v4_replay_complete",
+    "pressure_level": 1,
+    "free_percent": 65,
+    "swap_mib": 2402.94,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 999.19,
+    "process_peak_rss_mib": 2302.06,
+    "scratch_free_mib": 2974
+  },
+  "staged_weight_bytes": 5138425728,
+  "disk_weight_read_bytes": 8564042880,
+  "disk_weight_write_bytes": 0
+}

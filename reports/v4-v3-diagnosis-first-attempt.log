@@ -1,0 +1,20 @@
+{"phase": "v3_cache_replay", "index": 0, "last_hidden_max_abs": 0.0009765625, "memory": {"stage": "v3_cache_replay", "pressure_level": 1, "free_percent": 61, "swap_mib": 2410.94, "swap_delta_mib": 0.0, "mlx_peak_mib": 937.55, "process_peak_rss_mib": 2255.05, "scratch_free_mib": 11299}}
+{"phase": "v3_cache_replay", "index": 8, "last_hidden_max_abs": 0.0078125, "memory": {"stage": "v3_cache_replay", "pressure_level": 1, "free_percent": 62, "swap_mib": 2410.94, "swap_delta_mib": 0.0, "mlx_peak_mib": 939.19, "process_peak_rss_mib": 2328.89, "scratch_free_mib": 9871}}
+{"phase": "v3_cache_replay", "index": 16, "last_hidden_max_abs": 0.25, "memory": {"stage": "v3_cache_replay", "pressure_level": 1, "free_percent": 62, "swap_mib": 2402.94, "swap_delta_mib": -8.0, "mlx_peak_mib": 939.19, "process_peak_rss_mib": 2329.44, "scratch_free_mib": 8237}}
+{"phase": "v3_cache_replay", "index": 24, "last_hidden_max_abs": 0.03125, "memory": {"stage": "v3_cache_replay", "pressure_level": 1, "free_percent": 62, "swap_mib": 2402.94, "swap_delta_mib": -8.0, "mlx_peak_mib": 939.19, "process_peak_rss_mib": 2329.44, "scratch_free_mib": 6603}}
+{"phase": "v3_cache_replay", "index": 32, "last_hidden_max_abs": 0.0625, "memory": {"stage": "v3_cache_replay", "pressure_level": 1, "free_percent": 62, "swap_mib": 2402.94, "swap_delta_mib": -8.0, "mlx_peak_mib": 939.19, "process_peak_rss_mib": 2329.44, "scratch_free_mib": 4969}}
+{"phase": "v3_cache_replay", "index": 40, "last_hidden_max_abs": 0.25, "memory": {"stage": "v3_cache_replay", "pressure_level": 1, "free_percent": 62, "swap_mib": 2402.94, "swap_delta_mib": -8.0, "mlx_peak_mib": 939.19, "process_peak_rss_mib": 2329.44, "scratch_free_mib": 3541}}
+{"phase": "v3_cache_replay", "index": 48, "last_hidden_max_abs": 0.125, "memory": {"stage": "v3_cache_replay", "pressure_level": 1, "free_percent": 62, "swap_mib": 2402.94, "swap_delta_mib": -8.0, "mlx_peak_mib": 939.19, "process_peak_rss_mib": 2351.14, "scratch_free_mib": 3541}}
+{"phase": "v3_cache_replay", "index": 56, "last_hidden_max_abs": 0.28125, "memory": {"stage": "v3_cache_replay", "pressure_level": 1, "free_percent": 62, "swap_mib": 2402.94, "swap_delta_mib": -8.0, "mlx_peak_mib": 939.19, "process_peak_rss_mib": 2351.14, "scratch_free_mib": 3541}}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v4_diagnose_v3.py", line 111, in <module>
+    run(cli.parse_args())
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v4_diagnose_v3.py", line 91, in run
+    "cached": diagnostics(cached, eos, token), "full": diagnostics(ref, eos, token),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v4_diagnose_v3.py", line 30, in diagnostics
+    "entropy_nats": -(probabilities * mx.log_softmax(scores)).sum().item(),
+                                      ^^^^^^^^^^^^^^
+AttributeError: module 'mlx.core' has no attribute 'log_softmax'

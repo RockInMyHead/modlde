@@ -1,0 +1,564 @@
+{
+  "case": "ruslawod:102395248:3edef581b7efd5e9cbcf",
+  "seconds": 12.797291249968112,
+  "base_fingerprint": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+  "native_cache_types": {
+    "delta": 48,
+    "kv": 16
+  },
+  "measurements": [
+    {
+      "step": 1,
+      "recorded": 17,
+      "recorded_text": "2",
+      "cached": {
+        "argmax": 17,
+        "p_eos": 1.993789055632078e-06,
+        "recorded_logit": 18.0,
+        "entropy_nats": 2.0818679332733154,
+        "leader_margin": 1.25
+      },
+      "full": {
+        "argmax": 17,
+        "p_eos": 2.0091440546821104e-06,
+        "recorded_logit": 18.0,
+        "entropy_nats": 2.066868305206299,
+        "leader_margin": 1.25
+      },
+      "base_full": {
+        "argmax": 181250,
+        "p_eos": 1.789849335409599e-08,
+        "recorded_logit": 11.25,
+        "entropy_nats": 0.5775790214538574,
+        "leader_margin": 1.5
+      },
+      "native_hidden_rms_before_adapter": 5.224875450134277,
+      "adapter_delta_rms": 2.4735851287841797,
+      "cache_hidden_delta_rms": 0.10021357983350754,
+      "cache_logit_max_abs": 0.125
+    },
+    {
+      "step": 2,
+      "recorded": 23,
+      "recorded_text": "8",
+      "cached": {
+        "argmax": 23,
+        "p_eos": 0.02872748114168644,
+        "recorded_logit": 17.5,
+        "entropy_nats": 1.4472023248672485,
+        "leader_margin": 1.5625
+      },
+      "full": {
+        "argmax": 23,
+        "p_eos": 0.02618989534676075,
+        "recorded_logit": 17.625,
+        "entropy_nats": 1.3721933364868164,
+        "leader_margin": 1.625
+      },
+      "base_full": {
+        "argmax": 23,
+        "p_eos": 0.11238572746515274,
+        "recorded_logit": 18.25,
+        "entropy_nats": 0.7220820784568787,
+        "leader_margin": 2.0
+      },
+      "native_hidden_rms_before_adapter": 4.625901699066162,
+      "adapter_delta_rms": 1.6407625675201416,
+      "cache_hidden_delta_rms": 0.11381106823682785,
+      "cache_logit_max_abs": 0.171875
+    },
+    {
+      "step": 3,
+      "recorded": 13,
+      "recorded_text": ".",
+      "cached": {
+        "argmax": 13,
+        "p_eos": 0.0043039871379733086,
+        "recorded_logit": 16.75,
+        "entropy_nats": 1.321558952331543,
+        "leader_margin": 1.25
+      },
+      "full": {
+        "argmax": 13,
+        "p_eos": 0.00452710734680295,
+        "recorded_logit": 16.75,
+        "entropy_nats": 1.3251862525939941,
+        "leader_margin": 1.1875
+      },
+      "base_full": {
+        "argmax": 13,
+        "p_eos": 0.011950674466788769,
+        "recorded_logit": 16.875,
+        "entropy_nats": 1.036971092224121,
+        "leader_margin": 0.0
+      },
+      "native_hidden_rms_before_adapter": 5.368832111358643,
+      "adapter_delta_rms": 1.7044917345046997,
+      "cache_hidden_delta_rms": 0.1043967604637146,
+      "cache_logit_max_abs": 0.140625
+    },
+    {
+      "step": 4,
+      "recorded": 15,
+      "recorded_text": "0",
+      "cached": {
+        "argmax": 15,
+        "p_eos": 0.008123492822051048,
+        "recorded_logit": 20.375,
+        "entropy_nats": 0.33940863609313965,
+        "leader_margin": 3.5
+      },
+      "full": {
+        "argmax": 15,
+        "p_eos": 0.008611069992184639,
+        "recorded_logit": 20.375,
+        "entropy_nats": 0.3532834053039551,
+        "leader_margin": 3.375
+      },
+      "base_full": {
+        "argmax": 15,
+        "p_eos": 0.013980360701680183,
+        "recorded_logit": 21.25,
+        "entropy_nats": 0.1231781393289566,
+        "leader_margin": 4.25
+      },
+      "native_hidden_rms_before_adapter": 5.351761341094971,
+      "adapter_delta_rms": 1.514694333076477,
+      "cache_hidden_delta_rms": 0.11896562576293945,
+      "cache_logit_max_abs": 0.1875
+    },
+    {
+      "step": 5,
+      "recorded": 19,
+      "recorded_text": "4",
+      "cached": {
+        "argmax": 19,
+        "p_eos": 0.0005077833775430918,
+        "recorded_logit": 20.375,
+        "entropy_nats": 0.4221014976501465,
+        "leader_margin": 3.25
+      },
+      "full": {
+        "argmax": 19,
+        "p_eos": 0.0005079082911834121,
+        "recorded_logit": 20.375,
+        "entropy_nats": 0.42075175046920776,
+        "leader_margin": 3.25
+      },
+      "base_full": {
+        "argmax": 19,
+        "p_eos": 0.000544650771189481,
+        "recorded_logit": 21.5,
+        "entropy_nats": 0.10876129567623138,
+        "leader_margin": 5.375
+      },
+      "native_hidden_rms_before_adapter": 5.151894569396973,
+      "adapter_delta_rms": 1.2209466695785522,
+      "cache_hidden_delta_rms": 0.10923660546541214,
+      "cache_logit_max_abs": 0.140625
+    },
+    {
+      "step": 6,
+      "recorded": 13,
+      "recorded_text": ".",
+      "cached": {
+        "argmax": 13,
+        "p_eos": 0.00013923036749474704,
+        "recorded_logit": 20.875,
+        "entropy_nats": 0.04065815359354019,
+        "leader_margin": 6.5625
+      },
+      "full": {
+        "argmax": 13,
+        "p_eos": 0.00015771780454088002,
+        "recorded_logit": 20.875,
+        "entropy_nats": 0.04309448227286339,
+        "leader_margin": 6.5
+      },
+      "base_full": {
+        "argmax": 13,
+        "p_eos": 0.000216429412830621,
+        "recorded_logit": 21.75,
+        "entropy_nats": 0.008941536769270897,
+        "leader_margin": 8.4375
+      },
+      "native_hidden_rms_before_adapter": 5.099335193634033,
+      "adapter_delta_rms": 1.342261791229248,
+      "cache_hidden_delta_rms": 0.10696101188659668,
+      "cache_logit_max_abs": 0.1953125
+    },
+    {
+      "step": 7,
+      "recorded": 17,
+      "recorded_text": "2",
+      "cached": {
+        "argmax": 17,
+        "p_eos": 0.00027502368902787566,
+        "recorded_logit": 21.25,
+        "entropy_nats": 0.08081476390361786,
+        "leader_margin": 5.25
+      },
+      "full": {
+        "argmax": 17,
+        "p_eos": 0.00033140915911644697,
+        "recorded_logit": 21.125,
+        "entropy_nats": 0.08729903399944305,
+        "leader_margin": 5.1875
+      },
+      "base_full": {
+        "argmax": 17,
+        "p_eos": 0.0008038069936446846,
+        "recorded_logit": 23.125,
+        "entropy_nats": 0.010368989780545235,
+        "leader_margin": 7.125
+      },
+      "native_hidden_rms_before_adapter": 4.5574846267700195,
+      "adapter_delta_rms": 2.1240172386169434,
+      "cache_hidden_delta_rms": 0.4914003908634186,
+      "cache_logit_max_abs": 1.0625
+    },
+    {
+      "step": 8,
+      "recorded": 15,
+      "recorded_text": "0",
+      "cached": {
+        "argmax": 15,
+        "p_eos": 6.497002232208615e-06,
+        "recorded_logit": 21.375,
+        "entropy_nats": 0.0543648786842823,
+        "leader_margin": 5.9375
+      },
+      "full": {
+        "argmax": 15,
+        "p_eos": 6.918407052580733e-06,
+        "recorded_logit": 21.375,
+        "entropy_nats": 0.05204650014638901,
+        "leader_margin": 6.0
+      },
+      "base_full": {
+        "argmax": 15,
+        "p_eos": 1.012835946312407e-05,
+        "recorded_logit": 22.625,
+        "entropy_nats": 0.002438269555568695,
+        "leader_margin": 10.875
+      },
+      "native_hidden_rms_before_adapter": 4.4376068115234375,
+      "adapter_delta_rms": 1.6061367988586426,
+      "cache_hidden_delta_rms": 0.17601965367794037,
+      "cache_logit_max_abs": 0.28515625
+    },
+    {
+      "step": 9,
+      "recorded": 16,
+      "recorded_text": "1",
+      "cached": {
+        "argmax": 16,
+        "p_eos": 2.187259087804705e-05,
+        "recorded_logit": 21.375,
+        "entropy_nats": 0.19881571829319,
+        "leader_margin": 3.25
+      },
+      "full": {
+        "argmax": 16,
+        "p_eos": 2.3284836061066017e-05,
+        "recorded_logit": 21.375,
+        "entropy_nats": 0.19834044575691223,
+        "leader_margin": 3.25
+      },
+      "base_full": {
+        "argmax": 16,
+        "p_eos": 2.9292872568476014e-05,
+        "recorded_logit": 23.75,
+        "entropy_nats": 0.006331979297101498,
+        "leader_margin": 7.625
+      },
+      "native_hidden_rms_before_adapter": 4.107960224151611,
+      "adapter_delta_rms": 1.5724496841430664,
+      "cache_hidden_delta_rms": 0.13405799865722656,
+      "cache_logit_max_abs": 0.28125
+    },
+    {
+      "step": 10,
+      "recorded": 21,
+      "recorded_text": "6",
+      "cached": {
+        "argmax": 21,
+        "p_eos": 0.0011947463499382138,
+        "recorded_logit": 21.0,
+        "entropy_nats": 0.2541685104370117,
+        "leader_margin": 3.875
+      },
+      "full": {
+        "argmax": 21,
+        "p_eos": 0.0010588170262053609,
+        "recorded_logit": 21.125,
+        "entropy_nats": 0.23362840712070465,
+        "leader_margin": 4.0
+      },
+      "base_full": {
+        "argmax": 21,
+        "p_eos": 0.0011660333257168531,
+        "recorded_logit": 23.125,
+        "entropy_nats": 0.03540415316820145,
+        "leader_margin": 6.75
+      },
+      "native_hidden_rms_before_adapter": 4.619684219360352,
+      "adapter_delta_rms": 2.031395435333252,
+      "cache_hidden_delta_rms": 0.13402296602725983,
+      "cache_logit_max_abs": 0.25
+    },
+    {
+      "step": 11,
+      "recorded": 13,
+      "recorded_text": ".",
+      "cached": {
+        "argmax": 13,
+        "p_eos": 0.0646028071641922,
+        "recorded_logit": 16.125,
+        "entropy_nats": 2.424929618835449,
+        "leader_margin": 0.75
+      },
+      "full": {
+        "argmax": 13,
+        "p_eos": 0.06788107752799988,
+        "recorded_logit": 16.125,
+        "entropy_nats": 2.417593002319336,
+        "leader_margin": 0.6875
+      },
+      "base_full": {
+        "argmax": 248046,
+        "p_eos": 0.51406329870224,
+        "recorded_logit": 15.1875,
+        "entropy_nats": 2.150836944580078,
+        "leader_margin": 1.4375
+      },
+      "native_hidden_rms_before_adapter": 5.2515692710876465,
+      "adapter_delta_rms": 2.34769606590271,
+      "cache_hidden_delta_rms": 0.14072908461093903,
+      "cache_logit_max_abs": 0.1875
+    },
+    {
+      "step": 12,
+      "recorded": 198,
+      "recorded_text": "\n",
+      "cached": {
+        "argmax": 198,
+        "p_eos": 0.14594894647598267,
+        "recorded_logit": 16.25,
+        "entropy_nats": 2.086935520172119,
+        "leader_margin": 1.125
+      },
+      "full": {
+        "argmax": 198,
+        "p_eos": 0.15265823900699615,
+        "recorded_logit": 16.25,
+        "entropy_nats": 2.0940134525299072,
+        "leader_margin": 1.0625
+      },
+      "base_full": {
+        "argmax": 248046,
+        "p_eos": 0.9175006747245789,
+        "recorded_logit": 13.125,
+        "entropy_nats": 0.5678145885467529,
+        "leader_margin": 3.5625
+      },
+      "native_hidden_rms_before_adapter": 5.211745262145996,
+      "adapter_delta_rms": 2.980208396911621,
+      "cache_hidden_delta_rms": 0.11695355921983719,
+      "cache_logit_max_abs": 0.140625
+    },
+    {
+      "step": 13,
+      "recorded": 17,
+      "recorded_text": "2",
+      "cached": {
+        "argmax": 17,
+        "p_eos": 0.0009020689758472145,
+        "recorded_logit": 17.125,
+        "entropy_nats": 2.32441782951355,
+        "leader_margin": 0.375
+      },
+      "full": {
+        "argmax": 17,
+        "p_eos": 0.0009230595896951854,
+        "recorded_logit": 17.125,
+        "entropy_nats": 2.3373899459838867,
+        "leader_margin": 0.375
+      },
+      "base_full": {
+        "argmax": 16,
+        "p_eos": 0.025897014886140823,
+        "recorded_logit": 14.375,
+        "entropy_nats": 2.6963562965393066,
+        "leader_margin": 1.0625
+      },
+      "native_hidden_rms_before_adapter": 5.342095851898193,
+      "adapter_delta_rms": 2.966128349304199,
+      "cache_hidden_delta_rms": 0.11255794763565063,
+      "cache_logit_max_abs": 0.130859375
+    },
+    {
+      "step": 14,
+      "recorded": 23,
+      "recorded_text": "8",
+      "cached": {
+        "argmax": 23,
+        "p_eos": 0.001398532185703516,
+        "recorded_logit": 18.75,
+        "entropy_nats": 1.5435693264007568,
+        "leader_margin": 1.875
+      },
+      "full": {
+        "argmax": 23,
+        "p_eos": 0.001452767406590283,
+        "recorded_logit": 18.875,
+        "entropy_nats": 1.486053705215454,
+        "leader_margin": 2.0
+      },
+      "base_full": {
+        "argmax": 23,
+        "p_eos": 0.009546917863190174,
+        "recorded_logit": 19.375,
+        "entropy_nats": 1.0550734996795654,
+        "leader_margin": 2.375
+      },
+      "native_hidden_rms_before_adapter": 5.00908899307251,
+      "adapter_delta_rms": 1.5307705402374268,
+      "cache_hidden_delta_rms": 0.11987379193305969,
+      "cache_logit_max_abs": 0.15625
+    },
+    {
+      "step": 15,
+      "recorded": 13,
+      "recorded_text": ".",
+      "cached": {
+        "argmax": 13,
+        "p_eos": 0.00047792718396522105,
+        "recorded_logit": 19.75,
+        "entropy_nats": 0.1786516159772873,
+        "leader_margin": 5.5625
+      },
+      "full": {
+        "argmax": 13,
+        "p_eos": 0.00047764001647010446,
+        "recorded_logit": 19.75,
+        "entropy_nats": 0.18234100937843323,
+        "leader_margin": 5.5
+      },
+      "base_full": {
+        "argmax": 13,
+        "p_eos": 0.002025540918111801,
+        "recorded_logit": 20.0,
+        "entropy_nats": 0.1240895539522171,
+        "leader_margin": 5.3125
+      },
+      "native_hidden_rms_before_adapter": 5.533545970916748,
+      "adapter_delta_rms": 1.498334527015686,
+      "cache_hidden_delta_rms": 0.13026225566864014,
+      "cache_logit_max_abs": 0.13818359375
+    },
+    {
+      "step": 16,
+      "recorded": 15,
+      "recorded_text": "0",
+      "cached": {
+        "argmax": 15,
+        "p_eos": 0.0035095580387860537,
+        "recorded_logit": 22.25,
+        "entropy_nats": 0.1655777394771576,
+        "leader_margin": 4.25
+      },
+      "full": {
+        "argmax": 15,
+        "p_eos": 0.003509585978463292,
+        "recorded_logit": 22.25,
+        "entropy_nats": 0.16553783416748047,
+        "leader_margin": 4.25
+      },
+      "base_full": {
+        "argmax": 15,
+        "p_eos": 0.00967206247150898,
+        "recorded_logit": 22.375,
+        "entropy_nats": 0.08712370693683624,
+        "leader_margin": 4.625
+      },
+      "native_hidden_rms_before_adapter": 5.518506050109863,
+      "adapter_delta_rms": 1.2265738248825073,
+      "cache_hidden_delta_rms": 0.12392716109752655,
+      "cache_logit_max_abs": 0.1875
+    },
+    {
+      "step": 17,
+      "recorded": 19,
+      "recorded_text": "4",
+      "cached": {
+        "argmax": 19,
+        "p_eos": 0.00013154276530258358,
+        "recorded_logit": 21.875,
+        "entropy_nats": 0.3173311948776245,
+        "leader_margin": 3.5
+      },
+      "full": {
+        "argmax": 19,
+        "p_eos": 0.00011689616076182574,
+        "recorded_logit": 22.0,
+        "entropy_nats": 0.28866755962371826,
+        "leader_margin": 3.625
+      },
+      "base_full": {
+        "argmax": 19,
+        "p_eos": 0.0001846619270509109,
+        "recorded_logit": 22.25,
+        "entropy_nats": 0.1914413571357727,
+        "leader_margin": 3.75
+      },
+      "native_hidden_rms_before_adapter": 5.246238708496094,
+      "adapter_delta_rms": 0.854644775390625,
+      "cache_hidden_delta_rms": 0.13419009745121002,
+      "cache_logit_max_abs": 0.125
+    },
+    {
+      "step": 18,
+      "recorded": 13,
+      "recorded_text": ".",
+      "cached": {
+        "argmax": 13,
+        "p_eos": 0.0001905741373775527,
+        "recorded_logit": 21.625,
+        "entropy_nats": 0.029135949909687042,
+        "leader_margin": 7.0
+      },
+      "full": {
+        "argmax": 13,
+        "p_eos": 0.00019056122982874513,
+        "recorded_logit": 21.625,
+        "entropy_nats": 0.029700499027967453,
+        "leader_margin": 7.0
+      },
+      "base_full": {
+        "argmax": 13,
+        "p_eos": 0.0005877765361219645,
+        "recorded_logit": 21.75,
+        "entropy_nats": 0.017863184213638306,
+        "leader_margin": 7.4375
+      },
+      "native_hidden_rms_before_adapter": 5.026265621185303,
+      "adapter_delta_rms": 1.2461191415786743,
+      "cache_hidden_delta_rms": 0.11644148081541061,
+      "cache_logit_max_abs": 0.15625
+    }
+  ],
+  "memory": {
+    "stage": "v3_cache_replay_complete",
+    "pressure_level": 1,
+    "free_percent": 66,
+    "swap_mib": 2402.94,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 939.41,
+    "process_peak_rss_mib": 2328.19,
+    "scratch_free_mib": 2979
+  },
+  "staged_weight_bytes": 5138425728,
+  "disk_weight_read_bytes": 8564042880,
+  "disk_weight_write_bytes": 0
+}

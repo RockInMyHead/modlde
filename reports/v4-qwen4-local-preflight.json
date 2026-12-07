@@ -1,0 +1,15 @@
+{
+  "memory_bytes": 17179869184,
+  "pressure": 1,
+  "free_disk_bytes": 5852426240,
+  "model_disk_bytes": 24324861839,
+  "min_estimated_physical_bytes": 31841054607,
+  "repo": "mlx-community/Qwen4-35B-A3B-3bit-text",
+  "revision": "4516e87f30a760cf71d80a71b3f36fbdd866242a",
+  "blocked": [
+    "physical_memory_below_weights_plus_7_gib",
+    "windex_legal_listener_is_active",
+    "insufficient_scratch_space",
+    "full_pinned_snapshot_is_missing"
+  ]
+}

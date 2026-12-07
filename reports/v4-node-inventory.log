@@ -1,0 +1,14 @@
+2026-12-07T11:55:20-0800
+Mac-mini-windexs.local
+17179869184
+Apple M4
+1
+Second Mac mini SSH control socket absent
+Mac.lan
+38654705664
+Apple M5 Max
+2
+Filesystem   1G-blocks Used Available Capacity iused      ifree %iused  Mounted on
+/dev/disk3s5       460  158       275    37%  652270 2890618160    0%   /System/Volumes/Data
+{"ready": true, "model": "Виндекс-Юрист", "parameters_billion": 27, "ranks": 1, "context_tokens": 76288, "verified_dating": true, "memory_turns": 32}
+ssh: connect to host 169.254.37.249 port 22: Operation timed out

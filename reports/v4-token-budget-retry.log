@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/training_v4.py", line 301, in <module>
+    run(cli.parse_args())
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/training_v4.py", line 271, in run
+    splits[name] = prepare_tokens(tok, [json.loads(line) for line in path.read_text().splitlines()])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/training_v4.py", line 83, in prepare_tokens
+    raise ValueError(f"{row['id']} needs {len(tokens)} sequence / {len(labels)} target tokens")
+ValueError: v45:h14 needs 563 sequence / 56 target tokens
+{"phase": "watchdog_exit", "exit_code": 1, "largest_sample_rss_mib": 392.359375, "seconds": 3.19}

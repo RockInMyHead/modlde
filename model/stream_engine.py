@@ -191,3 +191,57 @@ def exact_layerwise(initial, count, loader, function, output_loss, store, guard,
             gradients.write(index, local)
             del activation, parameters, local, partial
     return loss, final, direction, gradients
+
+
+def accumulated_layerwise(initial, count, loader, function, losses, store, guard):
+    """Reuse each staged layer for all examples in both directions.
+
+    Each loss must return a sum in float32. The caller chooses its common
+    normalization so that differently sized microbatches are weighted correctly.
+    """
+    telemetry = {"ssd_write_bytes": store.write(0, initial), "ssd_read_bytes": 0}
+    started = monotonic()
+    with staged_layers(range(count), loader, prefetched=True) as stages:
+        for index, parameters in stages:
+            guard(f"multi_forward_{index}")
+            states = store.read(index)
+            telemetry["ssd_read_bytes"] += store.file(index).stat().st_size
+            outputs = [function(index, parameters, state) for state in states]
+            telemetry["ssd_write_bytes"] += store.write(index + 1, outputs)
+            del parameters, states, outputs
+    telemetry["forward_seconds"] = monotonic() - started
+    started = monotonic()
+    output = store.read(count)
+    telemetry["ssd_read_bytes"] += store.file(count).stat().st_size
+    evaluated = [mx.vjp(loss, [state], [mx.array(1., dtype=mx.float32)])
+                 for state, loss in zip(output, losses, strict=True)]
+    values = [value[0] for value, _ in evaluated]
+    cotangents = [gradient[0] for _, gradient in evaluated]
+    mx.eval(values, cotangents)
+    del output, evaluated
+    gradients = ActivationStore(store.root / "shared-gradients")
+    with staged_layers(range(count - 1, -1, -1), loader, prefetched=True) as stages:
+        for index, parameters in stages:
+            guard(f"multi_backward_{index}")
+            states = store.read(index)
+            telemetry["ssd_read_bytes"] += store.file(index).stat().st_size
+
+            def forward(x, *weights):
+                return function(index, weights, x)
+
+            def parameter_gradients():
+                for position, (state, cotangent) in enumerate(zip(states, cotangents, strict=True)):
+                    _, partial = mx.vjp(forward, [state, *parameters], [cotangent])
+                    cotangents[position] = partial[0]
+                    yield [part.astype(mx.float32) for part in partial[1:]]
+
+            parts = parameter_gradients()
+            sums = next(parts)
+            mx.eval(sums, cotangents[0])
+            for local in parts:
+                sums = [previous + new for previous, new in zip(sums, local, strict=True)]
+                mx.eval(sums, cotangents)
+            telemetry["ssd_write_bytes"] += gradients.write(index, sums)
+            del parameters, states, parts, sums
+    telemetry["backward_seconds"] = monotonic() - started
+    return values, cotangents, gradients, telemetry

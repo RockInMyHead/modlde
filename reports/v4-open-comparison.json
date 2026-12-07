@@ -1,0 +1,42 @@
+{
+  "reasoning": {
+    "correct": 0,
+    "partial": 0,
+    "incorrect": 2,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 0,
+    "losses_vs_base": 2,
+    "paired_sign_p_two_sided": 0.5
+  },
+  "base": {
+    "correct": 0,
+    "partial": 2,
+    "incorrect": 0,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 2,
+    "losses_vs_base": 0,
+    "paired_sign_p_two_sided": 1.0
+  },
+  "lora": {
+    "correct": 0,
+    "partial": 0,
+    "incorrect": 2,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 0,
+    "losses_vs_base": 2,
+    "paired_sign_p_two_sided": 0.5
+  },
+  "recurrent": {
+    "correct": 0,
+    "partial": 2,
+    "incorrect": 0,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 2,
+    "losses_vs_base": 0,
+    "paired_sign_p_two_sided": 1.0
+  }
+}

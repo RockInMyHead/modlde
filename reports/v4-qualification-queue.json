@@ -1,0 +1,14 @@
+{
+  "archive_rows_scanned": 309178,
+  "preceding_splits_excluded_by_url": 43,
+  "pending_independent_review": 500,
+  "new_qualified_examples": 0,
+  "by_act_type": {
+    "Постановление": 108,
+    "Приказ": 108,
+    "Указ": 94,
+    "Федеральный закон": 108,
+    "Федеральный конституционный закон": 82
+  },
+  "sha256": "1d185dd6ccc5ddcca9f8ca29a7517837e6266c236e465d78a11b54809dd48b3d"
+}

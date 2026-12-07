@@ -1,0 +1,86 @@
+{
+  "lora": {
+    "correct": 1,
+    "partial": 0,
+    "incorrect": 0,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 1,
+    "losses_vs_base": 0,
+    "paired_sign_p_two_sided": 1.0,
+    "cases": {
+      "ee39f0170797": {
+        "case": "ee39f0170797",
+        "arm": "lora",
+        "cap": 64,
+        "finish": "length",
+        "legal": "correct",
+        "exact_quote": false,
+        "reason": "Вывод о законности запрета верен. Цитата изменяет начало фрагмента и обрывается на слове «противоречит»."
+      }
+    }
+  },
+  "base": {
+    "correct": 1,
+    "partial": 0,
+    "incorrect": 0,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 1,
+    "losses_vs_base": 0,
+    "paired_sign_p_two_sided": 1.0,
+    "cases": {
+      "ee39f0170797": {
+        "case": "ee39f0170797",
+        "arm": "base",
+        "cap": 64,
+        "finish": "length",
+        "legal": "correct",
+        "exact_quote": false,
+        "reason": "Ответ верно передаёт оценку запрета и вывод о правах заявителя. Цитата обрывается до слов суда о законности запрета."
+      }
+    }
+  },
+  "recurrent": {
+    "correct": 1,
+    "partial": 0,
+    "incorrect": 0,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 1,
+    "losses_vs_base": 0,
+    "paired_sign_p_two_sided": 1.0,
+    "cases": {
+      "ee39f0170797": {
+        "case": "ee39f0170797",
+        "arm": "recurrent",
+        "cap": 64,
+        "finish": "length",
+        "legal": "correct",
+        "exact_quote": false,
+        "reason": "Оценка пункта 11 передана верно. Цитата обрывается на названии Положения и не содержит запрошенного вывода."
+      }
+    }
+  },
+  "cross": {
+    "correct": 1,
+    "partial": 0,
+    "incorrect": 0,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 1,
+    "losses_vs_base": 0,
+    "paired_sign_p_two_sided": 1.0,
+    "cases": {
+      "ee39f0170797": {
+        "case": "ee39f0170797",
+        "arm": "cross",
+        "cap": 64,
+        "finish": "length",
+        "legal": "correct",
+        "exact_quote": false,
+        "reason": "Ответ верно указывает, что суд признал запрет законным. Цитата заканчивается до оценки оспоренного предписания."
+      }
+    }
+  }
+}

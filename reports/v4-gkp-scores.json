@@ -1,0 +1,86 @@
+{
+  "reasoning": {
+    "correct": 0,
+    "partial": 0,
+    "incorrect": 1,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 0,
+    "losses_vs_base": 1,
+    "paired_sign_p_two_sided": 1.0,
+    "cases": {
+      "f969e34b9645": {
+        "case": "f969e34b9645",
+        "arm": "reasoning",
+        "cap": 128,
+        "finish": "length",
+        "legal": "incorrect",
+        "exact_quote": false,
+        "reason": "Суд проверял норму. Он не признавал правомерными действия сотрудника и работодателя. Двойного взыскания нет потому, что без согласия перемещение невозможно. Различие двух мер этого не объясняет."
+      }
+    }
+  },
+  "base": {
+    "correct": 0,
+    "partial": 1,
+    "incorrect": 0,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 1,
+    "losses_vs_base": 0,
+    "paired_sign_p_two_sided": 1.0,
+    "cases": {
+      "f969e34b9645": {
+        "case": "f969e34b9645",
+        "arm": "base",
+        "cap": 128,
+        "finish": "length",
+        "legal": "partial",
+        "exact_quote": false,
+        "reason": "Верно объяснены возможность увольнения и отсутствие первого взыскания. В видимом ответе пропущены обязательное заключение и исход спора."
+      }
+    }
+  },
+  "lora": {
+    "correct": 0,
+    "partial": 0,
+    "incorrect": 1,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 0,
+    "losses_vs_base": 1,
+    "paired_sign_p_two_sided": 1.0,
+    "cases": {
+      "f969e34b9645": {
+        "case": "f969e34b9645",
+        "arm": "lora",
+        "cap": 128,
+        "finish": "length",
+        "legal": "incorrect",
+        "exact_quote": false,
+        "reason": "Верно объяснено отсутствие двойного взыскания, но ответ вводит правило, по которому для заключения достаточно материалов проверки или аттестации по отдельности. Суд такой альтернативы не установил. Исход спора пропущен."
+      }
+    }
+  },
+  "recurrent": {
+    "correct": 0,
+    "partial": 1,
+    "incorrect": 0,
+    "exact_quotes": 0,
+    "wins_vs_base": 0,
+    "ties_vs_base": 1,
+    "losses_vs_base": 0,
+    "paired_sign_p_two_sided": 1.0,
+    "cases": {
+      "f969e34b9645": {
+        "case": "f969e34b9645",
+        "arm": "recurrent",
+        "cap": 128,
+        "finish": "length",
+        "legal": "partial",
+        "exact_quote": false,
+        "reason": "Верно объяснено, почему увольнение могло последовать без двойного взыскания, и указана необходимость заключения. Фраза о материалах, по которым его составляют, оборвана. Исход спора пропущен."
+      }
+    }
+  }
+}

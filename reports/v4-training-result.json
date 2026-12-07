@@ -1,0 +1,201 @@
+{
+  "recipe": {
+    "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+    "train_sha256": "d350566a297b1aed1c8dac7573db0217368c787191ca856da3a5f30e111a5cb3",
+    "dev_sha256": "f27c97f68e37606799fb46964adf742ec931c8e6939b1a18f649f8f04f2bfa8c",
+    "steps": 24,
+    "learning_rate": 0.0002,
+    "seed": 83611,
+    "lora": {
+      "rank": 56,
+      "scale": 4.0,
+      "dropout": 0.0,
+      "keys": [
+        "self_attn.q_proj",
+        "self_attn.v_proj"
+      ]
+    },
+    "reasoning_cap": 0.12
+  },
+  "prefix": {
+    "boundary": 63,
+    "bytes": 232228259,
+    "network_weight_bytes": 13493059584,
+    "ssd_written_bytes": 14862608576,
+    "ssd_read_bytes": 14630380317,
+    "seconds": 421.163294915983,
+    "identity": "5b572c9a7859a4e009dea8f92157d85036ffefd9fd67a1a38c828767ebbfc683"
+  },
+  "arms": {
+    "reasoning": {
+      "selected_step": 24,
+      "steps": 24,
+      "resumed_at": 0,
+      "parameters": 1315841,
+      "changed_parameters": 1315841,
+      "selected_sha256": "dd43142b8ef2dfa84cb75dd491d301f4d50441b53b04a6809d8084fd49eea416",
+      "initial_dev": {
+        "nll": 1.046941663609745,
+        "target_tokens": 591,
+        "seconds": 1.3660692080156878
+      },
+      "selected_dev": {
+        "nll": 0.6433583629111146,
+        "target_tokens": 591,
+        "seconds": 1.3009633750189096
+      },
+      "target_tokens": 5780,
+      "input_tokens": 31077,
+      "seconds": 68.43196891597472,
+      "target_tokens_per_second": 84.46344729752062,
+      "checkpoint_recomputation_and_backward_seconds": 59.05588096205611,
+      "optimizer_math_seconds": 0.12735954101663083,
+      "memory": {
+        "stage": "v4_arm_complete",
+        "pressure_level": 1,
+        "free_percent": 52,
+        "swap_mib": 2410.94,
+        "swap_delta_mib": -64.0,
+        "mlx_peak_mib": 1846.15,
+        "process_peak_rss_mib": 2003.67,
+        "scratch_free_mib": 11748
+      }
+    },
+    "lora": {
+      "selected_step": 24,
+      "steps": 24,
+      "resumed_at": 0,
+      "parameters": 1318912,
+      "changed_parameters": 1318912,
+      "selected_sha256": "a1a8020d9756f7773991cbb79bb74164db5926e10a81aa8cba481f27e4006327",
+      "initial_dev": {
+        "nll": 1.046941663609745,
+        "target_tokens": 591,
+        "seconds": 1.2919996660202742
+      },
+      "selected_dev": {
+        "nll": 0.24125353172547523,
+        "target_tokens": 591,
+        "seconds": 1.3147916659945622
+      },
+      "target_tokens": 5780,
+      "input_tokens": 31077,
+      "seconds": 65.84138687502127,
+      "target_tokens_per_second": 87.78672920379812,
+      "checkpoint_recomputation_and_backward_seconds": 56.523056123172864,
+      "optimizer_math_seconds": 0.13485220685834065,
+      "memory": {
+        "stage": "v4_arm_complete",
+        "pressure_level": 1,
+        "free_percent": 54,
+        "swap_mib": 2410.94,
+        "swap_delta_mib": -64.0,
+        "mlx_peak_mib": 1832.72,
+        "process_peak_rss_mib": 2003.67,
+        "scratch_free_mib": 11728
+      }
+    },
+    "recurrent": {
+      "selected_step": 24,
+      "steps": 24,
+      "resumed_at": 0,
+      "parameters": 1315841,
+      "changed_parameters": 1315841,
+      "selected_sha256": "b73bdea517a0c6cca7a66197749c3eb48967e4c0770f1bfcfeedd20399d3111e",
+      "initial_dev": {
+        "nll": 1.046941663609745,
+        "target_tokens": 591,
+        "seconds": 1.3001528330496512
+      },
+      "selected_dev": {
+        "nll": 0.4734588145402886,
+        "target_tokens": 591,
+        "seconds": 1.3176662919577211
+      },
+      "target_tokens": 5780,
+      "input_tokens": 31077,
+      "seconds": 68.0840346670011,
+      "target_tokens_per_second": 84.89508631898755,
+      "checkpoint_recomputation_and_backward_seconds": 58.79217050020816,
+      "optimizer_math_seconds": 0.12367633089888841,
+      "memory": {
+        "stage": "v4_arm_complete",
+        "pressure_level": 1,
+        "free_percent": 56,
+        "swap_mib": 2410.94,
+        "swap_delta_mib": -64.0,
+        "mlx_peak_mib": 1929.33,
+        "process_peak_rss_mib": 2003.67,
+        "scratch_free_mib": 11710
+      }
+    },
+    "additive": {
+      "selected_step": 24,
+      "steps": 24,
+      "resumed_at": 0,
+      "parameters": 1315841,
+      "changed_parameters": 1315841,
+      "selected_sha256": "053b4b82f74e6e5aa79836c52a76c069c6b7987b27d28e397daa8ad108a038e1",
+      "initial_dev": {
+        "nll": 1.046941663609745,
+        "target_tokens": 591,
+        "seconds": 1.207989499962423
+      },
+      "selected_dev": {
+        "nll": 0.4755761232069503,
+        "target_tokens": 591,
+        "seconds": 1.1732123750261962
+      },
+      "target_tokens": 5780,
+      "input_tokens": 31077,
+      "seconds": 56.88197895803023,
+      "target_tokens_per_second": 101.6139048935817,
+      "checkpoint_recomputation_and_backward_seconds": 48.669700165395625,
+      "optimizer_math_seconds": 0.09578216407680884,
+      "memory": {
+        "stage": "v4_arm_complete",
+        "pressure_level": 1,
+        "free_percent": 65,
+        "swap_mib": 2402.94,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1903.17,
+        "process_peak_rss_mib": 2196.88,
+        "scratch_free_mib": 2951
+      }
+    },
+    "cross": {
+      "selected_step": 24,
+      "steps": 24,
+      "resumed_at": 0,
+      "parameters": 1310720,
+      "changed_parameters": 1310720,
+      "selected_sha256": "1f9f508775346d5025bac6b1bbe89384204f5ce94cc50422ab733734b5793f42",
+      "initial_dev": {
+        "nll": 1.046941663609745,
+        "target_tokens": 591,
+        "seconds": 1.1403419580310583
+      },
+      "selected_dev": {
+        "nll": 0.7865930676661974,
+        "target_tokens": 591,
+        "seconds": 1.163198874972295
+      },
+      "target_tokens": 5780,
+      "input_tokens": 31077,
+      "seconds": 54.333138082991354,
+      "target_tokens_per_second": 106.38075038425569,
+      "checkpoint_recomputation_and_backward_seconds": 46.35819474916207,
+      "optimizer_math_seconds": 0.21080929413437843,
+      "memory": {
+        "stage": "v4_arm_complete",
+        "pressure_level": 1,
+        "free_percent": 65,
+        "swap_mib": 2402.94,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1798.71,
+        "process_peak_rss_mib": 2199.81,
+        "scratch_free_mib": 2936
+      }
+    }
+  }
+}
