@@ -1,0 +1,17 @@
+{
+  "seed": 71438,
+  "layers": 8,
+  "lora": {
+    "rank": 8,
+    "scale": 4.0,
+    "dropout": 0.0,
+    "keys": ["self_attn.q_proj", "self_attn.v_proj"]
+  },
+  "learning_rate": 0.00015,
+  "batch": 2,
+  "epochs": 2,
+  "max_sequence_tokens": 512,
+  "min_memory_free_percent": 20,
+  "max_process_peak_gib": 6,
+  "max_swap_growth_mib": 128
+}

@@ -1,0 +1,199 @@
+{
+  "python_packages": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.26.0"
+  },
+  "hardware_bytes": 38654705664,
+  "serving_status": {
+    "ready": true,
+    "model": "Виндекс-Юрист",
+    "parameters_billion": 27,
+    "ranks": 1,
+    "context_tokens": 76288,
+    "verified_dating": true,
+    "memory_turns": 32
+  },
+  "serving": {
+    "path": "/Users/admin/vindex-studio/updates/galina-norm.QAiORB/model27-candidate",
+    "model_type": "qwen3_5",
+    "physical_bytes": 16054541349,
+    "storage_occupied_by_dtype": {
+      "BF16": 2607585760,
+      "U32": 13446676480
+    },
+    "parameters": {
+      "text": 26895998464,
+      "vision": 460730096
+    },
+    "architecture": {
+      "hidden_size": 5120,
+      "num_hidden_layers": 64,
+      "intermediate_size": 17408,
+      "vocab_size": 248320,
+      "max_position_embeddings": 262144,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 4,
+      "head_dim": 256,
+      "linear_num_key_heads": 16,
+      "linear_num_value_heads": 48,
+      "linear_key_head_dim": 128,
+      "linear_value_head_dim": 128,
+      "linear_conv_kernel_dim": 4,
+      "tie_word_embeddings": false,
+      "attn_output_gate": true,
+      "mtp_num_hidden_layers": 1
+    },
+    "layer_types": {
+      "linear_attention": 48,
+      "full_attention": 16
+    },
+    "quantization": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "representative_logical_shapes": {
+      "language_model.model.embed_tokens.weight": [
+        248320,
+        5120
+      ],
+      "language_model.model.layers.0.linear_attn.in_proj_qkv.weight": [
+        10240,
+        5120
+      ],
+      "language_model.model.layers.3.mlp.down_proj.weight": [
+        5120,
+        17408
+      ],
+      "language_model.model.layers.3.mlp.gate_proj.weight": [
+        17408,
+        5120
+      ],
+      "language_model.model.layers.3.self_attn.k_proj.weight": [
+        1024,
+        5120
+      ],
+      "language_model.model.layers.3.self_attn.o_proj.weight": [
+        5120,
+        6144
+      ],
+      "language_model.model.layers.3.self_attn.q_proj.weight": [
+        12288,
+        5120
+      ],
+      "language_model.model.layers.3.self_attn.v_proj.weight": [
+        1024,
+        5120
+      ],
+      "language_model.lm_head.weight": [
+        248320,
+        5120
+      ],
+      "language_model.model.norm.weight": [
+        5120
+      ]
+    },
+    "config_sha256": "14b65a0ee06517060a6bbd979bb1a8ff54e7b304b1a1f01d54344b88b8285e85"
+  },
+  "draft": {
+    "path": "/Users/admin/vindex-studio/draft2",
+    "model_type": "qwen3_5",
+    "physical_bytes": 1722271785,
+    "storage_occupied_by_dtype": {
+      "BF16": 781509696,
+      "U32": 940638208,
+      "F32": 1152
+    },
+    "parameters": {
+      "text": 1881825088,
+      "vision": 331416576
+    },
+    "architecture": {
+      "hidden_size": 2048,
+      "num_hidden_layers": 24,
+      "intermediate_size": 6144,
+      "vocab_size": 248320,
+      "max_position_embeddings": 262144,
+      "num_attention_heads": 8,
+      "num_key_value_heads": 2,
+      "head_dim": 256,
+      "linear_num_key_heads": 16,
+      "linear_num_value_heads": 16,
+      "linear_key_head_dim": 128,
+      "linear_value_head_dim": 128,
+      "linear_conv_kernel_dim": 4,
+      "tie_word_embeddings": true,
+      "attn_output_gate": true,
+      "mtp_num_hidden_layers": 1
+    },
+    "layer_types": {
+      "linear_attention": 18,
+      "full_attention": 6
+    },
+    "quantization": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "representative_logical_shapes": {
+      "language_model.model.embed_tokens.weight": [
+        248320,
+        2048
+      ],
+      "language_model.model.layers.0.linear_attn.in_proj_qkv.weight": [
+        6144,
+        2048
+      ],
+      "language_model.model.layers.3.mlp.down_proj.weight": [
+        2048,
+        6144
+      ],
+      "language_model.model.layers.3.mlp.gate_proj.weight": [
+        6144,
+        2048
+      ],
+      "language_model.model.layers.3.self_attn.k_proj.weight": [
+        512,
+        2048
+      ],
+      "language_model.model.layers.3.self_attn.o_proj.weight": [
+        2048,
+        2048
+      ],
+      "language_model.model.layers.3.self_attn.q_proj.weight": [
+        4096,
+        2048
+      ],
+      "language_model.model.layers.3.self_attn.v_proj.weight": [
+        512,
+        2048
+      ],
+      "language_model.model.norm.weight": [
+        2048
+      ]
+    },
+    "config_sha256": "beb7fc5a6e0405fe332821cf1a8ef7b69bb390a8c8933171647de5579debf949"
+  },
+  "changed_tensors": {
+    "language_model.model.norm.weight": {
+      "shape": [
+        5120
+      ],
+      "dtype": "BF16",
+      "shard": "model-00003-of-00003.safetensors"
+    }
+  },
+  "base_path_for_restore": "/Users/admin/vindex-studio/model27",
+  "active_path_for_restore": "/Users/admin/vindex-studio/updates/galina-norm.QAiORB/model27-candidate",
+  "production_file_sha256": {
+    "bin/start-chat": "6e06c0cdd28570c93ec653f65cbf34c0dafa54dde78443efcb2a61a4f20408f9",
+    "app/chat27.py": "16f2a308fda80a44b6077a11eab748c20bd38d59f65c6ab8618a98ace8deeb4a",
+    "app/chat27.html": "2765072615aa0027fafde1e283a6864253376f2f9c67245025c162dd04862411",
+    "app/memory27.py": "c9d56ac9fccad4c1b643661c80c6a4d77ed5a427204311d63656813b7a35aca6",
+    "app/migration27.py": "0172cb528c9c497a16575cf74c6d6eb7539f678881b5804bbc61567c11b7f7a9",
+    "app/higher_court27.py": "82791e4a2f4553baaa4b7ca5335fcf48ce612e5b093e9dc55d0cd164a31f0a27",
+    "app/pipeline_weights.py": "6de7fdf604cb0d7cf1cc097d2ea81688f2a69c24321f8817b3e58dc379e0a1bb",
+    "app/draft27.py": "ac19fdd5324cdd140703e1a12e3327cdc5ec446eeab362e3ecb922994eaf4365"
+  }
+}

@@ -1,0 +1,7 @@
+target_tokens,document_tokens,trial,wall_seconds,server_seconds,ttft_seconds,output_tps,output_tokens,generated,memory_free_after,finish,error
+1024,1024,1,10.494,10.5,6.263,27.3,115,True,37,stop,
+1024,1024,2,5.686,5.7,1.945,30.3,113,True,38,stop,
+4096,4096,1,13.975,14.0,7.594,28.0,178,True,36,stop,
+4096,4096,2,11.575,11.6,7.594,28.8,114,True,36,stop,
+8192,8192,1,21.581,21.6,16.121,28.5,155,True,34,stop,
+8192,8192,2,21.886,21.9,15.799,27.4,166,True,34,stop,

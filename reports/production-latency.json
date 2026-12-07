@@ -1,0 +1,154 @@
+{
+  "runtime": {
+    "ready": true,
+    "model": "Виндекс-Юрист",
+    "parameters_billion": 27,
+    "ranks": 1,
+    "context_tokens": 76288,
+    "verified_dating": true,
+    "memory_turns": 32
+  },
+  "measurement": "warmed server, fresh sessions; nominal length counts source only",
+  "results": [
+    {
+      "target_tokens": 1024,
+      "document_tokens": 1024,
+      "trial": 1,
+      "wall_seconds": 10.494,
+      "server_seconds": 10.5,
+      "ttft_seconds": 6.263,
+      "output_tps": 27.3,
+      "output_tokens": 115,
+      "generated": true,
+      "memory_free_after": 37,
+      "finish": "stop",
+      "error": null
+    },
+    {
+      "target_tokens": 1024,
+      "document_tokens": 1024,
+      "trial": 2,
+      "wall_seconds": 5.686,
+      "server_seconds": 5.7,
+      "ttft_seconds": 1.945,
+      "output_tps": 30.3,
+      "output_tokens": 113,
+      "generated": true,
+      "memory_free_after": 38,
+      "finish": "stop",
+      "error": null
+    },
+    {
+      "target_tokens": 4096,
+      "document_tokens": 4096,
+      "trial": 1,
+      "wall_seconds": 13.975,
+      "server_seconds": 14.0,
+      "ttft_seconds": 7.594,
+      "output_tps": 28.0,
+      "output_tokens": 178,
+      "generated": true,
+      "memory_free_after": 36,
+      "finish": "stop",
+      "error": null
+    },
+    {
+      "target_tokens": 4096,
+      "document_tokens": 4096,
+      "trial": 2,
+      "wall_seconds": 11.575,
+      "server_seconds": 11.6,
+      "ttft_seconds": 7.594,
+      "output_tps": 28.8,
+      "output_tokens": 114,
+      "generated": true,
+      "memory_free_after": 36,
+      "finish": "stop",
+      "error": null
+    },
+    {
+      "target_tokens": 8192,
+      "document_tokens": 8192,
+      "trial": 1,
+      "wall_seconds": 21.581,
+      "server_seconds": 21.6,
+      "ttft_seconds": 16.121,
+      "output_tps": 28.5,
+      "output_tokens": 155,
+      "generated": true,
+      "memory_free_after": 34,
+      "finish": "stop",
+      "error": null
+    },
+    {
+      "target_tokens": 8192,
+      "document_tokens": 8192,
+      "trial": 2,
+      "wall_seconds": 21.886,
+      "server_seconds": 21.9,
+      "ttft_seconds": 15.799,
+      "output_tps": 27.4,
+      "output_tokens": 166,
+      "generated": true,
+      "memory_free_after": 34,
+      "finish": "stop",
+      "error": null
+    }
+  ],
+  "summary": {
+    "1024": {
+      "n": 2,
+      "ttft": {
+        "p50": 1.945,
+        "p95": 6.263,
+        "p99": 6.263
+      },
+      "wall": {
+        "p50": 5.686,
+        "p95": 10.494,
+        "p99": 10.494
+      },
+      "generation_tps": {
+        "p50": 27.3,
+        "p95": 30.3,
+        "p99": 30.3
+      }
+    },
+    "4096": {
+      "n": 2,
+      "ttft": {
+        "p50": 7.594,
+        "p95": 7.594,
+        "p99": 7.594
+      },
+      "wall": {
+        "p50": 11.575,
+        "p95": 13.975,
+        "p99": 13.975
+      },
+      "generation_tps": {
+        "p50": 28.0,
+        "p95": 28.8,
+        "p99": 28.8
+      }
+    },
+    "8192": {
+      "n": 2,
+      "ttft": {
+        "p50": 15.799,
+        "p95": 16.121,
+        "p99": 16.121
+      },
+      "wall": {
+        "p50": 21.581,
+        "p95": 21.886,
+        "p99": 21.886
+      },
+      "generation_tps": {
+        "p50": 27.4,
+        "p95": 28.5,
+        "p99": 28.5
+      }
+    }
+  }
+}

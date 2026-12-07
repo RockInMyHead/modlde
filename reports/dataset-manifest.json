@@ -1,0 +1,42 @@
+{
+  "seed": 71438,
+  "database": "federal_laws.sqlite",
+  "split_rule": "one law family per pair",
+  "excluded_prior_document_ids": 1184,
+  "excluded_provenance_sha256": [
+    "c19956104f4d5d33f73edbf39c1c4a255b09dca769c6ef3ec34a3ae23dcff6b9"
+  ],
+  "test": {
+    "law_families": 150,
+    "paired_tasks": 300,
+    "categories": {
+      "scope": 37,
+      "condition": 37,
+      "modality": 38,
+      "time_unit": 38
+    },
+    "sha256": "6ab8548d77688f0322b2889ee45f84695fae6c21cc6d84ffa948b1690e33b38a"
+  },
+  "validation": {
+    "law_families": 60,
+    "paired_tasks": 120,
+    "categories": {
+      "condition": 15,
+      "modality": 15,
+      "scope": 15,
+      "time_unit": 15
+    },
+    "sha256": "b43863b4ebf2facc6b42ecb7c0cc6cc1502baf2e8d8fdb0464c2a5e7831da9f5"
+  },
+  "train": {
+    "law_families": 250,
+    "paired_tasks": 500,
+    "categories": {
+      "time_unit": 76,
+      "scope": 76,
+      "modality": 77,
+      "condition": 21
+    },
+    "sha256": "071ca3aebee9cff79188c11705f56a1ba53923e5586d79e6f1f406e802933d67"
+  }
+}
