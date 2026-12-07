@@ -16,3 +16,16 @@ export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
 Для регенерации корпуса используйте `benchmarks/build_evidence.py` с указанием исходной SQLite и исключений `--exclude-provenance ../../outputs/vindex-law-sft/data/provenance.jsonl`. Скрипт создаёт только новый каталог. Тестовые метки читаются модельным экспериментом после выбора контрольной точки.
 
 Экспериментальные веса лежат отдельно. Выставление экспериментального API и переключение рабочего чата принадлежат этапу после подтверждения качества на новой базовой модели.
+
+Отдельные проверки сохранённой точки.
+
+```bash
+.venv/bin/python -Bu -m benchmarks.verify_grounding \
+  ../../outputs/vindex-law-sft/base-mlx-4bit checkpoints/evidence-attention-01 \
+  data configs/evidence_attention_mini.json reports/new-grounding.json
+.venv/bin/python -Bu -m model.verify_evidence \
+  ../../outputs/vindex-law-sft/base-mlx-4bit checkpoints/evidence-attention-01 \
+  configs/evidence_attention_mini.json источник.txt вариант-А.txt вариант-Б.txt
+```
+
+Команда сверки возвращает выбор нейросети и проверенный диапазон цитаты, если выбранный текст найден в представленном источнике.

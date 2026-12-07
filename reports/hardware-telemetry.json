@@ -1,0 +1,215 @@
+{
+  "kind": "machine-wide GPU and serving-process CPU, includes other workload",
+  "exit_code": 0,
+  "observations": [
+    {
+      "seconds": 0,
+      "server_cpu_percent": 0.0,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 0,
+        "Renderer Utilization %": 0,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 0.001,
+      "server_cpu_percent": 0.0,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 0,
+        "Renderer Utilization %": 0,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 0.831,
+      "server_cpu_percent": 0.0,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 0,
+        "Renderer Utilization %": 0,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 1.655,
+      "server_cpu_percent": 41.1,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 92,
+        "Renderer Utilization %": 73,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 2.496,
+      "server_cpu_percent": 46.9,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 95,
+        "Renderer Utilization %": 80,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 3.348,
+      "server_cpu_percent": 47.0,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 92,
+        "Renderer Utilization %": 81,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 4.198,
+      "server_cpu_percent": 53.6,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 91,
+        "Renderer Utilization %": 77,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 5.041,
+      "server_cpu_percent": 46.6,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 93,
+        "Renderer Utilization %": 75,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 5.884,
+      "server_cpu_percent": 49.5,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 96,
+        "Renderer Utilization %": 88,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 6.724,
+      "server_cpu_percent": 45.3,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 96,
+        "Renderer Utilization %": 76,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 7.57,
+      "server_cpu_percent": 44.9,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 96,
+        "Renderer Utilization %": 86,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 8.424,
+      "server_cpu_percent": 50.5,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 96,
+        "Renderer Utilization %": 86,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 9.268,
+      "server_cpu_percent": 57.2,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 90,
+        "Renderer Utilization %": 44,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 10.103,
+      "server_cpu_percent": 59.2,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 91,
+        "Renderer Utilization %": 51,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 10.942,
+      "server_cpu_percent": 62.3,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 91,
+        "Renderer Utilization %": 73,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 11.777,
+      "server_cpu_percent": 57.4,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 91,
+        "Renderer Utilization %": 72,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 12.618,
+      "server_cpu_percent": 60.3,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 89,
+        "Renderer Utilization %": 53,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 13.454,
+      "server_cpu_percent": 60.9,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 90,
+        "Renderer Utilization %": 61,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    },
+    {
+      "seconds": 14.29,
+      "server_cpu_percent": 58.8,
+      "memory_pressure_level": 1,
+      "system_gpu_percentages": {
+        "Device Utilization %": 90,
+        "Renderer Utilization %": 65,
+        "Tiler Utilization %": 0
+      },
+      "swap": "total = 2048.00M  used = 1249.69M  free = 798.31M  (encrypted)"
+    }
+  ]
+}

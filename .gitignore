@@ -6,3 +6,5 @@ __pycache__/
 .venv/
 
 data-smoke/
+
+reports/grounding-01.jsonl

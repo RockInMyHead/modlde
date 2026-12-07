@@ -1,0 +1,5432 @@
+{
+  "shortcut_original_accuracy": 0.75,
+  "strict_accuracy_delta_95_ci": [
+    0.72,
+    0.8533333333333334
+  ],
+  "arms": {
+    "base": {
+      "all_four_correct": 0.0,
+      "per_choice_accuracy": 0.5016666666666667,
+      "families": 150,
+      "choices": 600
+    },
+    "adapted": {
+      "all_four_correct": 0.7866666666666666,
+      "per_choice_accuracy": 0.9416666666666667,
+      "families": 150,
+      "choices": 600
+    }
+  },
+  "predictions": {
+    "base": {
+      "ruslawod:102071595:f081f134f434aa308285": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102069951:a49c40881e1aa2a82976": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102440222:53a4fe14b970508db916": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102039062:1f2ef3a45c60cb8d9d66": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102011969:214301a4c4b69f220857": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102147414:c4d08f65ef1538bfa4b1": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102016404:d0965f1d10125f57c36e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102048370:d9fa0648ba6537af4019": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102165163:56c798233b599ca91979": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102033238:37f382490ef1b166b296": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102115847:ab20c10ee08d7010efb4": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102801499:46f0ae001a621ebee173": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:602236826:33adcddc6da5c6b60ab6": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102022779:5b74d2e608967d1b5143": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102088094:0134a73d34e2d2f0e29a": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010123:b95789b8b3d13181b03b": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102046068:572d20cd957a8ba8b57f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102478376:168f4eaa79d549625ffe": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102035387:ea4a4cfd095244fd23d4": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102020371:4f606e8f38c29cc5d900": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102052756:83154a08b77edcaf6921": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102128250:3a7b014ed9f1456f38d4": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102035294:0efbd45114efe86c802d": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102115974:cf691160504acbfaad05": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:603637578:ae8e9a18198f2fbba178": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102165152:3c6e7f549b2807933dfd": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:607604930:7dc4fb9f411b7cbee8ac": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102081999:71f82da626419df413de": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102486049:8c168b2a2014e4422b53": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102349617:c9fced923cd3736fb31a": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010150:77bcbe6d036fdecda15a": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102084553:d97aa02e785f06fdaa2e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102054703:ca1725925b88d53f8e00": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102073945:1c4e4ed8a70fdecf29ec": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:608328152:aa88f959b588b2ae9363": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102403339:c99df5c3cbf5bde2b84a": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102022488:fb946b0378cee5baa112": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010260:47126c8805a90b728476": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102148436:39f5c1f6b70ef5918fee": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102801489:f4ceb671860de9dde38c": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102035455:a4a7638cc029626744de": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102036012:1065d846f1545e05e017": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102014778:4b48043521853c974f8e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102384031:37e1bef87003ae1f4752": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102076346:d9d809dfa7f3a6424cf6": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102041157:937d5f0053a945637181": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102171105:1c82644f86da16908439": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102152698:885995d2ed1357aa3a8f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102957954:d70e653d1b8ceb52a8e0": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102396725:25985d87ac1eee482d50": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010211:d5bdbe8fd3d1dcbbd69c": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102051007:c2e04d29121c91eca99a": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102038309:79472e450780937d175e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102034405:440dfa05af9df787ff8e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102129509:87e0fa509674f401eb3d": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102111154:43a0fd91efe460a93cde": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102023592:d436b95d280e1f86e04e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102060920:fc8bb5bf2238b6e60831": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102042271:2ebc7527a926fbc7654d": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102374686:1cf826a077810411708f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102059861:6dabfe6a9129c74b6d7f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102033334:45026b0d222b5f3a3bd7": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102474052:926b156b98af784749fe": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102060518:2d13c00574e5bb5edb40": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102078217:a9917d30b83bcb733963": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102957977:f456515f547726a3ed23": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102033664:9f1f3b226b283ce4ea4f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102651464:872a9fae99dad8fca3a1": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102080651:50827fdae7023b4544d7": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010144:1c8ab446fcbca4e82f8f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:610012670:ef68cabc8d525f2587f9": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102022784:b61bb4f867d9811c58bc": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010264:0f107ecb27e26e95921d": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102024126:4037f5fe34517762646e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102348776:e313cdd43be2607d25e9": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102043016:a1d6960a77dc00ae2ab4": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102498094:88a68f6278522d7737b4": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102011245:ca26dbdf8ffd33c48782": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102065327:3717c27cb25346aacc85": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102353831:44cd658ad400db7d4c02": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102061053:5e1888c7085954ebb037": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010243:c29b708cda8b148d87c9": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102105192:6f6832fa3a5fe7b9f26f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:605730583:e7d999a05982dda87973": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102052266:bc898457dd7474674bed": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102017207:8626902fd8153ed1c22e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102170553:1b93f027bfd0a8c17fa4": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102038928:4c4fc3c300e5134b3beb": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102111785:637888c53e4ee20879ff": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102060449:ebbf2299cc103e4f75c1": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102171103:1e99ab3752f5ae47b0c8": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102079587:7b57d43c800ff950b871": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102054620:67f954f268bddc5d3063": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102111248:8d3b41d9e960a584527e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102171897:635e19e27f7a81c83a50": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102135361:98082d2a5ee1b5d530cb": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102066832:910997306ba35f1a1291": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102020506:e99c1ae671cb196bbb34": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102090462:a7748e0fc2026e4797dd": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102100440:96746f27cc48dc88f18c": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:609978689:8686a9889b08b342ad8d": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:604495947:8312295d944efe5ddab4": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102012715:c283be21f40f29e8d2c3": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102098588:d554532d854b1b1c460e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102126851:99f7fae5d07b2f13a302": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102013531:f4972dbde9798080c8df": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010261:763d2e27ba13d4b940a1": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102137440:e0777aca6a2129f7a933": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102072376:61ce12d8ebb18ae7429f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102647704:7b0b367ffb04e7361305": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102079221:15683ebcf55f53d08fc4": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010250:4e1f2fba2118f0e6f77e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102060521:a9f05b9527cffc8e83c1": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102090475:eba2b566da5d4fd59c1a": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102471607:dff9b47d2b045a86485c": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102061039:b91d14ae1cdd8bf1be3e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102126666:33eb9f7f93b3df62f486": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102038941:d76eb91e24eb04a4a120": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102076756:77faabaa4049bdd5c14b": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102048349:e420b7cf38b97a6fb353": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102063519:d45ddd2b948b5afbb601": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102063405:49b1fc025af8b3eeb6b6": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102061035:4d79b8c2666511c7e74e": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102012069:a28bc9b581d53b558a8b": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102376336:7eedbbb8570f6506e767": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:608103591:af25dafcd8fb30d9d342": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102386393:911b3fa904a037307727": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102373467:85fc72e5238cc4d9faa0": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102111148:c9b2621791daf21f8f1f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102013459:a4bc67651176e4da36d8": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102118574:b0602ec6e885c85ec089": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102478378:393d5751b407b7954cf9": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102365301:89e665346123b55379c7": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:610695720:86b82913e613332e7bae": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:605754271:b59d73cb1833c0f5ef1d": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102140445:b522f6117a27246562c0": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:607845334:f77f64623fb35bd9d2cf": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:604576066:57ec87c815fe9672184f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010265:7bd31f803961c7630e45": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102013831:b7a8e96c9a6288bf0acd": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102059497:0960e83a4dff69f48b13": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102010151:2a7f6644044a3358b2e9": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102722372:5814ea3b6835c42290c6": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:610431174:601d0657e4f49680d30c": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102111247:03be90ac47b2fb8f3a17": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102579815:ca4b406d1080144eb756": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102071958:445b3c99013785c6800a": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102375688:3eb7044ea992fee155b2": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102069020:5ad975a64be3e4c41ccb": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102376331:63755148cdd2290c4986": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      }
+    },
+    "adapted": {
+      "ruslawod:102071595:f081f134f434aa308285": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102069951:a49c40881e1aa2a82976": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102440222:53a4fe14b970508db916": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102039062:1f2ef3a45c60cb8d9d66": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102011969:214301a4c4b69f220857": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102147414:c4d08f65ef1538bfa4b1": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102016404:d0965f1d10125f57c36e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102048370:d9fa0648ba6537af4019": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102165163:56c798233b599ca91979": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102033238:37f382490ef1b166b296": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102115847:ab20c10ee08d7010efb4": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102801499:46f0ae001a621ebee173": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:602236826:33adcddc6da5c6b60ab6": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102022779:5b74d2e608967d1b5143": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102088094:0134a73d34e2d2f0e29a": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010123:b95789b8b3d13181b03b": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102046068:572d20cd957a8ba8b57f": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102478376:168f4eaa79d549625ffe": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102035387:ea4a4cfd095244fd23d4": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102020371:4f606e8f38c29cc5d900": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102052756:83154a08b77edcaf6921": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102128250:3a7b014ed9f1456f38d4": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102035294:0efbd45114efe86c802d": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102115974:cf691160504acbfaad05": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:603637578:ae8e9a18198f2fbba178": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102165152:3c6e7f549b2807933dfd": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:607604930:7dc4fb9f411b7cbee8ac": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102081999:71f82da626419df413de": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102486049:8c168b2a2014e4422b53": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102349617:c9fced923cd3736fb31a": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010150:77bcbe6d036fdecda15a": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102084553:d97aa02e785f06fdaa2e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102054703:ca1725925b88d53f8e00": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102073945:1c4e4ed8a70fdecf29ec": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:608328152:aa88f959b588b2ae9363": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102403339:c99df5c3cbf5bde2b84a": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102022488:fb946b0378cee5baa112": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010260:47126c8805a90b728476": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102148436:39f5c1f6b70ef5918fee": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102801489:f4ceb671860de9dde38c": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102035455:a4a7638cc029626744de": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102036012:1065d846f1545e05e017": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102014778:4b48043521853c974f8e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102384031:37e1bef87003ae1f4752": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102076346:d9d809dfa7f3a6424cf6": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102041157:937d5f0053a945637181": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102171105:1c82644f86da16908439": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102152698:885995d2ed1357aa3a8f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102957954:d70e653d1b8ceb52a8e0": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102396725:25985d87ac1eee482d50": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010211:d5bdbe8fd3d1dcbbd69c": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102051007:c2e04d29121c91eca99a": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102038309:79472e450780937d175e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102034405:440dfa05af9df787ff8e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102129509:87e0fa509674f401eb3d": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102111154:43a0fd91efe460a93cde": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102023592:d436b95d280e1f86e04e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102060920:fc8bb5bf2238b6e60831": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102042271:2ebc7527a926fbc7654d": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102374686:1cf826a077810411708f": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102059861:6dabfe6a9129c74b6d7f": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102033334:45026b0d222b5f3a3bd7": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102474052:926b156b98af784749fe": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102060518:2d13c00574e5bb5edb40": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102078217:a9917d30b83bcb733963": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102957977:f456515f547726a3ed23": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102033664:9f1f3b226b283ce4ea4f": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102651464:872a9fae99dad8fca3a1": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102080651:50827fdae7023b4544d7": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010144:1c8ab446fcbca4e82f8f": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:610012670:ef68cabc8d525f2587f9": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102022784:b61bb4f867d9811c58bc": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010264:0f107ecb27e26e95921d": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102024126:4037f5fe34517762646e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102348776:e313cdd43be2607d25e9": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102043016:a1d6960a77dc00ae2ab4": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102498094:88a68f6278522d7737b4": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102011245:ca26dbdf8ffd33c48782": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102065327:3717c27cb25346aacc85": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102353831:44cd658ad400db7d4c02": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102061053:5e1888c7085954ebb037": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010243:c29b708cda8b148d87c9": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102105192:6f6832fa3a5fe7b9f26f": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:605730583:e7d999a05982dda87973": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102052266:bc898457dd7474674bed": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102017207:8626902fd8153ed1c22e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102170553:1b93f027bfd0a8c17fa4": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102038928:4c4fc3c300e5134b3beb": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102111785:637888c53e4ee20879ff": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102060449:ebbf2299cc103e4f75c1": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102171103:1e99ab3752f5ae47b0c8": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102079587:7b57d43c800ff950b871": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102054620:67f954f268bddc5d3063": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102111248:8d3b41d9e960a584527e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102171897:635e19e27f7a81c83a50": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102135361:98082d2a5ee1b5d530cb": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102066832:910997306ba35f1a1291": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102020506:e99c1ae671cb196bbb34": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102090462:a7748e0fc2026e4797dd": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102100440:96746f27cc48dc88f18c": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:609978689:8686a9889b08b342ad8d": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:604495947:8312295d944efe5ddab4": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102012715:c283be21f40f29e8d2c3": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102098588:d554532d854b1b1c460e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102126851:99f7fae5d07b2f13a302": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102013531:f4972dbde9798080c8df": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010261:763d2e27ba13d4b940a1": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102137440:e0777aca6a2129f7a933": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102072376:61ce12d8ebb18ae7429f": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102647704:7b0b367ffb04e7361305": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102079221:15683ebcf55f53d08fc4": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010250:4e1f2fba2118f0e6f77e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102060521:a9f05b9527cffc8e83c1": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102090475:eba2b566da5d4fd59c1a": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102471607:dff9b47d2b045a86485c": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102061039:b91d14ae1cdd8bf1be3e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102126666:33eb9f7f93b3df62f486": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102038941:d76eb91e24eb04a4a120": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102076756:77faabaa4049bdd5c14b": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102048349:e420b7cf38b97a6fb353": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102063519:d45ddd2b948b5afbb601": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102063405:49b1fc025af8b3eeb6b6": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102061035:4d79b8c2666511c7e74e": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102012069:a28bc9b581d53b558a8b": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102376336:7eedbbb8570f6506e767": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:608103591:af25dafcd8fb30d9d342": {
+        "original_0": {
+          "prediction": 1,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102386393:911b3fa904a037307727": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102373467:85fc72e5238cc4d9faa0": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102111148:c9b2621791daf21f8f1f": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102013459:a4bc67651176e4da36d8": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102118574:b0602ec6e885c85ec089": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102478378:393d5751b407b7954cf9": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102365301:89e665346123b55379c7": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:610695720:86b82913e613332e7bae": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:605754271:b59d73cb1833c0f5ef1d": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 1,
+          "label": 0
+        }
+      },
+      "ruslawod:102140445:b522f6117a27246562c0": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:607845334:f77f64623fb35bd9d2cf": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:604576066:57ec87c815fe9672184f": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010265:7bd31f803961c7630e45": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102013831:b7a8e96c9a6288bf0acd": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102059497:0960e83a4dff69f48b13": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102010151:2a7f6644044a3358b2e9": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102722372:5814ea3b6835c42290c6": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:610431174:601d0657e4f49680d30c": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102111247:03be90ac47b2fb8f3a17": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102579815:ca4b406d1080144eb756": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102071958:445b3c99013785c6800a": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102375688:3eb7044ea992fee155b2": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102069020:5ad975a64be3e4c41ccb": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      },
+      "ruslawod:102376331:63755148cdd2290c4986": {
+        "original_0": {
+          "prediction": 0,
+          "label": 0
+        },
+        "original_1": {
+          "prediction": 1,
+          "label": 1
+        },
+        "switched_1": {
+          "prediction": 0,
+          "label": 1
+        },
+        "switched_0": {
+          "prediction": 0,
+          "label": 0
+        }
+      }
+    }
+  },
+  "memory": {
+    "free_percent": 63,
+    "swap_mib": 221.5,
+    "peak_gib": 1.674
+  }
+}

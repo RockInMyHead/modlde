@@ -1,0 +1,5 @@
+metric,unit,base,adapted
+choice_accuracy,fraction,0.5033333333333333,0.9833333333333333
+both_orders_correct,fraction,0.006666666666666667,0.9666666666666667
+correct_all_four_source_pairs,fraction,0.0,0.7866666666666666
+free_exact_quotes,count,9,9

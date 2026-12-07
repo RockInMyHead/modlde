@@ -18,6 +18,9 @@ from mlx_lm.tuner.utils import linear_to_lora_layers
 from mlx_lm.utils import load
 
 GIB = 1024**3
+EVIDENCE_SYSTEM = ("Сверь два варианта с приложенным текстом правового акта. "
+                   "Выбери вариант, который воспроизводит исходную формулировку дословно. "
+                   "Ответь одной буквой: А или Б.")
 
 
 class MemoryBudget:
@@ -50,19 +53,20 @@ def log(**fields):
     print(json.dumps(fields, ensure_ascii=False), flush=True)
 
 
+def encode_evidence(tokenizer, context, options):
+    user=f"Источник:\n{context}\n\nА. {options[0]}\nБ. {options[1]}"
+    rendered=tokenizer.apply_chat_template(
+        [{"role":"system","content":EVIDENCE_SYSTEM},{"role":"user","content":user}],
+        tokenize=False,add_generation_prompt=True,enable_thinking=False,
+    )
+    return tokenizer.encode(rendered,add_special_tokens=False)
+
+
 def read_split(directory, kind, tokenizer, max_tokens):
-    system = ("Сверь два варианта с приложенным текстом правового акта. "
-              "Выбери вариант, который воспроизводит исходную формулировку дословно. "
-              "Ответь одной буквой: А или Б.")
     examples = []
     for line in (directory/(kind+".jsonl")).read_text().splitlines():
         row = json.loads(line)
-        user = f"Источник:\n{row['context']}\n\nА. {row['options'][0]}\nБ. {row['options'][1]}"
-        rendered = tokenizer.apply_chat_template(
-            [{"role": "system", "content": system}, {"role": "user", "content": user}],
-            tokenize=False, add_generation_prompt=True, enable_thinking=False,
-        )
-        tokens = tokenizer.encode(rendered, add_special_tokens=False)
+        tokens=encode_evidence(tokenizer,row["context"],row["options"])
         if len(tokens) > max_tokens:
             raise ValueError(f"{row['document_id']}: {len(tokens)} tokens exceed configured sequence length")
         examples.append((row, tokens))
