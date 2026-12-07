@@ -1,0 +1,17 @@
+{"phase": "setup", "examples": 40, "longest_input": 335, "memory": {"stage": "transfer_setup", "pressure_level": 1, "free_percent": 57, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 0.0}}
+{"phase": "prefix", "layer": 0, "examples": 80, "seconds": 6.23, "stage": "frozen_layer_0", "pressure_level": 1, "free_percent": 43, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 572.0}
+{"phase": "guard_stop", "stage": "frozen_layer_6", "pressure_level": 2, "free_percent": 43, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 572.03}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/transfer27.py", line 128, in <module>
+    run(cli.parse_args())
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/transfer27.py", line 97, in run
+    states = stream_prefix(checkpoint, inputs, 63, guard)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream27.py", line 259, in stream_prefix
+    sample=guard.check(f"frozen_layer_{layer_index}",health=layer_index%8==0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream27.py", line 60, in check
+    raise RuntimeError("Experiment stopped by Studio memory guard")
+RuntimeError: Experiment stopped by Studio memory guard

@@ -1,0 +1,120 @@
+{
+  "result": {
+    "actual_base": {
+      "configuration_and_index_sha256": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+      "root": "/Users/admin/vindex-studio/updates/galina-norm.QAiORB/model27-candidate",
+      "projection_bytes": 715161600,
+      "last_layer_bytes": 209409024,
+      "embedding_bytes_on_disk": 715161600,
+      "text_bytes_on_disk": 15132802048,
+      "files": {
+        "model-00001-of-00003.safetensors": "/Users/admin/vindex-studio/model27/model-00001-of-00003.safetensors",
+        "model-00002-of-00003.safetensors": "/Users/admin/vindex-studio/model27/model-00002-of-00003.safetensors",
+        "model-00003-of-00003.safetensors": "/Users/admin/vindex-studio/updates/galina-norm.QAiORB/model27-candidate/model-00003-of-00003.safetensors"
+      },
+      "mode": "streamed over trusted SSH"
+    },
+    "zero_adapter_native_nll": 0.8919651508331299,
+    "zero_adapter_nll": 0.8919651508331299,
+    "checkpoint_sha256": "e48fb83b060448fadf27708f43faab0556182eed33d9c1f7a87c5c2a2f7af755",
+    "saved_and_reloaded": true,
+    "changed_values": 188416,
+    "trainable_parameters": 188416,
+    "epochs": 2,
+    "selected_epoch": 2,
+    "dev_selection_improved": true,
+    "updates": 16,
+    "microsteps": 64,
+    "gradient_accumulation": 4,
+    "base_test": {
+      "pairs": 24,
+      "preferred_true": 19,
+      "rate": 0.7916666666666666,
+      "mean_gold_nll": 1.207615355408052,
+      "mean_foil_nll": 1.951837549606959
+    },
+    "adapted_test": {
+      "pairs": 24,
+      "preferred_true": 19,
+      "rate": 0.7916666666666666,
+      "mean_gold_nll": 0.1644776363100391,
+      "mean_foil_nll": 1.7600761329134305
+    },
+    "test_method": "full-vocabulary teacher-forced loss and true-vs-foil ranking, not open generation",
+    "evidence_head": {
+      "trainable_parameters": 163905,
+      "saved_and_reloaded": true,
+      "examples": 48,
+      "random_initial_correct": 24,
+      "trained_correct": 46,
+      "best_dev_loss": 0.07491155713796616,
+      "sha256": "5301796dbd97addc9c0941fb5ef6f155326820709c423757b45976ad07c46274"
+    },
+    "trials": {
+      "train": 32,
+      "dev": 12,
+      "test": 24
+    },
+    "seconds": 527.44,
+    "memory": {
+      "stage": "finished",
+      "pressure_level": 1,
+      "free_percent": 53,
+      "swap_mib": 221.5,
+      "swap_delta_mib": 0.0,
+      "mlx_peak_mib": 1671.76
+    }
+  },
+  "paired": {
+    "cases": 24,
+    "base_correct": 19,
+    "candidate_correct": 19,
+    "gains": 0,
+    "regressions": 0,
+    "mcnemar_exact_two_sided": 1.0,
+    "base_mean_nll": 1.207615355408052,
+    "candidate_mean_nll": 0.1644776363100391
+  },
+  "without_ambiguous_first": {
+    "cases": 23,
+    "base_correct": 18,
+    "candidate_correct": 18,
+    "gains": 0,
+    "regressions": 0,
+    "mcnemar_exact_two_sided": 1.0,
+    "base_mean_nll": 1.2131437216176773,
+    "candidate_mean_nll": 0.16529824929919257
+  },
+  "by_skill": {
+    "analysis": {
+      "cases": 12,
+      "base_correct": 7,
+      "candidate_correct": 7,
+      "gains": 0,
+      "regressions": 0,
+      "mcnemar_exact_two_sided": 1.0,
+      "base_mean_nll": 1.055216188232104,
+      "candidate_mean_nll": 0.2361975877235333
+    },
+    "free_quote": {
+      "cases": 6,
+      "base_correct": 6,
+      "candidate_correct": 6,
+      "gains": 0,
+      "regressions": 0,
+      "mcnemar_exact_two_sided": 1.0,
+      "base_mean_nll": 0.00939008496546497,
+      "candidate_mean_nll": 0.012823304355454942
+    },
+    "insufficiency": {
+      "cases": 6,
+      "base_correct": 6,
+      "candidate_correct": 6,
+      "gains": 0,
+      "regressions": 0,
+      "mcnemar_exact_two_sided": 1.0,
+      "base_mean_nll": 2.710638960202535,
+      "candidate_mean_nll": 0.1726920654376348
+    }
+  }
+}

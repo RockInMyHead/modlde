@@ -1,0 +1,14 @@
+{
+  "contradiction": {
+    "count": 200,
+    "sha256": "743662c003527f4bb86d40c01bd2b9d8161ca51046f408657735d00d5b2fdb01"
+  },
+  "insufficiency": {
+    "count": 200,
+    "sha256": "0f686ad5270350ba4c10166d2a02417b242ffca2bad57dbd162b53ac63199390"
+  },
+  "original_commencement": {
+    "count": 100,
+    "sha256": "e023b721ffd069022192f7c81c6e549566a26f565d114cc32612a08bdd88c80f"
+  }
+}

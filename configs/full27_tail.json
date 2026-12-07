@@ -1,0 +1,13 @@
+{
+  "seed": 281219,
+  "max_sequence_tokens": 320,
+  "max_examples_per_run": 140,
+  "adapter_layers": [63],
+  "lora": {"rank": 8, "scale": 4.0, "dropout": 0.0, "keys": ["self_attn.q_proj", "self_attn.v_proj"]},
+  "microbatch": 1,
+  "gradient_accumulation": 4,
+  "epochs": 2,
+  "learning_rate": 0.00015,
+  "peak_mib": 3072,
+  "max_swap_growth_mib": 128
+}

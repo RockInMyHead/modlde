@@ -1,0 +1,59 @@
+{
+  "mode": "offline, streamed native greedy generation over the complete vocabulary",
+  "maximum_generated_tokens": 2,
+  "results": [
+    {
+      "category": "analysis",
+      "id": "ruslawod:102131705:1f9768cc954250d98f1e",
+      "arm": "base",
+      "gold": "Формулировка разрешает указанное действие.\n8) сроки охоты - сроки, определяемые периодом, в течение которого допускается добыча охотничьих ресурсов;",
+      "first_token_seconds": 28.307,
+      "answer": "На основании",
+      "output_tokens": 2,
+      "exact_quote": false,
+      "finish": "length"
+    },
+    {
+      "category": "analysis",
+      "id": "ruslawod:102131705:1f9768cc954250d98f1e",
+      "arm": "adapted",
+      "gold": "Формулировка разрешает указанное действие.\n8) сроки охоты - сроки, определяемые периодом, в течение которого допускается добыча охотничьих ресурсов;",
+      "first_token_seconds": 28.315,
+      "answer": "Форм",
+      "output_tokens": 2,
+      "exact_quote": false,
+      "finish": "length"
+    },
+    {
+      "category": "free_quote",
+      "id": "ruslawod:102043097:0cf0a8c9bb4d3f1d328d",
+      "arm": "base",
+      "gold": "Не подлежит налогообложению прибыль, полученная организациями кинематографии от реализации кинопродукции или прав на ее использование, в части, зачисляемой в федеральный бюджет.",
+      "first_token_seconds": 28.323,
+      "answer": "Не подлежит",
+      "output_tokens": 2,
+      "exact_quote": false,
+      "finish": "length"
+    },
+    {
+      "category": "free_quote",
+      "id": "ruslawod:102043097:0cf0a8c9bb4d3f1d328d",
+      "arm": "adapted",
+      "gold": "Не подлежит налогообложению прибыль, полученная организациями кинематографии от реализации кинопродукции или прав на ее использование, в части, зачисляемой в федеральный бюджет.",
+      "first_token_seconds": 28.33,
+      "answer": "Не подлежит",
+      "output_tokens": 2,
+      "exact_quote": false,
+      "finish": "length"
+    }
+  ],
+  "seconds": 39.363,
+  "memory": {
+    "stage": "decode_done",
+    "pressure_level": 1,
+    "free_percent": 54,
+    "swap_mib": 221.5,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 1610.86
+  }
+}

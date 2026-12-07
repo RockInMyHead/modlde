@@ -1,0 +1,56 @@
+{
+  "layers": [
+    59,
+    63
+  ],
+  "train_pairs": 4,
+  "dev_pairs": 3,
+  "optimizer_updates": 1,
+  "scope": "local LM projection at layer 59",
+  "checkpoint_sha256": "905d1007ee7b1606179451a277b0bb6bca8c31898b108c998fef5d7d9a089969",
+  "base_fingerprint": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+  "initialized_from_sha256": "e48fb83b060448fadf27708f43faab0556182eed33d9c1f7a87c5c2a2f7af755",
+  "stored_adapter_parameters": 376832,
+  "changed": {
+    "59": 188416,
+    "63": 0
+  },
+  "dev_before_gold_then_foil": [
+    [
+      0.12473434209823608,
+      0.43689537048339844
+    ],
+    [
+      0.295992374420166,
+      0.10872424393892288
+    ],
+    [
+      0.17358453571796417,
+      3.5569839477539062
+    ]
+  ],
+  "dev_after_gold_then_foil": [
+    [
+      0.12506382167339325,
+      0.4355755150318146
+    ],
+    [
+      0.29570168256759644,
+      0.11039045453071594
+    ],
+    [
+      0.17646785080432892,
+      3.5620174407958984
+    ]
+  ],
+  "saved_and_reloaded": true,
+  "seconds": 67.23,
+  "memory": {
+    "stage": "expand_finished",
+    "pressure_level": 1,
+    "free_percent": 59,
+    "swap_mib": 2723.0,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 2258.52
+  }
+}

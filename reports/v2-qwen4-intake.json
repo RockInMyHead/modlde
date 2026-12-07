@@ -1,0 +1,213 @@
+[
+  {
+    "repo": "mlx-community/Qwen4-35B-A3B-3bit-text",
+    "revision": "4516e87f30a760cf71d80a71b3f36fbdd866242a",
+    "bytes_on_disk": 24324861839,
+    "shards": {
+      "model-00001-of-00005.safetensors": 5365394695,
+      "model-00002-of-00005.safetensors": 5333279633,
+      "model-00003-of-00005.safetensors": 5336583486,
+      "model-00004-of-00005.safetensors": 5334282997,
+      "model-00005-of-00005.safetensors": 2955321028
+    },
+    "config_sha256": "e7551a460f9366fbd5d82979ee526b128f782df7a529d1da90e1f0d0dc4fe649",
+    "index_sha256": "402330fa301d03cff0964b2eec05c3fadabc6596a97a5cbed7ee0f62c7f8eca5",
+    "format": "qwen4_moe",
+    "text_format": "qwen4_moe_text",
+    "router_and_peel_config": {
+      "head_dim": 256,
+      "heads_per_ngram": 8,
+      "indexer_head_dim": 128,
+      "linear_key_head_dim": 128,
+      "linear_value_head_dim": 128,
+      "make_ngram_vocab_size_divisible_by": 512,
+      "ngram_size": 3,
+      "ngram_vocab_size_base": 10000000,
+      "num_experts": 256,
+      "num_experts_per_tok": 8,
+      "ple_conv_kernel_size": 4,
+      "ple_embed_dim": 2048,
+      "shared_expert_intermediate_size": 512,
+      "split_ngram_parts": 128
+    },
+    "quant_defaults": {
+      "group_size": 64,
+      "bits": 3,
+      "mode": "affine"
+    },
+    "quant_overrides": 0,
+    "weight_groups": {
+      "ngram": {
+        "keys": 48,
+        "example": "model.layers.1.ple.ple_embedding.ngram_embedding.0.biases"
+      },
+      "ple": {
+        "keys": 58,
+        "example": "model.layers.1.ple.conv1d.weight"
+      },
+      "mlp.gate": {
+        "keys": 160,
+        "example": "model.layers.0.mlp.gate.weight"
+      },
+      "vision": {
+        "keys": 0,
+        "example": null
+      },
+      "mtp": {
+        "keys": 0,
+        "example": null
+      },
+      "qkv": {
+        "keys": 90,
+        "example": "model.layers.0.linear_attn.in_proj_qkv.biases"
+      },
+      "embed_tokens": {
+        "keys": 3,
+        "example": "model.embed_tokens.biases"
+      }
+    },
+    "card": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-3bit-text/tree/4516e87f30a760cf71d80a71b3f36fbdd866242a"
+  },
+  {
+    "repo": "mlx-community/Qwen4-35B-A3B-oQ3e-mtp",
+    "revision": "95e250a45e26d247056b33964ccea908bc3ac1cf",
+    "bytes_on_disk": 30855842463,
+    "shards": {
+      "model-00001-of-00007.safetensors": 5000135784,
+      "model-00002-of-00007.safetensors": 5000135846,
+      "model-00003-of-00007.safetensors": 5006826041,
+      "model-00004-of-00007.safetensors": 5060956511,
+      "model-00005-of-00007.safetensors": 5049960244,
+      "model-00006-of-00007.safetensors": 5049960230,
+      "model-00007-of-00007.safetensors": 687867807
+    },
+    "config_sha256": "8bba34b6e1de72d0c1f3bf350d4e24379e9443bf75c03e3ffcc641d2d8973fc4",
+    "index_sha256": "f9ee3f3968bc95d3b30fe86ea11dc5434c5214643f1c67db0cdbe386751df7fe",
+    "format": "qwen4_moe",
+    "text_format": "qwen4_moe_text",
+    "router_and_peel_config": {
+      "head_dim": 256,
+      "heads_per_ngram": 8,
+      "indexer_head_dim": 128,
+      "linear_key_head_dim": 128,
+      "linear_value_head_dim": 128,
+      "make_ngram_vocab_size_divisible_by": 512,
+      "ngram_size": 3,
+      "ngram_vocab_size_base": 10000000,
+      "num_experts": 256,
+      "num_experts_per_tok": 8,
+      "ple_conv_kernel_size": 4,
+      "ple_embed_dim": 2048,
+      "shared_expert_intermediate_size": 512,
+      "split_ngram_parts": 128
+    },
+    "quant_defaults": {
+      "group_size": 64,
+      "bits": 3,
+      "mode": "affine"
+    },
+    "quant_overrides": 756,
+    "weight_groups": {
+      "ngram": {
+        "keys": 387,
+        "example": "language_model.model.layers.1.ple.ple_embedding.ngram_embedding.shards.0.biases"
+      },
+      "ple": {
+        "keys": 398,
+        "example": "language_model.model.layers.1.ple.conv1d.weight"
+      },
+      "mlp.gate": {
+        "keys": 164,
+        "example": "language_model.model.layers.0.mlp.gate.weight"
+      },
+      "vision": {
+        "keys": 333,
+        "example": "vision_tower.blocks.0.attn.proj.bias"
+      },
+      "mtp": {
+        "keys": 76,
+        "example": "mtp.fc_embedding.biases"
+      },
+      "qkv": {
+        "keys": 144,
+        "example": "language_model.model.layers.0.linear_attn.in_proj_qkv.biases"
+      },
+      "embed_tokens": {
+        "keys": 3,
+        "example": "language_model.model.embed_tokens.biases"
+      }
+    },
+    "card": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ3e-mtp/tree/95e250a45e26d247056b33964ccea908bc3ac1cf"
+  },
+  {
+    "repo": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
+    "revision": "b2ba2a33a33b9885ec2795ad418bcf54735499d1",
+    "bytes_on_disk": 35215477491,
+    "shards": {
+      "model-00001-of-00007.safetensors": 5000135784,
+      "model-00002-of-00007.safetensors": 5000135846,
+      "model-00003-of-00007.safetensors": 5014005763,
+      "model-00004-of-00007.safetensors": 5101663561,
+      "model-00005-of-00007.safetensors": 5133842457,
+      "model-00006-of-00007.safetensors": 5133842480,
+      "model-00007-of-00007.safetensors": 4831851600
+    },
+    "config_sha256": "bdbe3b2d72d1a5b32b0b11a5a71ab9330631c150ce9cdf7b1cbd3731efed9066",
+    "index_sha256": "5ace46422784a7c05e4b43015ebf009035139efcc2fdd12793c74dfff4ece333",
+    "format": "qwen4_moe",
+    "text_format": "qwen4_moe_text",
+    "router_and_peel_config": {
+      "head_dim": 256,
+      "heads_per_ngram": 8,
+      "indexer_head_dim": 128,
+      "linear_key_head_dim": 128,
+      "linear_value_head_dim": 128,
+      "make_ngram_vocab_size_divisible_by": 512,
+      "ngram_size": 3,
+      "ngram_vocab_size_base": 10000000,
+      "num_experts": 256,
+      "num_experts_per_tok": 8,
+      "ple_conv_kernel_size": 4,
+      "ple_embed_dim": 2048,
+      "shared_expert_intermediate_size": 512,
+      "split_ngram_parts": 128
+    },
+    "quant_defaults": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "quant_overrides": 753,
+    "weight_groups": {
+      "ngram": {
+        "keys": 387,
+        "example": "language_model.model.layers.1.ple.ple_embedding.ngram_embedding.shards.0.biases"
+      },
+      "ple": {
+        "keys": 398,
+        "example": "language_model.model.layers.1.ple.conv1d.weight"
+      },
+      "mlp.gate": {
+        "keys": 164,
+        "example": "language_model.model.layers.0.mlp.gate.weight"
+      },
+      "vision": {
+        "keys": 333,
+        "example": "vision_tower.blocks.0.attn.proj.bias"
+      },
+      "mtp": {
+        "keys": 76,
+        "example": "mtp.fc_embedding.biases"
+      },
+      "qkv": {
+        "keys": 144,
+        "example": "language_model.model.layers.0.linear_attn.in_proj_qkv.biases"
+      },
+      "embed_tokens": {
+        "keys": 3,
+        "example": "language_model.model.embed_tokens.biases"
+      }
+    },
+    "card": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp/tree/b2ba2a33a33b9885ec2795ad418bcf54735499d1"
+  }
+]

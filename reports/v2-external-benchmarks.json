@@ -1,0 +1,58 @@
+{
+  "sources": [
+    {
+      "name": "legalbench-ru",
+      "repository": "AlsKozlov/legalbench-ru",
+      "revision": "d6e21bfee9a2842ea3eb5b2e97a5c8f1186d41f1",
+      "source": "https://huggingface.co/datasets/AlsKozlov/legalbench-ru/resolve/d6e21bfee9a2842ea3eb5b2e97a5c8f1186d41f1/legalbench_ru.jsonl",
+      "sha256": "4c63ca94fb87787e98f46f2ed013e41cef0c455c73943d4f850127062d3bca2a",
+      "bytes": 1322021,
+      "license_from_card": "CC BY 4.0"
+    },
+    {
+      "name": "sud-resh",
+      "repository": "lawful-good-project/sud-resh-benchmark",
+      "revision": "b51684df64fbc13094fa0448c3ad27c3dcef950a",
+      "source": "https://huggingface.co/datasets/lawful-good-project/sud-resh-benchmark/resolve/b51684df64fbc13094fa0448c3ad27c3dcef950a/sud_resh_benchmark.json",
+      "sha256": "3a052f028ce6137b65a3c30560195c07037a05701dedc32a12c41a9dc27df8b2",
+      "bytes": 214972569,
+      "license_from_card": "GPL-3.0"
+    }
+  ],
+  "court": {
+    "raw_rows": 7000,
+    "verbatim_supported_rows": 271,
+    "distinct_case_groups": 995,
+    "groups_with_docket": 602,
+    "open_review_candidates": 500,
+    "open_candidates_with_literal_anchor": 100,
+    "multi_step_review_candidates": 200,
+    "multi_step_with_two_literal_anchors": 40
+  },
+  "legalbench_ru": {
+    "rows": 846,
+    "canaries_excluded": 1,
+    "publisher_holdout": 172,
+    "needs_expert_review": 846,
+    "rows_with_temporal_source": 8,
+    "by_answer_type": {
+      "norm_citation": 170,
+      "multiple_choice": 79,
+      "extraction": 225,
+      "binary": 185,
+      "tool_call": 187
+    }
+  },
+  "outputs": {
+    "court-open-review.jsonl": {
+      "rows": 500,
+      "sha256": "a50f0270ef5dcb67c59bcff4c7441f8f606f8d53c70a7fcd00c569bb8ea2f1fe"
+    },
+    "court-multistep-review.jsonl": {
+      "rows": 200,
+      "sha256": "19ac1b1c1989073afbd7b409f9c349cb141efeb40ba247bd330eaa55f930a4c1"
+    }
+  },
+  "used_in_training": false,
+  "passed_independent_expert_review": false
+}

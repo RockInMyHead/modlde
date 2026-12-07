@@ -8,3 +8,10 @@ __pycache__/
 data-smoke/
 
 reports/grounding-01.jsonl
+
+data-open27/
+
+model-meta/
+external-eval/
+
+data-open27-expanded/

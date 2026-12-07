@@ -1,0 +1,21 @@
+{"phase": "setup", "layers": [59, 63], "pairs": {"train": 4, "dev": 3}, "memory": {"stage": "expand_setup", "pressure_level": 1, "free_percent": 60, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 0.0}}
+{"phase": "prefix", "layer": 0, "examples": 14, "seconds": 1.1, "stage": "frozen_layer_0", "pressure_level": 1, "free_percent": 59, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 307.86}
+{"phase": "prefix", "layer": 8, "examples": 14, "seconds": 8.82, "stage": "frozen_layer_8", "pressure_level": 1, "free_percent": 58, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 307.89}
+{"phase": "prefix", "layer": 16, "examples": 14, "seconds": 16.48, "stage": "frozen_layer_16", "pressure_level": 1, "free_percent": 59, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 307.89}
+{"phase": "prefix", "layer": 24, "examples": 14, "seconds": 24.21, "stage": "frozen_layer_24", "pressure_level": 1, "free_percent": 59, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 307.89}
+{"phase": "prefix", "layer": 32, "examples": 14, "seconds": 31.88, "stage": "frozen_layer_32", "pressure_level": 1, "free_percent": 59, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 307.89}
+{"phase": "prefix", "layer": 40, "examples": 14, "seconds": 39.38, "stage": "frozen_layer_40", "pressure_level": 1, "free_percent": 58, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 307.89}
+{"phase": "prefix", "layer": 48, "examples": 14, "seconds": 47.04, "stage": "frozen_layer_48", "pressure_level": 1, "free_percent": 59, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 307.89}
+{"phase": "prefix", "layer": 56, "examples": 14, "seconds": 54.69, "stage": "frozen_layer_56", "pressure_level": 1, "free_percent": 59, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 307.89}
+{"phase": "prefix", "layer": 58, "examples": 14, "seconds": 56.61, "stage": "frozen_layer_58", "pressure_level": 1, "free_percent": 59, "swap_mib": 221.5, "swap_delta_mib": 0.0, "mlx_peak_mib": 307.89}
+{"phase": "guard_stop", "stage": "expand_gold_gradient", "pressure_level": 1, "free_percent": 59, "swap_mib": 2723.0, "swap_delta_mib": 2501.5, "mlx_peak_mib": 8754.03}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/expand27.py", line 156, in <module>
+    run(cli.parse_args())
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/expand27.py", line 107, in run
+    guard.check("expand_gold_gradient")
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream27.py", line 60, in check
+    raise RuntimeError("Experiment stopped by Studio memory guard")
+RuntimeError: Experiment stopped by Studio memory guard
