@@ -12,7 +12,7 @@ import sys
 from time import monotonic
 
 import mlx.core as mx
-from mlx.utils import tree_unflatten
+from mlx.utils import tree_map, tree_unflatten
 
 from benchmarks.generation_metrics import answer_slices, repeated
 from benchmarks.v4_decode import StageReader, load_arms
@@ -124,8 +124,13 @@ def rms_scalar(hidden):
     return mx.sqrt(mx.mean(hidden.astype(mx.float32)**2)).item()
 
 
+def fork_frozen_cache(source, target):
+    # Give a divergent KV update its own array handle and DeltaNet its own state list.
+    target.state = tree_map(lambda value: mx.array(value) if isinstance(value,mx.array) else value, source.state)
+
+
 def advance(replies, segments, reader, guard, arms, modules, label, prefill=False, trial=False, spool=None,
-            lora_config=LORA):
+            lora_config=LORA, shared_histories=None):
     rewind_states = [[] for _ in replies]
     depth = replies[0].depth
     with staged_layers(range(depth), reader, prefetched=True) as staged:
@@ -136,10 +141,20 @@ def advance(replies, segments, reader, guard, arms, modules, label, prefill=Fals
                 layer = attach(layer, lora_config)
                 base = tree_unflatten(snapshot(layer))
             transformed = []
+            owners = {}
             for slot, (reply, sequence) in enumerate(zip(replies, segments, strict=True)):
                 if last and "lora" in arms:
                     layer.update(arms["lora"] if reply.arm == "lora" else base)
                 cache = reply.caches[index]
+                if not last and shared_histories is not None:
+                    key=shared_histories[slot]
+                    if key in owners:
+                        owner=owners[key]
+                        fork_frozen_cache(replies[owner].caches[index],cache)
+                        transformed.append(transformed[owner])
+                        rewind_states[slot].append([])
+                        continue
+                    owners[key]=slot
                 outputs, rollback = [], []
                 if last and reply.diagnostics:
                     reply.last_layer_stats = []
@@ -206,8 +221,8 @@ def run(args):
         raise FileExistsError(args.output)
     if (args.draft or args.lookup) and len(args.arms) > 2:
         raise ValueError("Speculative snapshots are limited to two target streams per experiment")
-    if args.diagnostics and (args.draft or args.lookup):
-        raise ValueError("Use ordinary greedy decoding for per-position diagnostics")
+    if (args.diagnostics or args.share_frozen_cache) and (args.draft or args.lookup):
+        raise ValueError("Use ordinary greedy decoding for per-position diagnostics or shared history")
     begun = monotonic()
     with ExitStack() as stack:
         checkpoint = open_checkpoint(args.model)
@@ -250,7 +265,9 @@ def run(args):
             size = len(prompt)
             inputs.append([embedded[:, :size], *(embedded[:, i:i+1] for i in range(size, embedded.shape[1]))])
             traced.append(history)
-        hidden, _ = advance(replies, inputs, reader, guard, variants, neural, "prefill", prefill=True,lora_config=lora_config)
+        shared = [tuple(history) for history in traced] if args.share_frozen_cache else None
+        hidden, _ = advance(replies, inputs, reader, guard, variants, neural, "prefill", prefill=True,
+                            lora_config=lora_config,shared_histories=shared)
         for reply, path, history in zip(replies, hidden, traced, strict=True):
             for i, tensor in enumerate(path):
                 token, p = score_head(norm, head, tensor, eos,reply,i)
@@ -272,6 +289,7 @@ def run(args):
                     "prompt_ids_sha256": prompt_id,
                     "adapter_sha256": {a: hashed(args.adapter / a / "weights.safetensors") for a in variants},
                     "draft_sha256": draft.sha256 if draft else None, "prompt_lookup": args.lookup, "speculation_spill": args.spill,
+                    "shared_frozen_cache":args.share_frozen_cache,
                     "prefix_report_sha256": hashed(args.prefix) if args.prefix else None}
         decode_started = monotonic()
 
@@ -305,8 +323,9 @@ def run(args):
                 spool = TrialStore(args.output.parent) if args.spill and any(proposals) else None
                 if spool:
                     iteration.callback(spool.close)
+                shared = [tuple(reply.tokens) for reply in active] if args.share_frozen_cache else None
                 chunk, recover = advance(active, segment, reader, guard, variants, neural, "target",
-                                         trial=any(proposals), spool=spool,lora_config=lora_config)
+                                         trial=any(proposals), spool=spool,lora_config=lora_config,shared_histories=shared)
                 totals["target_passes"] += 1
                 for reply, candidate, states, tensors in zip(active, proposals, recover, chunk, strict=True):
                     accepted = consumed = 0
@@ -353,6 +372,7 @@ if __name__ == "__main__":
     cli.add_argument("--cache",type=Path)
     cli.add_argument("--arm-tag",default="")
     cli.add_argument("--diagnostics",action="store_true")
+    cli.add_argument("--share-frozen-cache",action="store_true")
     cli.add_argument("--verdict-first", action="store_true")
     proposer = cli.add_mutually_exclusive_group()
     proposer.add_argument("--draft", type=Path)
