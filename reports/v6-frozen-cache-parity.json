@@ -1,0 +1,27 @@
+{
+  "cases": [
+    {
+      "layer": 0,
+      "tokens_in_common": 64,
+      "cache_type": "ArraysCache",
+      "exact_divergent_updates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "layer": 3,
+      "tokens_in_common": 64,
+      "cache_type": "KVCache",
+      "exact_divergent_updates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "same_saved_housing_tokens": false
+}

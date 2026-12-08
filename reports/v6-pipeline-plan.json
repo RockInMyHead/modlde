@@ -1,0 +1,102 @@
+{
+  "base": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+  "placements": [
+    {
+      "sequence_tokens": 512,
+      "allocated_attention_tokens": 512,
+      "cut_after_layer": 31,
+      "node_a": {
+        "layers": [
+          0,
+          31
+        ],
+        "native_weight_bytes": 7566395904,
+        "estimated_cache_bytes": 93749248,
+        "total_before_workspaces": 7660145152
+      },
+      "node_b": {
+        "layers": [
+          32,
+          63
+        ],
+        "native_weight_bytes": 7566406144,
+        "estimated_cache_bytes": 93749248,
+        "total_before_workspaces": 7660155392
+      },
+      "hidden_wire_bytes_per_token_bf16": 10240
+    },
+    {
+      "sequence_tokens": 4096,
+      "allocated_attention_tokens": 4096,
+      "cut_after_layer": 31,
+      "node_a": {
+        "layers": [
+          0,
+          31
+        ],
+        "native_weight_bytes": 7566395904,
+        "estimated_cache_bytes": 211189760,
+        "total_before_workspaces": 7777585664
+      },
+      "node_b": {
+        "layers": [
+          32,
+          63
+        ],
+        "native_weight_bytes": 7566406144,
+        "estimated_cache_bytes": 211189760,
+        "total_before_workspaces": 7777595904
+      },
+      "hidden_wire_bytes_per_token_bf16": 10240
+    },
+    {
+      "sequence_tokens": 8192,
+      "allocated_attention_tokens": 8192,
+      "cut_after_layer": 31,
+      "node_a": {
+        "layers": [
+          0,
+          31
+        ],
+        "native_weight_bytes": 7566395904,
+        "estimated_cache_bytes": 345407488,
+        "total_before_workspaces": 7911803392
+      },
+      "node_b": {
+        "layers": [
+          32,
+          63
+        ],
+        "native_weight_bytes": 7566406144,
+        "estimated_cache_bytes": 345407488,
+        "total_before_workspaces": 7911813632
+      },
+      "hidden_wire_bytes_per_token_bf16": 10240
+    },
+    {
+      "sequence_tokens": 16384,
+      "allocated_attention_tokens": 16384,
+      "cut_after_layer": 31,
+      "node_a": {
+        "layers": [
+          0,
+          31
+        ],
+        "native_weight_bytes": 7566395904,
+        "estimated_cache_bytes": 613842944,
+        "total_before_workspaces": 8180238848
+      },
+      "node_b": {
+        "layers": [
+          32,
+          63
+        ],
+        "native_weight_bytes": 7566406144,
+        "estimated_cache_bytes": 613842944,
+        "total_before_workspaces": 8180249088
+      },
+      "hidden_wire_bytes_per_token_bf16": 10240
+    }
+  ],
+  "scope": "exact native tensor lengths; cache geometry excludes activation workspace and Metal pools"
+}

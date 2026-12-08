@@ -1,0 +1,39 @@
+{
+  "scope": "reconstructible streamed raw block cache only",
+  "removed": [
+    {
+      "cache_block": "00.bin",
+      "bytes": 215665088
+    },
+    {
+      "cache_block": "01.bin",
+      "bytes": 215665088
+    },
+    {
+      "cache_block": "02.bin",
+      "bytes": 215665088
+    },
+    {
+      "cache_block": "03.bin",
+      "bytes": 209409024
+    },
+    {
+      "cache_block": "04.bin",
+      "bytes": 215665088
+    },
+    {
+      "cache_block": "05.bin",
+      "bytes": 215665088
+    },
+    {
+      "cache_block": "06.bin",
+      "bytes": 215665088
+    },
+    {
+      "cache_block": "07.bin",
+      "bytes": 209409024
+    }
+  ],
+  "before_free_bytes": 1210904576,
+  "after_free_bytes": 2923843584
+}

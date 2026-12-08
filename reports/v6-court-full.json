@@ -1,0 +1,76 @@
+{
+  "shortlist": {
+    "dismissed/sud_resh_trud_pravo": 13,
+    "granted/sud_resh_trud_pravo": 3,
+    "mixed_or_partial/sud_resh_trud_pravo": 1,
+    "dismissed/sud_resh_sem_pravo": 3,
+    "mixed_or_partial/sud_resh_admin_pravo": 2,
+    "dismissed/sud_resh_admin_pravo": 13,
+    "granted/sud_resh_admin_pravo": 1,
+    "mixed_or_partial/sud_resh_ugol_pravo": 1,
+    "dismissed/sud_resh_ugol_pravo": 12,
+    "dismissed/sud_resh_grazhd_pravo": 2,
+    "dismissed/sud_resh_eco_pravo": 16,
+    "granted/sud_resh_eco_pravo": 3,
+    "dismissed/sud_resh_const_pravo": 13,
+    "granted/sud_resh_const_pravo": 1,
+    "dismissed/sud_resh_soc_pravo": 12,
+    "dismissed/sud_resh_zhil_pravo": 20,
+    "mixed_or_partial/sud_resh_zhil_pravo": 1,
+    "granted/sud_resh_fin_pravo": 3,
+    "dismissed/sud_resh_fin_pravo": 11
+  },
+  "outputs": {
+    "30": {
+      "count": 30,
+      "preserved_prepared": 5,
+      "new_structural_candidates": 25,
+      "categories": {
+        "prior_prepared": 5,
+        "sud_resh_admin_pravo": 4,
+        "sud_resh_const_pravo": 2,
+        "sud_resh_trud_pravo": 3,
+        "sud_resh_eco_pravo": 4,
+        "sud_resh_fin_pravo": 3,
+        "sud_resh_ugol_pravo": 2,
+        "sud_resh_grazhd_pravo": 2,
+        "sud_resh_zhil_pravo": 1,
+        "sud_resh_sem_pravo": 2,
+        "sud_resh_soc_pravo": 2
+      },
+      "proposed_outcomes": {
+        "prior_prepared": 5,
+        "dismissed": 10,
+        "granted": 10,
+        "mixed_or_partial": 5
+      },
+      "sha256": "103f4207f65b4e74a9ad32e09af309638b63f32d88dada3ff0df39b387b0ad92"
+    },
+    "100": {
+      "count": 100,
+      "preserved_prepared": 5,
+      "new_structural_candidates": 95,
+      "categories": {
+        "prior_prepared": 5,
+        "sud_resh_admin_pravo": 12,
+        "sud_resh_const_pravo": 12,
+        "sud_resh_trud_pravo": 11,
+        "sud_resh_eco_pravo": 11,
+        "sud_resh_fin_pravo": 11,
+        "sud_resh_ugol_pravo": 11,
+        "sud_resh_grazhd_pravo": 2,
+        "sud_resh_zhil_pravo": 11,
+        "sud_resh_sem_pravo": 3,
+        "sud_resh_soc_pravo": 11
+      },
+      "proposed_outcomes": {
+        "prior_prepared": 5,
+        "dismissed": 79,
+        "granted": 11,
+        "mixed_or_partial": 5
+      },
+      "sha256": "7ed20d673ee78e9c341312803e67cb1f93f304d8f423b6a8adb44b713be87586"
+    }
+  },
+  "source_sha256": "3a052f028ce6137b65a3c30560195c07037a05701dedc32a12c41a9dc27df8b2"
+}

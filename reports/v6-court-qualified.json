@@ -1,0 +1,23 @@
+{
+  "held_cases": 41,
+  "new_independently_reviewed": 36,
+  "rejected_or_quote_not_qualified": [
+    "bf7930275081"
+  ],
+  "source_sha256": "7ed20d673ee78e9c341312803e67cb1f93f304d8f423b6a8adb44b713be87586",
+  "review_artifacts": {
+    "v6-court-review-01.json": "966e7ee8dfed6def856b88115a4e11fad5aed95376a383af499d6b7bc3604f64",
+    "v6-court-review-02.json": "27d0e052dc81409e301f66ddbb253e5f1c22cc19db109166b6a50288a037c01a",
+    "v6-court-review-03.json": "d89d5e2f25f0d5d1e92bb8b1ef9f9bcd6c01b0ea7d2a905be3d162b5a7c52d13",
+    "v6-court-review-04.json": "4c03938359cedfd4f50958242fae5bf8122033ff1cad88536b4f89df038ff4f2",
+    "v6-court-review-05.json": "abcd4a85ac9761b9f0a58cb7b12171855440abd4e437035614dfc25ce8d45dd6"
+  },
+  "frozen_holdout_sha256": "23c4af6b1c9c44a858f1ce5fd5b77b63e38142b32decdd1441bc58daf3b8f9d3",
+  "outcomes": {
+    "prior_prepared": 5,
+    "dismissed": 21,
+    "granted": 10,
+    "mixed_or_partial": 5
+  },
+  "human_expert_reviews": 0
+}

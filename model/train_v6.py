@@ -79,6 +79,7 @@ def module_and_forward(checkpoint, arm, width, iterations, rank):
 def eval_targets(motion, head, norm, dataset, store, start):
     losses, counts, correct = Counter(), Counter(), Counter()
     exact_quotes = 0
+    quote_totals, quote_hits = Counter(), Counter()
     for i, row in enumerate(dataset, start):
         h = motion(store.read(i))[0, row["first"]:]
         labels = mx.array(row["labels"])
@@ -96,8 +97,15 @@ def eval_targets(motion, head, norm, dataset, store, start):
                 if part == "quote":
                     quote_exact &= match
         exact_quotes += int(quote_exact and row["has_quote"])
-    return {"nll": sum(losses.values())/sum(counts.values()), "tokens": dict(counts), "argmax_correct": dict(correct),
+        if row["has_quote"] and "quote_seen" in row:
+            group = "present_in_training" if row["quote_seen"] else "absent_from_training"
+            quote_totals[group] += 1
+            quote_hits[group] += int(quote_exact)
+    result = {"nll": sum(losses.values())/sum(counts.values()), "tokens": dict(counts), "argmax_correct": dict(correct),
             "nll_by_part": {key: losses[key]/n for key,n in counts.items()}, "exact_teacher_forced_quotes":exact_quotes}
+    if quote_totals:
+        result["teacher_forced_quotes_by_overlap"] = {group:[quote_hits[group],count] for group,count in quote_totals.items()}
+    return result
 
 
 def eval_contrasts(motion, head, norm, dataset, store, start):

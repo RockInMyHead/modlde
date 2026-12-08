@@ -1,0 +1,123 @@
+{
+  "scope": "four exact native layers and real projection, two processes on one Mac",
+  "case": "e90345be94e2",
+  "prompt_tail_tokens": 96,
+  "full_prompt_tokens": 459,
+  "head_on_second_process": false,
+  "ranks": [
+    {
+      "status": "ready",
+      "fingerprint": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+      "range": [
+        0,
+        2
+      ],
+      "weight_bytes": 431330176,
+      "pid": 58947,
+      "bytes": 0
+    },
+    {
+      "status": "ready",
+      "fingerprint": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+      "range": [
+        2,
+        4
+      ],
+      "weight_bytes": 425074112,
+      "pid": 58950,
+      "bytes": 0
+    }
+  ],
+  "positions": [
+    {
+      "offset": 0,
+      "input_tokens": 96,
+      "reference_s": 0.22270070802187547,
+      "split_s": 2.1928884579683654,
+      "wire_bytes": 983040,
+      "stage_peak_mib": [
+        445.24111557006836,
+        434.2592430114746
+      ],
+      "stage_process_peak_mib": [
+        711.203125,
+        741.6875
+      ],
+      "same_logits": true,
+      "max_logit_delta": 0.0,
+      "same_argmax": true
+    },
+    {
+      "offset": 96,
+      "input_tokens": 1,
+      "reference_s": 0.06763787503587082,
+      "split_s": 0.15424791700206697,
+      "wire_bytes": 10240,
+      "stage_peak_mib": [
+        445.24111557006836,
+        434.2592430114746
+      ],
+      "stage_process_peak_mib": [
+        711.421875,
+        742.015625
+      ],
+      "same_logits": true,
+      "max_logit_delta": 0.0,
+      "same_argmax": true
+    },
+    {
+      "offset": 97,
+      "input_tokens": 1,
+      "reference_s": 0.02717700001085177,
+      "split_s": 0.10427808295935392,
+      "wire_bytes": 10240,
+      "stage_peak_mib": [
+        445.24111557006836,
+        434.2592430114746
+      ],
+      "stage_process_peak_mib": [
+        711.46875,
+        742.03125
+      ],
+      "same_logits": true,
+      "max_logit_delta": 0.0,
+      "same_argmax": true
+    },
+    {
+      "offset": 98,
+      "input_tokens": 1,
+      "reference_s": 0.019589415984228253,
+      "split_s": 0.08672262501204386,
+      "wire_bytes": 10240,
+      "stage_peak_mib": [
+        445.24111557006836,
+        434.2592430114746
+      ],
+      "stage_process_peak_mib": [
+        711.5,
+        742.078125
+      ],
+      "same_logits": true,
+      "max_logit_delta": 0.0,
+      "same_argmax": true
+    },
+    {
+      "offset": 99,
+      "input_tokens": 1,
+      "reference_s": 0.07093691697809845,
+      "split_s": 0.07378912495914847,
+      "wire_bytes": 10240,
+      "stage_peak_mib": [
+        445.24111557006836,
+        434.2592430114746
+      ],
+      "stage_process_peak_mib": [
+        711.5,
+        742.078125
+      ],
+      "same_logits": true,
+      "max_logit_delta": 0.0,
+      "same_argmax": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "native_layer": 0,
+    "lengths": [
+      226,
+      226,
+      226,
+      228
+    ],
+    "serial_seconds": 0.539755875011906,
+    "batched_seconds": 0.3938911250443198,
+    "exact": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "max_abs_delta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "native_layer": 3,
+    "lengths": [
+      226,
+      226,
+      226,
+      228
+    ],
+    "serial_seconds": 0.5131670000264421,
+    "batched_seconds": 0.34781262499745935,
+    "exact": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "max_abs_delta": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ]
+  }
+]

@@ -1,0 +1,409 @@
+{
+  "epoch": 1,
+  "step": 125,
+  "identity": {
+    "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+    "manifest_sha256": "c28777ef4b822cf6ff7c3badf5ba24c9269e96e17be676a4ec8ef1a6e930ddf2",
+    "replay_sha256": "d350566a297b1aed1c8dac7573db0217368c787191ca856da3a5f30e111a5cb3",
+    "seed": 83611,
+    "learning_rate": 0.0002,
+    "microbatch": 1,
+    "accumulation": 4,
+    "logits_chunk": 64,
+    "loss": "all_target_cross_entropy_with_eos",
+    "recurrent_width": 128,
+    "recurrent_iterations": 2,
+    "lora": {
+      "rank": 56,
+      "scale": 4.0,
+      "dropout": 0.0,
+      "keys": [
+        "self_attn.q_proj",
+        "self_attn.v_proj"
+      ]
+    },
+    "arm": "recurrent"
+  },
+  "weights_sha256": "0445c26467f3e52fad9318f409b2bcf568cc5d919a63445e9d4fb98418b53ab9",
+  "dev": {
+    "s2": {
+      "nll": 0.01588068042132337,
+      "tokens": {
+        "conclusion": 3361,
+        "quote": 2814,
+        "eos": 64
+      },
+      "argmax_correct": {
+        "conclusion": 3344,
+        "quote": 2809,
+        "eos": 64
+      },
+      "nll_by_part": {
+        "conclusion": 0.024686511072546453,
+        "quote": 0.005662798618507026,
+        "eos": 0.0027044706457672874
+      },
+      "exact_teacher_forced_quotes": 59
+    },
+    "paired": {
+      "families_both_correct": 29,
+      "families": 31,
+      "macro_by_rule": 0.9444444444444445,
+      "by_rule": {
+        "commencement_date": [
+          10,
+          10
+        ],
+        "commencement_publication": [
+          9,
+          9
+        ],
+        "numeric_threshold": [
+          10,
+          12
+        ]
+      },
+      "margins": {
+        "act:постановление|31.12.2019|1951": [
+          {
+            "rule": "commencement_date",
+            "margin": 2.625
+          },
+          {
+            "rule": "commencement_date",
+            "margin": 0.3125
+          }
+        ],
+        "act:приказ|04.12.2013|390": [
+          {
+            "rule": "commencement_date",
+            "margin": 2.84375
+          },
+          {
+            "rule": "commencement_date",
+            "margin": 1.03125
+          }
+        ],
+        "act:распоряжение|25.12.2023|3907-р": [
+          {
+            "rule": "commencement_date",
+            "margin": 2.25
+          },
+          {
+            "rule": "commencement_date",
+            "margin": 1.0
+          }
+        ],
+        "act:указ|23.06.2014|443": [
+          {
+            "rule": "commencement_date",
+            "margin": 2.9375
+          },
+          {
+            "rule": "commencement_date",
+            "margin": 0.59375
+          }
+        ],
+        "act:постановление|28.12.2022|2480": [
+          {
+            "rule": "commencement_date",
+            "margin": 2.625
+          },
+          {
+            "rule": "commencement_date",
+            "margin": 0.1875
+          }
+        ],
+        "act:приказ|12.11.2010|2736": [
+          {
+            "rule": "commencement_date",
+            "margin": 2.40625
+          },
+          {
+            "rule": "commencement_date",
+            "margin": 0.25
+          }
+        ],
+        "act:распоряжение|12.02.2011|198-р": [
+          {
+            "rule": "commencement_date",
+            "margin": 2.375
+          },
+          {
+            "rule": "commencement_date",
+            "margin": 1.125
+          }
+        ],
+        "act:указ|05.07.2021|405": [
+          {
+            "rule": "commencement_date",
+            "margin": 2.46875
+          },
+          {
+            "rule": "commencement_date",
+            "margin": 0.71875
+          }
+        ],
+        "act:постановление|16.01.1996|33": [
+          {
+            "rule": "commencement_date",
+            "margin": 2.9375
+          },
+          {
+            "rule": "commencement_date",
+            "margin": 0.53125
+          }
+        ],
+        "act:приказ|05.10.2006|780": [
+          {
+            "rule": "commencement_date",
+            "margin": 2.3125
+          },
+          {
+            "rule": "commencement_date",
+            "margin": 0.5
+          }
+        ],
+        "act:постановление|06.11.2025|1752": [
+          {
+            "rule": "commencement_publication",
+            "margin": 14.5
+          },
+          {
+            "rule": "commencement_publication",
+            "margin": 15.375
+          }
+        ],
+        "act:приказ|11.08.2017|396": [
+          {
+            "rule": "commencement_publication",
+            "margin": 20.0
+          },
+          {
+            "rule": "commencement_publication",
+            "margin": 15.625
+          }
+        ],
+        "act:распоряжение|02.05.2012|202-рп": [
+          {
+            "rule": "commencement_publication",
+            "margin": 14.5
+          },
+          {
+            "rule": "commencement_publication",
+            "margin": 10.625
+          }
+        ],
+        "act:указ|06.02.2008|138": [
+          {
+            "rule": "commencement_publication",
+            "margin": 15.5
+          },
+          {
+            "rule": "commencement_publication",
+            "margin": 12.75
+          }
+        ],
+        "act:постановление|15.07.2021|1207": [
+          {
+            "rule": "commencement_publication",
+            "margin": 13.875
+          },
+          {
+            "rule": "commencement_publication",
+            "margin": 14.625
+          }
+        ],
+        "act:приказ|15.02.2018|27н": [
+          {
+            "rule": "commencement_publication",
+            "margin": 15.625
+          },
+          {
+            "rule": "commencement_publication",
+            "margin": 9.5
+          }
+        ],
+        "act:распоряжение|16.08.2023|260-рп": [
+          {
+            "rule": "commencement_publication",
+            "margin": 9.875
+          },
+          {
+            "rule": "commencement_publication",
+            "margin": 11.125
+          }
+        ],
+        "act:указ|31.03.2000|616": [
+          {
+            "rule": "commencement_publication",
+            "margin": 14.875
+          },
+          {
+            "rule": "commencement_publication",
+            "margin": 15.625
+          }
+        ],
+        "act:постановление|11.09.2020|1405": [
+          {
+            "rule": "commencement_publication",
+            "margin": 16.125
+          },
+          {
+            "rule": "commencement_publication",
+            "margin": 10.125
+          }
+        ],
+        "act:постановление|22.04.2004|51": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.0625
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": 1.0625
+          }
+        ],
+        "act:постановление|10.07.2008|195п": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.125
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": 0.9375
+          }
+        ],
+        "act:приказ|19.12.2011|606/1": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.59375
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": 4.0
+          }
+        ],
+        "act:распоряжение|19.02.2021|410-р": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.34375
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": 5.3125
+          }
+        ],
+        "act:указ|29.06.1998|730": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.5
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": -0.875
+          }
+        ],
+        "act:постановление|27.10.2025|1658": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.6875
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": 7.1875
+          }
+        ],
+        "act:постановление|10.07.2008|195": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.21875
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": 1.5625
+          }
+        ],
+        "act:приказ|29.07.2002|154": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.15625
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": 1.1875
+          }
+        ],
+        "act:распоряжение|06.10.1994|2469-р": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.46875
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": -0.0625
+          }
+        ],
+        "act:указ|05.06.2003|613": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.71875
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": 2.75
+          }
+        ],
+        "act:постановление|15.09.2020|1433": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.75
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": 3.0625
+          }
+        ],
+        "act:приказ|11.06.2020|201": [
+          {
+            "rule": "numeric_threshold",
+            "margin": 9.34375
+          },
+          {
+            "rule": "numeric_threshold",
+            "margin": 2.5625
+          }
+        ]
+      }
+    },
+    "replay": {
+      "nll": 1.6944968086333223,
+      "tokens": {
+        "conclusion": 137,
+        "eos": 6
+      },
+      "argmax_correct": {
+        "conclusion": 98,
+        "eos": 2
+      },
+      "nll_by_part": {
+        "conclusion": 1.5602019401703433,
+        "eos": 4.760896305204671
+      },
+      "exact_teacher_forced_quotes": 0
+    },
+    "memory": {
+      "stage": "v6_dev_and_replay",
+      "pressure_level": 1,
+      "free_percent": 55,
+      "swap_mib": 2434.25,
+      "swap_delta_mib": -8.0,
+      "mlx_peak_mib": 1768.94,
+      "process_peak_rss_mib": 2111.81,
+      "scratch_free_mib": 1558
+    }
+  },
+  "trained_target_tokens": 45926,
+  "parameters": 1315841,
+  "changed_parameters": 1315841
+}

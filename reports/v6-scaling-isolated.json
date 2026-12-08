@@ -1,0 +1,289 @@
+{
+  "scope": "one native update of four real D1 records; no holdout or legal improvement claim",
+  "record_ids": [
+    "ruslawod:102037144:e902b1a965278ff98975:repeal",
+    "ruslawod:102475641:4eba028325fbf0a0a573:repeal",
+    "ruslawod:602471483:c50e5aef14a796a7edd1:repeal",
+    "ruslawod:102116150:d358995fc6d94cfd25e3:repeal"
+  ],
+  "start_boundaries": [
+    63,
+    63,
+    63,
+    63
+  ],
+  "results": {
+    "w64-k2": {
+      "configuration": {
+        "arm": "recurrent",
+        "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+        "scope": "smoke",
+        "rows": [
+          "ruslawod:102037144:e902b1a965278ff98975:repeal",
+          "ruslawod:102475641:4eba028325fbf0a0a573:repeal",
+          "ruslawod:602471483:c50e5aef14a796a7edd1:repeal",
+          "ruslawod:102116150:d358995fc6d94cfd25e3:repeal"
+        ],
+        "width": 64,
+        "iterations": 2,
+        "rank": 56
+      },
+      "parameters": 660481,
+      "target_tokens": 964,
+      "gradient_norm": 0.013517777435481548,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.4671621599632675,
+      "seconds": 7.418127625016496,
+      "changed_parameters": 655360,
+      "sha256": "fdbb23f659827d81cf83a4381e8d55e666f42e26aadc0b983c51581ea648557d",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 65,
+        "swap_mib": 2434.25,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1754.55,
+        "process_peak_rss_mib": 1984.45,
+        "scratch_free_mib": 1936
+      }
+    },
+    "w256-k2": {
+      "configuration": {
+        "arm": "recurrent",
+        "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+        "scope": "smoke",
+        "rows": [
+          "ruslawod:102037144:e902b1a965278ff98975:repeal",
+          "ruslawod:102475641:4eba028325fbf0a0a573:repeal",
+          "ruslawod:602471483:c50e5aef14a796a7edd1:repeal",
+          "ruslawod:102116150:d358995fc6d94cfd25e3:repeal"
+        ],
+        "width": 256,
+        "iterations": 2,
+        "rank": 56
+      },
+      "parameters": 2626561,
+      "target_tokens": 964,
+      "gradient_norm": 0.028538180515170097,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.45774299969811655,
+      "seconds": 7.478871750005055,
+      "changed_parameters": 2621440,
+      "sha256": "e4b9c184dd675db835ed1ad834f56954ddbbd91037847fe6b563cd0ca356d21a",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 65,
+        "swap_mib": 2434.25,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1774.83,
+        "process_peak_rss_mib": 2004.89,
+        "scratch_free_mib": 1906
+      }
+    },
+    "w512-k2": {
+      "configuration": {
+        "arm": "recurrent",
+        "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+        "scope": "smoke",
+        "rows": [
+          "ruslawod:102037144:e902b1a965278ff98975:repeal",
+          "ruslawod:102475641:4eba028325fbf0a0a573:repeal",
+          "ruslawod:602471483:c50e5aef14a796a7edd1:repeal",
+          "ruslawod:102116150:d358995fc6d94cfd25e3:repeal"
+        ],
+        "width": 512,
+        "iterations": 2,
+        "rank": 56
+      },
+      "parameters": 5248001,
+      "target_tokens": 964,
+      "gradient_norm": 0.03798487037420273,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.4427250114219317,
+      "seconds": 7.56955154199386,
+      "changed_parameters": 5242880,
+      "sha256": "8ea3e1b564eb9bf0df0e50233547066f7fe0f2780ed6da7c79677407a1aec6d2",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 65,
+        "swap_mib": 2434.25,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1810.8,
+        "process_peak_rss_mib": 2053.02,
+        "scratch_free_mib": 1846
+      }
+    },
+    "w1024-k2": {
+      "configuration": {
+        "arm": "recurrent",
+        "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+        "scope": "smoke",
+        "rows": [
+          "ruslawod:102037144:e902b1a965278ff98975:repeal",
+          "ruslawod:102475641:4eba028325fbf0a0a573:repeal",
+          "ruslawod:602471483:c50e5aef14a796a7edd1:repeal",
+          "ruslawod:102116150:d358995fc6d94cfd25e3:repeal"
+        ],
+        "width": 1024,
+        "iterations": 2,
+        "rank": 56
+      },
+      "parameters": 10490881,
+      "target_tokens": 964,
+      "gradient_norm": 0.053661324083805084,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.4164619208371491,
+      "seconds": 7.668575209041592,
+      "changed_parameters": 10485760,
+      "sha256": "ae90c3d8bb0272391df413bb2ba4128aba441c3c6316a1dacc895da632c8c4ad",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 64,
+        "swap_mib": 2434.25,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1887.05,
+        "process_peak_rss_mib": 2252.7,
+        "scratch_free_mib": 1726
+      }
+    },
+    "w128-k1": {
+      "configuration": {
+        "arm": "recurrent",
+        "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+        "scope": "smoke",
+        "rows": [
+          "ruslawod:102037144:e902b1a965278ff98975:repeal",
+          "ruslawod:102475641:4eba028325fbf0a0a573:repeal",
+          "ruslawod:602471483:c50e5aef14a796a7edd1:repeal",
+          "ruslawod:102116150:d358995fc6d94cfd25e3:repeal"
+        ],
+        "width": 128,
+        "iterations": 1,
+        "rank": 56
+      },
+      "parameters": 1315841,
+      "target_tokens": 964,
+      "gradient_norm": 0.009830661118030548,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.4664214597203425,
+      "seconds": 7.435183792025782,
+      "changed_parameters": 1310720,
+      "sha256": "af19727d89c6c66bd3a111ab282b09c9f1d2dbf6a0bdffb8b6ccf34c9163132d",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 65,
+        "swap_mib": 2434.25,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1812.14,
+        "process_peak_rss_mib": 2252.7,
+        "scratch_free_mib": 1711
+      }
+    },
+    "w128-k3": {
+      "configuration": {
+        "arm": "recurrent",
+        "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+        "scope": "smoke",
+        "rows": [
+          "ruslawod:102037144:e902b1a965278ff98975:repeal",
+          "ruslawod:102475641:4eba028325fbf0a0a573:repeal",
+          "ruslawod:602471483:c50e5aef14a796a7edd1:repeal",
+          "ruslawod:102116150:d358995fc6d94cfd25e3:repeal"
+        ],
+        "width": 128,
+        "iterations": 3,
+        "rank": 56
+      },
+      "parameters": 1315841,
+      "target_tokens": 964,
+      "gradient_norm": 0.029491983354091644,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.46315257282177935,
+      "seconds": 7.572281125001609,
+      "changed_parameters": 1310720,
+      "sha256": "9102d255f369ae0f5fc4095b2b685d55530962ddc3fd7cdd55adabf87a1e8719",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 65,
+        "swap_mib": 2434.25,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1812.64,
+        "process_peak_rss_mib": 2252.7,
+        "scratch_free_mib": 1696
+      }
+    },
+    "w128-k4": {
+      "configuration": {
+        "arm": "recurrent",
+        "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+        "scope": "smoke",
+        "rows": [
+          "ruslawod:102037144:e902b1a965278ff98975:repeal",
+          "ruslawod:102475641:4eba028325fbf0a0a573:repeal",
+          "ruslawod:602471483:c50e5aef14a796a7edd1:repeal",
+          "ruslawod:102116150:d358995fc6d94cfd25e3:repeal"
+        ],
+        "width": 128,
+        "iterations": 4,
+        "rank": 56
+      },
+      "parameters": 1315841,
+      "target_tokens": 964,
+      "gradient_norm": 0.03932264447212219,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.4614115275782668,
+      "seconds": 7.600082665972877,
+      "changed_parameters": 1310720,
+      "sha256": "687c3259324f2ca6e0bdf9f98ef4a7654356a89c287934e1dd4dce6f047105bc",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 65,
+        "swap_mib": 2434.25,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1874.27,
+        "process_peak_rss_mib": 2252.7,
+        "scratch_free_mib": 1681
+      }
+    },
+    "independent-two-width64": {
+      "configuration": {
+        "arm": "independent",
+        "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+        "scope": "smoke",
+        "rows": [
+          "ruslawod:102037144:e902b1a965278ff98975:repeal",
+          "ruslawod:102475641:4eba028325fbf0a0a573:repeal",
+          "ruslawod:602471483:c50e5aef14a796a7edd1:repeal",
+          "ruslawod:102116150:d358995fc6d94cfd25e3:repeal"
+        ],
+        "width": 128,
+        "iterations": 2,
+        "rank": 56
+      },
+      "parameters": 1320962,
+      "target_tokens": 964,
+      "gradient_norm": 0.010169988498091698,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.46676278015389977,
+      "seconds": 7.443444375006948,
+      "changed_parameters": 1310720,
+      "sha256": "f90f0239ac57e7723a37645442105fd477d56d62d1a8271e7cf81abb48c778e1",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 65,
+        "swap_mib": 2434.25,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1769.67,
+        "process_peak_rss_mib": 2252.7,
+        "scratch_free_mib": 1665
+      }
+    }
+  }
+}

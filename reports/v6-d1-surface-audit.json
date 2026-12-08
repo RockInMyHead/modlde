@@ -1,0 +1,101 @@
+{
+  "scope": "source-free lexical and formatting baselines, fit on train only",
+  "manifest_sha256": "c28777ef4b822cf6ff7c3badf5ba24c9269e96e17be676a4ec8ef1a6e930ddf2",
+  "s3": {
+    "train": {
+      "rows": 500,
+      "families": 250,
+      "row_correct": 193,
+      "row_ties": 184,
+      "families_all_correct": 57
+    },
+    "dev": {
+      "rows": 62,
+      "families": 31,
+      "row_correct": 18,
+      "row_ties": 24,
+      "families_all_correct": 4
+    },
+    "test": {
+      "rows": 62,
+      "families": 31,
+      "row_correct": 16,
+      "row_ties": 24,
+      "families_all_correct": 3
+    }
+  },
+  "s5": {
+    "train": {
+      "rows": 1600,
+      "families": 100,
+      "row_correct": 872,
+      "train_majority_correct": 400,
+      "by_label": {
+        "SUPPORTED": [
+          168,
+          400
+        ],
+        "CONTRADICTED": [
+          148,
+          400
+        ],
+        "PARTIALLY_SUPPORTED": [
+          156,
+          400
+        ],
+        "INSUFFICIENT_EVIDENCE": [
+          400,
+          400
+        ]
+      }
+    },
+    "dev": {
+      "rows": 496,
+      "families": 31,
+      "row_correct": 252,
+      "train_majority_correct": 124,
+      "by_label": {
+        "SUPPORTED": [
+          44,
+          124
+        ],
+        "CONTRADICTED": [
+          44,
+          124
+        ],
+        "PARTIALLY_SUPPORTED": [
+          40,
+          124
+        ],
+        "INSUFFICIENT_EVIDENCE": [
+          124,
+          124
+        ]
+      }
+    },
+    "test": {
+      "rows": 496,
+      "families": 31,
+      "row_correct": 248,
+      "train_majority_correct": 124,
+      "by_label": {
+        "CONTRADICTED": [
+          32,
+          124
+        ],
+        "PARTIALLY_SUPPORTED": [
+          52,
+          124
+        ],
+        "INSUFFICIENT_EVIDENCE": [
+          124,
+          124
+        ],
+        "SUPPORTED": [
+          40,
+          124
+        ]
+      }
+    }
+  }
+}

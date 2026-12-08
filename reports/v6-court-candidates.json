@@ -1,0 +1,55 @@
+{
+  "shortlist": {
+    "sud_resh_trud_pravo": 17,
+    "sud_resh_sem_pravo": 3,
+    "sud_resh_admin_pravo": 17,
+    "sud_resh_ugol_pravo": 27,
+    "sud_resh_grazhd_pravo": 3,
+    "sud_resh_eco_pravo": 19,
+    "sud_resh_const_pravo": 17,
+    "sud_resh_soc_pravo": 12,
+    "sud_resh_zhil_pravo": 21,
+    "sud_resh_fin_pravo": 15
+  },
+  "outputs": {
+    "30": {
+      "count": 30,
+      "preserved_prepared": 5,
+      "new_structural_candidates": 25,
+      "categories": {
+        "prior_prepared": 5,
+        "sud_resh_admin_pravo": 3,
+        "sud_resh_const_pravo": 3,
+        "sud_resh_eco_pravo": 3,
+        "sud_resh_fin_pravo": 3,
+        "sud_resh_grazhd_pravo": 3,
+        "sud_resh_sem_pravo": 2,
+        "sud_resh_soc_pravo": 2,
+        "sud_resh_trud_pravo": 2,
+        "sud_resh_ugol_pravo": 2,
+        "sud_resh_zhil_pravo": 2
+      },
+      "sha256": "301349f71be09a75c5fa5f42122cac271ce373a840919d3bc41ef840d0e8b5e4"
+    },
+    "100": {
+      "count": 100,
+      "preserved_prepared": 5,
+      "new_structural_candidates": 95,
+      "categories": {
+        "prior_prepared": 5,
+        "sud_resh_admin_pravo": 12,
+        "sud_resh_const_pravo": 11,
+        "sud_resh_eco_pravo": 11,
+        "sud_resh_fin_pravo": 11,
+        "sud_resh_grazhd_pravo": 3,
+        "sud_resh_sem_pravo": 3,
+        "sud_resh_soc_pravo": 11,
+        "sud_resh_trud_pravo": 11,
+        "sud_resh_ugol_pravo": 11,
+        "sud_resh_zhil_pravo": 11
+      },
+      "sha256": "4ec31cd91bc86925c8d7a0e1a5438d0666eadb6657a87fa5f66bcf3e122464a5"
+    }
+  },
+  "source_sha256": "3a052f028ce6137b65a3c30560195c07037a05701dedc32a12c41a9dc27df8b2"
+}

@@ -1,0 +1,74 @@
+{
+  "scope": "one native update of four real D1 records; no holdout or legal improvement claim",
+  "record_ids": [
+    "ruslawod:102037144:e902b1a965278ff98975:repeal",
+    "ruslawod:102475641:4eba028325fbf0a0a573:repeal",
+    "ruslawod:602471483:c50e5aef14a796a7edd1:repeal",
+    "ruslawod:102116150:d358995fc6d94cfd25e3:repeal"
+  ],
+  "start_boundaries": [
+    17,
+    17,
+    17,
+    16
+  ],
+  "results": {
+    "recurrent": {
+      "target_tokens": 964,
+      "gradient_norm": 0.019661322236061096,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.46473844219540167,
+      "seconds": 15.465120207984,
+      "changed_parameters": 1310720,
+      "sha256": "df2591a9715b105126d1d85cd70b1310d308a3646541c46209cca6bbd04a0cb6",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 47,
+        "swap_mib": 2314.94,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1777.83,
+        "process_peak_rss_mib": 2310.73,
+        "scratch_free_mib": 1952
+      }
+    },
+    "lora": {
+      "target_tokens": 964,
+      "gradient_norm": 0.1302112489938736,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.4378393655990664,
+      "seconds": 14.852306207991205,
+      "changed_parameters": 1318912,
+      "sha256": "facc6459bf51fc768e44cc202e2127678e74b4cd0734112153cd4fed85cd8400",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 47,
+        "swap_mib": 2314.94,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1745.66,
+        "process_peak_rss_mib": 2310.73,
+        "scratch_free_mib": 1937
+      }
+    },
+    "additive": {
+      "target_tokens": 964,
+      "gradient_norm": 0.019661322236061096,
+      "pre_nll": 0.46773603447245365,
+      "post_nll_same_rows": 0.46477905843267797,
+      "seconds": 16.162287415994797,
+      "changed_parameters": 1310720,
+      "sha256": "253a5daa24c5717420178aa49a4181e7396652b75e0085fe8043001c0d90d59c",
+      "memory": {
+        "stage": "v6_smoke_checkpoint",
+        "pressure_level": 1,
+        "free_percent": 47,
+        "swap_mib": 2314.94,
+        "swap_delta_mib": 0.0,
+        "mlx_peak_mib": 1787.89,
+        "process_peak_rss_mib": 2310.73,
+        "scratch_free_mib": 1921
+      }
+    }
+  }
+}

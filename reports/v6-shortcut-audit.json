@@ -1,0 +1,39 @@
+{
+  "d1_s2": {
+    "chronology_only_correct": 84,
+    "date_rows": 84,
+    "chrono_majority_oracle": 84,
+    "numeric_limit_disclosed_in_question": 93,
+    "numeric_rows": 93
+  },
+  "d2_original": {
+    "chronology_only_correct": 374,
+    "date_rows": 374,
+    "chrono_majority_oracle": 374,
+    "numeric_limit_disclosed_in_question": 287,
+    "numeric_rows": 287
+  },
+  "d2_fact_variations": {
+    "chronology_only_correct": 184,
+    "date_rows": 374,
+    "chrono_majority_oracle": 191,
+    "numeric_limit_disclosed_in_question": 0,
+    "numeric_rows": 287
+  },
+  "s5_simple_position_and_null_count_train_only_baseline": {
+    "train": {
+      "count": 1600,
+      "source_free_correct": 888
+    },
+    "dev": {
+      "count": 496,
+      "source_free_correct": 240
+    },
+    "test": {
+      "count": 496,
+      "source_free_correct": 260
+    }
+  },
+  "new_s2_variant_sha256": "e2798aaf8f55012dbb35eb3edd2174217ec72904a3d7cccd70fa86ad1e03003b",
+  "scope": "source-free scripted baselines, not a model score; unchanged D1 S2 is used for the matched pilot"
+}
