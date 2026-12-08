@@ -1,0 +1,231 @@
+{
+  "scope": "first discriminating token and teacher-forced citation; separate from open generation",
+  "d1": {
+    "selection_sha256": "4dff7df63fe0e1bd50f83c0fe74c7dfce57f57692408c8497cfd4ec81f670936",
+    "base": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+    "metrics": {
+      "base": {
+        "epoch": null,
+        "sha256": null,
+        "families_correct": 19,
+        "families": 31,
+        "by_rule": {
+          "commencement_date": [
+            8,
+            10
+          ],
+          "commencement_publication": [
+            9,
+            9
+          ],
+          "numeric_threshold": [
+            2,
+            12
+          ]
+        },
+        "target_nll": 0.9503881473773045,
+        "exact_teacher_forced_quotes": 0,
+        "teacher_forced_quotes_by_overlap": {
+          "absent_from_training": [
+            0,
+            56
+          ],
+          "present_in_training": [
+            0,
+            8
+          ]
+        }
+      },
+      "recurrent": {
+        "epoch": 3,
+        "sha256": "aa7ef0ffb23e4467082187a081a6edd53ac292a279ee9cb67a3807289aae0caa",
+        "families_correct": 30,
+        "families": 31,
+        "by_rule": {
+          "commencement_date": [
+            9,
+            10
+          ],
+          "commencement_publication": [
+            9,
+            9
+          ],
+          "numeric_threshold": [
+            12,
+            12
+          ]
+        },
+        "target_nll": 0.007340238825033339,
+        "exact_teacher_forced_quotes": 61,
+        "teacher_forced_quotes_by_overlap": {
+          "absent_from_training": [
+            53,
+            56
+          ],
+          "present_in_training": [
+            8,
+            8
+          ]
+        }
+      },
+      "lora": {
+        "epoch": 1,
+        "sha256": "ea88d5081b89ebfc1012cf5e9296edf770e2ca8f0d26d5cb188af03b1298060d",
+        "families_correct": 21,
+        "families": 31,
+        "by_rule": {
+          "commencement_date": [
+            0,
+            10
+          ],
+          "commencement_publication": [
+            9,
+            9
+          ],
+          "numeric_threshold": [
+            12,
+            12
+          ]
+        },
+        "target_nll": 0.00911337316060573,
+        "exact_teacher_forced_quotes": 61,
+        "teacher_forced_quotes_by_overlap": {
+          "absent_from_training": [
+            53,
+            56
+          ],
+          "present_in_training": [
+            8,
+            8
+          ]
+        }
+      },
+      "additive": {
+        "epoch": 3,
+        "sha256": "b0e2613739beb61610d554cb926758d853a6ffd8dfb21c607185c373cf9bb3f6",
+        "families_correct": 31,
+        "families": 31,
+        "by_rule": {
+          "commencement_date": [
+            10,
+            10
+          ],
+          "commencement_publication": [
+            9,
+            9
+          ],
+          "numeric_threshold": [
+            12,
+            12
+          ]
+        },
+        "target_nll": 0.00719813802118185,
+        "exact_teacher_forced_quotes": 61,
+        "teacher_forced_quotes_by_overlap": {
+          "absent_from_training": [
+            53,
+            56
+          ],
+          "present_in_training": [
+            8,
+            8
+          ]
+        }
+      }
+    },
+    "recurrent_vs": {
+      "base": {
+        "wins": 11,
+        "losses": 0,
+        "ties": 20,
+        "exact_two_sided_sign_p": 0.0009765625
+      },
+      "lora": {
+        "wins": 9,
+        "losses": 0,
+        "ties": 22,
+        "exact_two_sided_sign_p": 0.00390625
+      },
+      "additive": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 30,
+        "exact_two_sided_sign_p": 1.0
+      }
+    }
+  },
+  "source_swap": {
+    "selection_sha256": "4dff7df63fe0e1bd50f83c0fe74c7dfce57f57692408c8497cfd4ec81f670936",
+    "base": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+    "metrics": {
+      "base": {
+        "epoch": null,
+        "sha256": null,
+        "families_correct": 3,
+        "families": 12,
+        "by_rule": {
+          "source_swap_numeric": [
+            3,
+            12
+          ]
+        }
+      },
+      "recurrent": {
+        "epoch": 3,
+        "sha256": "aa7ef0ffb23e4467082187a081a6edd53ac292a279ee9cb67a3807289aae0caa",
+        "families_correct": 1,
+        "families": 12,
+        "by_rule": {
+          "source_swap_numeric": [
+            1,
+            12
+          ]
+        }
+      },
+      "lora": {
+        "epoch": 1,
+        "sha256": "ea88d5081b89ebfc1012cf5e9296edf770e2ca8f0d26d5cb188af03b1298060d",
+        "families_correct": 1,
+        "families": 12,
+        "by_rule": {
+          "source_swap_numeric": [
+            1,
+            12
+          ]
+        }
+      },
+      "additive": {
+        "epoch": 3,
+        "sha256": "b0e2613739beb61610d554cb926758d853a6ffd8dfb21c607185c373cf9bb3f6",
+        "families_correct": 3,
+        "families": 12,
+        "by_rule": {
+          "source_swap_numeric": [
+            3,
+            12
+          ]
+        }
+      }
+    },
+    "recurrent_vs": {
+      "base": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 10,
+        "exact_two_sided_sign_p": 0.5
+      },
+      "lora": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 12,
+        "exact_two_sided_sign_p": 1.0
+      },
+      "additive": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 10,
+        "exact_two_sided_sign_p": 0.5
+      }
+    }
+  }
+}
