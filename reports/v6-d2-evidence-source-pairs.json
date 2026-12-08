@@ -1,0 +1,20 @@
+{
+  "scope": "untrained SILVER evidence comparison with identical source-free text per group",
+  "rows": 124,
+  "archived_families": 124,
+  "source_swap_groups": 31,
+  "by_label": {
+    "INSUFFICIENT_EVIDENCE": 31,
+    "SUPPORTED": 31,
+    "CONTRADICTED": 31,
+    "PARTIALLY_SUPPORTED": 31
+  },
+  "source_free_best_possible_accuracy_in_group": 0.25,
+  "same_unit_opposite_bound": 26,
+  "model_input_fields": [
+    "document",
+    "question",
+    "claim"
+  ],
+  "sha256": "16ebbc7cd060a20fedd07a21f01f71cd79aabe91bb9aa49c676b7deefb418511"
+}
