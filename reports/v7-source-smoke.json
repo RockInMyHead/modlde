@@ -1,0 +1,35 @@
+{
+  "scope": "Local gradient smoke on known V6 activations, no language-model training",
+  "checks": [
+    {
+      "fixed_input": false,
+      "initial": {
+        "output": 0.004340155515819788,
+        "query": 0.0,
+        "key": 0.0,
+        "value": 0.0
+      },
+      "after_one_local_update": {
+        "output": 0.004340155515819788,
+        "query": 1.2506116036092862e-05,
+        "key": 3.883793340264674e-07,
+        "value": 8.008980330487248e-06
+      }
+    },
+    {
+      "fixed_input": true,
+      "initial": {
+        "output": 0.004340155515819788,
+        "query": 0.0,
+        "key": 0.0,
+        "value": 0.0
+      },
+      "after_one_local_update": {
+        "output": 0.004340155515819788,
+        "query": 1.2506116036092862e-05,
+        "key": 3.883793340264674e-07,
+        "value": 8.008980330487248e-06
+      }
+    }
+  ]
+}

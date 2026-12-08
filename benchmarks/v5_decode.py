@@ -16,6 +16,7 @@ from mlx.utils import tree_map, tree_unflatten
 
 from benchmarks.generation_metrics import answer_slices, repeated
 from benchmarks.v4_decode import StageReader, load_arms
+from model.cross_attention_v4 import LegalSourceAttention
 from benchmarks.v5_draft import remember, rewind
 from benchmarks.v5_trial_store import TrialStore
 from model.stream27 import load_tokenizer, log, new_cache, open_checkpoint, step
@@ -160,7 +161,7 @@ def advance(replies, segments, reader, guard, arms, modules, label, prefill=Fals
                     reply.last_layer_stats = []
                 for i, hidden in enumerate(sequence):
                     entry = hidden[:, -1] if last and reply.diagnostics else None
-                    if last and reply.arm == "cross":
+                    if last and isinstance(modules.get(reply.arm), LegalSourceAttention):
                         module = modules[reply.arm]
                         first = 0
                         if prefill and i == 0:
@@ -246,7 +247,7 @@ def run(args):
             if ((matched is not None and matched != prompt_id)
                     or (args.verdict_first and matched is None)):
                 raise ValueError("Cannot reuse a generation prefix with a different rendered prompt")
-        span = source_span(tokenizer, case, prompt) if "cross" in neural else None
+        span = source_span(tokenizer, case, prompt) if any(isinstance(m, LegalSourceAttention) for m in neural.values()) else None
         reader = StageReader(checkpoint, args.cache or args.adapter / "inference-cache", args.cache_mib)
         replies = [Reply(case, name, prompt, span, checkpoint.args.num_hidden_layers,args.diagnostics,args.arm_tag)
                    for name in args.arms]
@@ -367,7 +368,8 @@ if __name__ == "__main__":
     for arg in ("model", "adapter", "holdout", "output"):
         cli.add_argument(arg, type=Path)
     cli.add_argument("--case", required=True)
-    cli.add_argument("--arms", nargs="+", required=True, choices=("base", "reasoning", "lora", "recurrent", "cross", "additive"))
+    cli.add_argument("--arms", nargs="+", required=True, choices=("base", "reasoning", "lora", "recurrent", "cross", "additive",
+                                                                "source-v7", "source-v7-fixed"))
     cli.add_argument("--prefix", type=Path)
     cli.add_argument("--cache",type=Path)
     cli.add_argument("--arm-tag",default="")

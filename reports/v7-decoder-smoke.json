@@ -1,0 +1,314 @@
+{
+  "identity": {
+    "holdout_sha256": "20bde423e872311284bc56157f2ccadb30d535c1d1b4bbe3e9fcb7611119900c",
+    "target": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+    "shards": {
+      "model-00001-of-00003.safetensors": "/Users/admin/vindex-studio/model27/model-00001-of-00003.safetensors",
+      "model-00002-of-00003.safetensors": "/Users/admin/vindex-studio/model27/model-00002-of-00003.safetensors",
+      "model-00003-of-00003.safetensors": "/Users/admin/vindex-studio/updates/galina-norm.QAiORB/model27-candidate/model-00003-of-00003.safetensors"
+    },
+    "tokenizer_sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+    "prompt_ids_sha256": "6e04f48bf02d79c578e6dabb82bbc8186dbdd4f47a3426d3b6873b30f5464739",
+    "adapter_sha256": {
+      "source-v7": "111d3e4a7105fb3ff63fb7a9f827e4b36c3c421424b0406dead7eac49c0b7d64",
+      "source-v7-fixed": "0cb2251d280609b6385517682924495723e73aec830072b8aff63acaff4ad39f"
+    },
+    "draft_sha256": null,
+    "prompt_lookup": false,
+    "speculation_spill": false,
+    "shared_frozen_cache": true,
+    "prefix_report_sha256": null
+  },
+  "case": "d3-smoke",
+  "state": "complete",
+  "verdict_first": false,
+  "prompt": "<|im_start|>system\nОтвечай по-русски. Сделай вывод по фактам вопроса, объясни, какие условия нормы выполнены и какие нет. Разделяй позицию участника и вывод суда. Опирайся на предоставленные источники. Если просят цитату, скопируй точный фрагмент. Если сведений недостаточно, назови недостающий факт.<|im_end|>\n<|im_start|>user\nВыдержка из источника:\n31. В приказе об установлении сотруднику надбавки за особые условия службы указываются все основания (с указанием размеров) и общий (суммированный) размер в процентах от должностного оклада (не более 100 процентов).\n\nЗадача: Проверяемые значения А и Б равны 80 и 81. Единица измерения — процентов. Проверь каждое утверждение только по прямо указанному числовому максимуму в выдержке. Если такой границы для указанных единиц нет, сведений недостаточно.\nЗначение А отвечает числовому условию отрывка. Значение Б также отвечает этому условию.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "max_tokens": 8,
+  "counters": {
+    "target_passes": 8,
+    "proposed": 0,
+    "accepted": 0,
+    "continued_tokens": 21,
+    "spill_write_bytes": 0,
+    "spill_read_bytes": 0
+  },
+  "setup_seconds": 11.665563750022557,
+  "decode_seconds": 63.12089725001715,
+  "elapsed_seconds": 74.80180075002136,
+  "weight_io": {
+    "staged_weight_bytes": 83940132352,
+    "disk_weight_read_bytes": 25679616512,
+    "disk_weight_write_bytes": 0
+  },
+  "draft_peak_mib": 0.0,
+  "responses": [
+    {
+      "case": "d3-smoke",
+      "arm": "base",
+      "token_ids": [
+        332,
+        15729,
+        33422,
+        148277,
+        17160,
+        17050,
+        148318,
+        155374
+      ],
+      "answer": "**Вывод по фактам",
+      "finish": "length",
+      "eos_probability": [
+        6.859052348318073e-08,
+        5.309619410809319e-10,
+        1.1467569116518916e-08,
+        7.133002955655998e-13,
+        5.661579205451517e-09,
+        6.840737698521338e-11,
+        4.9230650805975884e-11,
+        7.287182332170114e-14
+      ],
+      "first_seconds_from_run": 11.645,
+      "attested_prefix_tokens": 0,
+      "slices": {
+        "8": {
+          "text": "**Вывод по фактам",
+          "finish": "length",
+          "exact_quote": false,
+          "last_eos_probability": 7.287182332170114e-14
+        }
+      },
+      "decoder_diagnostics": [
+        {
+          "entropy_nats": 2.3598484992980957,
+          "final_hidden_rms": 5.528570652008057,
+          "pre_adapter_hidden_rms": 4.6112565994262695,
+          "adapter_delta_rms": null
+        },
+        {
+          "entropy_nats": 1.9100688695907593,
+          "final_hidden_rms": 6.353682041168213,
+          "pre_adapter_hidden_rms": 4.852181911468506,
+          "adapter_delta_rms": null
+        },
+        {
+          "entropy_nats": 0.2070000171661377,
+          "final_hidden_rms": 5.65434455871582,
+          "pre_adapter_hidden_rms": 4.883599758148193,
+          "adapter_delta_rms": null
+        },
+        {
+          "entropy_nats": 0.0014053689083084464,
+          "final_hidden_rms": 5.519574165344238,
+          "pre_adapter_hidden_rms": 4.7575812339782715,
+          "adapter_delta_rms": null
+        },
+        {
+          "entropy_nats": 0.6202008724212646,
+          "final_hidden_rms": 6.714025497436523,
+          "pre_adapter_hidden_rms": 5.330277442932129,
+          "adapter_delta_rms": null
+        },
+        {
+          "entropy_nats": 0.06703877449035645,
+          "final_hidden_rms": 6.139410972595215,
+          "pre_adapter_hidden_rms": 5.147815704345703,
+          "adapter_delta_rms": null
+        },
+        {
+          "entropy_nats": 0.0017466404242441058,
+          "final_hidden_rms": 7.297627925872803,
+          "pre_adapter_hidden_rms": 5.3620076179504395,
+          "adapter_delta_rms": null
+        },
+        {
+          "entropy_nats": 0.0009578871540725231,
+          "final_hidden_rms": 5.837285041809082,
+          "pre_adapter_hidden_rms": 4.884167671203613,
+          "adapter_delta_rms": null
+        }
+      ]
+    },
+    {
+      "case": "d3-smoke",
+      "arm": "source-v7",
+      "token_ids": [
+        34960,
+        25,
+        220,
+        23,
+        15,
+        36059,
+        220,
+        16
+      ],
+      "answer": "А: 80 ≤ 1",
+      "finish": "length",
+      "eos_probability": [
+        8.509276483437134e-08,
+        3.959195237257518e-05,
+        1.47628816193901e-06,
+        2.0565376246395317e-07,
+        4.1274273598901345e-07,
+        2.3228298232425004e-05,
+        4.133972453246315e-08,
+        1.5046022205922327e-09
+      ],
+      "first_seconds_from_run": 11.654,
+      "attested_prefix_tokens": 0,
+      "slices": {
+        "8": {
+          "text": "А: 80 ≤ 1",
+          "finish": "length",
+          "exact_quote": false,
+          "last_eos_probability": 1.5046022205922327e-09
+        }
+      },
+      "decoder_diagnostics": [
+        {
+          "entropy_nats": 2.5147831439971924,
+          "final_hidden_rms": 5.820084095001221,
+          "pre_adapter_hidden_rms": 4.6112565994262695,
+          "adapter_delta_rms": 1.1030189990997314
+        },
+        {
+          "entropy_nats": 2.949881076812744,
+          "final_hidden_rms": 5.8921942710876465,
+          "pre_adapter_hidden_rms": 4.548318862915039,
+          "adapter_delta_rms": 1.089323878288269
+        },
+        {
+          "entropy_nats": 3.6569788455963135,
+          "final_hidden_rms": 7.3779497146606445,
+          "pre_adapter_hidden_rms": 5.077661514282227,
+          "adapter_delta_rms": 1.2170840501785278
+        },
+        {
+          "entropy_nats": 0.1473032385110855,
+          "final_hidden_rms": 6.527655601501465,
+          "pre_adapter_hidden_rms": 4.841557502746582,
+          "adapter_delta_rms": 1.1550368070602417
+        },
+        {
+          "entropy_nats": 0.08991678804159164,
+          "final_hidden_rms": 7.451963901519775,
+          "pre_adapter_hidden_rms": 4.927776336669922,
+          "adapter_delta_rms": 1.1765066385269165
+        },
+        {
+          "entropy_nats": 2.0287282466888428,
+          "final_hidden_rms": 7.8586273193359375,
+          "pre_adapter_hidden_rms": 5.3482489585876465,
+          "adapter_delta_rms": 1.27534019947052
+        },
+        {
+          "entropy_nats": 0.015611532144248486,
+          "final_hidden_rms": 6.106804370880127,
+          "pre_adapter_hidden_rms": 4.7456183433532715,
+          "adapter_delta_rms": 1.1350164413452148
+        },
+        {
+          "entropy_nats": 0.019442623481154442,
+          "final_hidden_rms": 7.0579118728637695,
+          "pre_adapter_hidden_rms": 4.624874591827393,
+          "adapter_delta_rms": 1.104997158050537
+        }
+      ]
+    },
+    {
+      "case": "d3-smoke",
+      "arm": "source-v7-fixed",
+      "token_ids": [
+        34960,
+        25,
+        220,
+        23,
+        15,
+        36059,
+        220,
+        16
+      ],
+      "answer": "А: 80 ≤ 1",
+      "finish": "length",
+      "eos_probability": [
+        8.334003354093511e-08,
+        3.900829324265942e-05,
+        1.4314653071778594e-06,
+        1.9952274499246414e-07,
+        4.127246597818157e-07,
+        2.2602875105803832e-05,
+        4.0068140805260555e-08,
+        1.4584856655730505e-09
+      ],
+      "first_seconds_from_run": 11.666,
+      "attested_prefix_tokens": 0,
+      "slices": {
+        "8": {
+          "text": "А: 80 ≤ 1",
+          "finish": "length",
+          "exact_quote": false,
+          "last_eos_probability": 1.4584856655730505e-09
+        }
+      },
+      "decoder_diagnostics": [
+        {
+          "entropy_nats": 2.5164546966552734,
+          "final_hidden_rms": 5.818684101104736,
+          "pre_adapter_hidden_rms": 4.6112565994262695,
+          "adapter_delta_rms": 1.1017069816589355
+        },
+        {
+          "entropy_nats": 2.9733800888061523,
+          "final_hidden_rms": 5.890519618988037,
+          "pre_adapter_hidden_rms": 4.548318862915039,
+          "adapter_delta_rms": 1.0876076221466064
+        },
+        {
+          "entropy_nats": 3.6594126224517822,
+          "final_hidden_rms": 7.365309238433838,
+          "pre_adapter_hidden_rms": 5.077661514282227,
+          "adapter_delta_rms": 1.2107073068618774
+        },
+        {
+          "entropy_nats": 0.14234867691993713,
+          "final_hidden_rms": 6.528365612030029,
+          "pre_adapter_hidden_rms": 4.841557502746582,
+          "adapter_delta_rms": 1.1510125398635864
+        },
+        {
+          "entropy_nats": 0.09026850759983063,
+          "final_hidden_rms": 7.459541320800781,
+          "pre_adapter_hidden_rms": 4.927776336669922,
+          "adapter_delta_rms": 1.1712566614151
+        },
+        {
+          "entropy_nats": 2.0238609313964844,
+          "final_hidden_rms": 7.859849452972412,
+          "pre_adapter_hidden_rms": 5.3482489585876465,
+          "adapter_delta_rms": 1.2696884870529175
+        },
+        {
+          "entropy_nats": 0.015507915057241917,
+          "final_hidden_rms": 6.113171577453613,
+          "pre_adapter_hidden_rms": 4.7456183433532715,
+          "adapter_delta_rms": 1.1281311511993408
+        },
+        {
+          "entropy_nats": 0.01860535331070423,
+          "final_hidden_rms": 7.055258274078369,
+          "pre_adapter_hidden_rms": 4.624874591827393,
+          "adapter_delta_rms": 1.0995546579360962
+        }
+      ]
+    }
+  ],
+  "memory": {
+    "stage": "v5_finished",
+    "pressure_level": 1,
+    "free_percent": 59,
+    "swap_mib": 2090.0,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 1246.3,
+    "process_peak_rss_mib": 2321.61,
+    "scratch_free_mib": 1232
+  }
+}

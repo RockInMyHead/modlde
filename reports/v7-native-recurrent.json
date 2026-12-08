@@ -1,0 +1,180 @@
+{
+  "scope": "D1 SFT pilot, known V6 swap diagnostic",
+  "base": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+  "train_indices": [
+    24,
+    37,
+    77,
+    165,
+    202,
+    333,
+    420,
+    485
+  ],
+  "weight_sha256": "111d3e4a7105fb3ff63fb7a9f827e4b36c3c421424b0406dead7eac49c0b7d64",
+  "tokens": 1294,
+  "losses": [
+    1.3357658386230469,
+    1.3620053555103058,
+    1.2855328269626782,
+    1.4275719569279597,
+    0.9523543345777294,
+    0.6534278966203521,
+    0.42269872029622396,
+    0.9035909901494565,
+    0.6428641858308212,
+    0.6129425535810754,
+    0.5666747300521188,
+    0.8902879128089318,
+    0.6091868243639982,
+    0.4435135080844541,
+    0.31821266174316404,
+    0.7012555219125056
+  ],
+  "margins": [
+    {
+      "family": "source-swap-01",
+      "native": 0.875,
+      "swapped": 0.875,
+      "off": 1.1875
+    },
+    {
+      "family": "source-swap-01",
+      "native": 1.3125,
+      "swapped": 1.25,
+      "off": 1.1875
+    },
+    {
+      "family": "source-swap-02",
+      "native": 0.125,
+      "swapped": 0.0625,
+      "off": -0.125
+    },
+    {
+      "family": "source-swap-02",
+      "native": 1.125,
+      "swapped": 1.125,
+      "off": 1.375
+    },
+    {
+      "family": "source-swap-03",
+      "native": 0.6875,
+      "swapped": 0.6875,
+      "off": 1.0625
+    },
+    {
+      "family": "source-swap-03",
+      "native": -0.5,
+      "swapped": -0.5,
+      "off": -0.875
+    },
+    {
+      "family": "source-swap-04",
+      "native": 0.5625,
+      "swapped": 0.5625,
+      "off": 0.375
+    },
+    {
+      "family": "source-swap-04",
+      "native": 1.1875,
+      "swapped": 1.25,
+      "off": 1.5625
+    },
+    {
+      "family": "source-swap-05",
+      "native": -0.5,
+      "swapped": -0.5,
+      "off": -0.75
+    },
+    {
+      "family": "source-swap-05",
+      "native": 1.0625,
+      "swapped": 1.0625,
+      "off": 1.375
+    },
+    {
+      "family": "source-swap-06",
+      "native": 1.9375,
+      "swapped": 1.9375,
+      "off": 2.375
+    },
+    {
+      "family": "source-swap-06",
+      "native": -0.25,
+      "swapped": -0.25,
+      "off": -0.5
+    },
+    {
+      "family": "source-swap-07",
+      "native": 1.0,
+      "swapped": 1.0,
+      "off": 1.25
+    },
+    {
+      "family": "source-swap-07",
+      "native": 0.125,
+      "swapped": 0.125,
+      "off": -0.125
+    },
+    {
+      "family": "source-swap-08",
+      "native": 0.3125,
+      "swapped": 0.3125,
+      "off": 0.625
+    },
+    {
+      "family": "source-swap-08",
+      "native": 0.0625,
+      "swapped": 0.0625,
+      "off": -0.1875
+    },
+    {
+      "family": "source-swap-09",
+      "native": 0.0625,
+      "swapped": 0.0625,
+      "off": -0.125
+    },
+    {
+      "family": "source-swap-09",
+      "native": 0.75,
+      "swapped": 0.75,
+      "off": 1.0
+    },
+    {
+      "family": "source-swap-10",
+      "native": 1.375,
+      "swapped": 1.375,
+      "off": 1.8125
+    },
+    {
+      "family": "source-swap-10",
+      "native": -0.1875,
+      "swapped": -0.125,
+      "off": -0.5
+    },
+    {
+      "family": "source-swap-11",
+      "native": -0.5,
+      "swapped": -0.5,
+      "off": -0.8125
+    },
+    {
+      "family": "source-swap-11",
+      "native": 1.0625,
+      "swapped": 1.0625,
+      "off": 1.375
+    },
+    {
+      "family": "source-swap-12",
+      "native": 0.5,
+      "swapped": 0.5,
+      "off": 0.3125
+    },
+    {
+      "family": "source-swap-12",
+      "native": 1.0,
+      "swapped": 0.9375,
+      "off": 1.1875
+    }
+  ]
+}

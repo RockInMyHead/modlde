@@ -15,6 +15,7 @@ from mlx.utils import tree_unflatten
 
 from benchmarks.generation_metrics import repeated
 from model.cross_attention_v4 import LegalSourceAttention
+from model.source_reasoning_v7 import SourceReasoningV7
 from model.stream27 import MIB, load_tokenizer, log, new_cache, open_checkpoint, step
 from model.stream_engine import HostBudget, StagedNativeBlock, atomic_json, fetch_native_block, staged_layers
 from model.train27 import attach, snapshot
@@ -102,10 +103,17 @@ def load_arms(checkpoint, adapter, names):
             raise ValueError(f"{name} checkpoint checksum changed")
         weights[name] = tree_unflatten(mx.load(str(path)))
         if name != "lora":
-            module = (LegalSourceAttention(checkpoint.args.hidden_size) if name == "cross" else
-                      ReasoningV4(checkpoint.args.hidden_size, width=settings["recipe"].get("recurrent_width",128),
-                                  iterations=1 if name == "reasoning" else settings["recipe"].get("recurrent_iterations",2),
-                                  fixed_input=name == "additive"))
+            hidden = checkpoint.args.hidden_size
+            if name in ("source-v7", "source-v7-fixed"):
+                module = SourceReasoningV7(hidden, width=settings["recipe"]["source_width"],
+                                          passes=settings["recipe"]["source_passes"],
+                                          fixed_input=name == "source-v7-fixed")
+            elif name == "cross":
+                module = LegalSourceAttention(hidden)
+            else:
+                module = ReasoningV4(hidden, width=settings["recipe"].get("recurrent_width",128),
+                                     iterations=1 if name == "reasoning" else settings["recipe"].get("recurrent_iterations",2),
+                                     fixed_input=name == "additive")
             module.update(weights[name])
             modules[name] = module
     return weights, modules

@@ -1,0 +1,32 @@
+{
+  "scope": "SILVER numerical source contrasts, no open court training records",
+  "source_sha256": "16ebbc7cd060a20fedd07a21f01f71cd79aabe91bb9aa49c676b7deefb418511",
+  "splits": {
+    "train": {
+      "groups": 24,
+      "rows": 96,
+      "labels": {
+        "SUPPORTED": 24,
+        "INSUFFICIENT_EVIDENCE": 24,
+        "CONTRADICTED": 24,
+        "PARTIALLY_SUPPORTED": 24
+      },
+      "sha256": "a1270524e0e15285fdec692e95d62a657c26210740a079b856171d70ba1a1b28"
+    },
+    "dev": {
+      "groups": 6,
+      "rows": 24,
+      "labels": {
+        "SUPPORTED": 6,
+        "INSUFFICIENT_EVIDENCE": 6,
+        "PARTIALLY_SUPPORTED": 6,
+        "CONTRADICTED": 6
+      },
+      "sha256": "9ce6800314392e66844ceee2cbaed341c60212b59ccdd1e8c467f54a435a76fd"
+    }
+  },
+  "quarantined_dev_groups": [
+    "7040bdb35729236a"
+  ],
+  "question_and_claim_only_accuracy_ceiling": 0.25
+}

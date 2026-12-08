@@ -1,0 +1,204 @@
+{
+  "scope": "Native D3 SFT pilot and forced first-token classification",
+  "base": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+  "weight_sha256": "e38a869d27a00713cc9a616973c7df831b22e84be3f6b29da982740139648c41",
+  "updates": 24,
+  "tokens": 1492,
+  "train_groups": [
+    "0e8e36d59df8e668",
+    "162ef0af45ec08e4",
+    "1c2e87b30469783f"
+  ],
+  "logit_order": [
+    "SUPPORTED",
+    "CONTRADICTED",
+    "PARTIALLY_SUPPORTED",
+    "INSUFFICIENT_EVIDENCE"
+  ],
+  "predictions": [
+    {
+      "group": "68ed72a2f45d7379",
+      "expected": "SUPPORTED",
+      "donor": "CONTRADICTED",
+      "native": [
+        15.75,
+        16.625,
+        16.875,
+        16.75
+      ],
+      "off": [
+        11.75,
+        15.9375,
+        10.8125,
+        13.375
+      ],
+      "swapped": [
+        15.625,
+        16.625,
+        16.75,
+        16.625
+      ]
+    },
+    {
+      "group": "4bc663613e141f0d",
+      "expected": "SUPPORTED",
+      "donor": "CONTRADICTED",
+      "native": [
+        15.3125,
+        16.5,
+        16.5,
+        16.875
+      ],
+      "off": [
+        11.875,
+        15.9375,
+        10.5,
+        13.5625
+      ],
+      "swapped": [
+        15.375,
+        16.5,
+        16.5,
+        16.875
+      ]
+    },
+    {
+      "group": "4bc663613e141f0d",
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "donor": "SUPPORTED",
+      "native": [
+        15.4375,
+        16.625,
+        16.125,
+        17.5
+      ],
+      "off": [
+        11.4375,
+        15.875,
+        10.25,
+        14.1875
+      ],
+      "swapped": [
+        15.4375,
+        16.625,
+        16.125,
+        17.5
+      ]
+    },
+    {
+      "group": "4bc663613e141f0d",
+      "expected": "PARTIALLY_SUPPORTED",
+      "donor": "SUPPORTED",
+      "native": [
+        15.5625,
+        16.625,
+        17.125,
+        17.625
+      ],
+      "off": [
+        11.6875,
+        16.0,
+        11.125,
+        14.1875
+      ],
+      "swapped": [
+        15.5625,
+        16.625,
+        17.125,
+        17.625
+      ]
+    },
+    {
+      "group": "68ed72a2f45d7379",
+      "expected": "INSUFFICIENT_EVIDENCE",
+      "donor": "SUPPORTED",
+      "native": [
+        15.75,
+        15.9375,
+        15.875,
+        17.75
+      ],
+      "off": [
+        11.5625,
+        15.3125,
+        10.0625,
+        14.4375
+      ],
+      "swapped": [
+        15.8125,
+        15.9375,
+        15.9375,
+        17.875
+      ]
+    },
+    {
+      "group": "68ed72a2f45d7379",
+      "expected": "PARTIALLY_SUPPORTED",
+      "donor": "SUPPORTED",
+      "native": [
+        15.5625,
+        16.5,
+        16.625,
+        17.625
+      ],
+      "off": [
+        11.5625,
+        15.375,
+        10.5625,
+        14.25
+      ],
+      "swapped": [
+        15.6875,
+        16.625,
+        16.875,
+        17.75
+      ]
+    },
+    {
+      "group": "4bc663613e141f0d",
+      "expected": "CONTRADICTED",
+      "donor": "SUPPORTED",
+      "native": [
+        15.4375,
+        16.625,
+        16.875,
+        16.375
+      ],
+      "off": [
+        11.75,
+        16.0,
+        11.0,
+        13.0
+      ],
+      "swapped": [
+        15.4375,
+        16.625,
+        16.875,
+        16.375
+      ]
+    },
+    {
+      "group": "68ed72a2f45d7379",
+      "expected": "CONTRADICTED",
+      "donor": "SUPPORTED",
+      "native": [
+        15.5,
+        16.375,
+        16.75,
+        17.625
+      ],
+      "off": [
+        11.625,
+        15.625,
+        10.75,
+        14.375
+      ],
+      "swapped": [
+        15.625,
+        16.375,
+        17.0,
+        17.75
+      ]
+    }
+  ]
+}

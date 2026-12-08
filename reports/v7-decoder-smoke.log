@@ -1,0 +1,14 @@
+{"phase": "guard_stop", "stage": "prefill_0", "pressure_level": 1, "free_percent": 68, "swap_mib": 2090.0, "swap_delta_mib": 0.0, "mlx_peak_mib": 952.53, "process_peak_rss_mib": 2159.38, "scratch_free_mib": 1023}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 389, in <module>
+    run(args)
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 270, in run
+    hidden, _ = advance(replies, inputs, reader, guard, variants, neural, "prefill", prefill=True,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 189, in advance
+    guard.check(f"{label}_{index}", health=index == 0)
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream_engine.py", line 32, in check
+    raise RuntimeError("Experiment stopped by process RSS or scratch capacity guard")
+RuntimeError: Experiment stopped by process RSS or scratch capacity guard
