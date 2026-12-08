@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/native_pipeline_v6.py", line 284, in <module>
+    (worker if args.mode=="worker" else audit)(args)
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/native_pipeline_v6.py", line 134, in worker
+    stage.check_budget()
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/native_pipeline_v6.py", line 93, in check_budget
+    raise RuntimeError("Stopped by the resident-stage memory limit")
+RuntimeError: Stopped by the resident-stage memory limit
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/native_pipeline_v6.py", line 284, in <module>
+    (worker if args.mode=="worker" else audit)(args)
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/native_pipeline_v6.py", line 228, in audit
+    link=Link(command)
+         ^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/native_pipeline_v6.py", line 172, in __init__
+    self.ready,_=receive(self.process.stdout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/native_pipeline_v6.py", line 37, in receive
+    length,=struct.unpack("<I",read_exact(stream,4))
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/native_pipeline_v6.py", line 31, in read_exact
+    raise EOFError("Resident stage closed its pipe")
+EOFError: Resident stage closed its pipe

@@ -20,7 +20,7 @@ def files(source):
 
 def run(args):
     locked=[*files(args.protect)]
-    ids={row["id"] for row in locked}
+    ids={row["id"] if "id" in row else row["record_id"] for row in locked}
     blocked={row.get(k) for row in locked for k in ("family","archive_family") if row.get(k)}
     source_urls={row.get("url") or row.get("source") for row in locked}
     exact_sources={row.get("text_sha256") or row.get("source_sha256") for row in locked}
@@ -89,7 +89,7 @@ def run(args):
         if verdicts[0]==verdicts[1]:
             raise RuntimeError("The archived bound swap did not change the result")
     if len(output)!=args.pairs*2 or len({r["archive_family"] for r in output})!=len(output):
-        raise ValueError("Too few independent pairs of authorised archived sources")
+        raise ValueError(f"{len(output)//2} of {args.pairs} requested independent pairs qualified")
     write_jsonl(args.output,output)
     args.report.write_text(json.dumps({"pairs":args.pairs,"source_families":len(output),
         "sha256":sha256(args.output.read_bytes()).hexdigest(),"identical_question_per_pair":True,

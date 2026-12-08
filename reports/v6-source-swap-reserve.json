@@ -1,0 +1,8 @@
+{
+  "pairs": 12,
+  "source_families": 24,
+  "sha256": "1f9eea9d5e472c3918c8100729cd4850812209bee8af1079d630763945dcd7d3",
+  "identical_question_per_pair": true,
+  "excluded_known_families": 2443,
+  "scope": "frozen numerical transfer check; actual sources, fixed facts, no weight selection"
+}

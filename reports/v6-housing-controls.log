@@ -1,0 +1,26 @@
+{"phase": "v5_decode", "sizes": {"recurrent": 2, "additive": 2}, "counters": {"target_passes": 2, "proposed": 0, "accepted": 0, "continued_tokens": 2, "spill_write_bytes": 0, "spill_read_bytes": 0}, "seconds": 65.32}
+{"phase": "v5_decode", "sizes": {"recurrent": 3, "additive": 3}, "counters": {"target_passes": 3, "proposed": 0, "accepted": 0, "continued_tokens": 4, "spill_write_bytes": 0, "spill_read_bytes": 0}, "seconds": 77.39}
+{"phase": "v5_decode", "sizes": {"recurrent": 4, "additive": 4}, "counters": {"target_passes": 4, "proposed": 0, "accepted": 0, "continued_tokens": 6, "spill_write_bytes": 0, "spill_read_bytes": 0}, "seconds": 88.99}
+{"phase": "v5_decode", "sizes": {"recurrent": 5, "additive": 5}, "counters": {"target_passes": 5, "proposed": 0, "accepted": 0, "continued_tokens": 8, "spill_write_bytes": 0, "spill_read_bytes": 0}, "seconds": 100.67}
+{"phase": "v5_decode", "sizes": {"recurrent": 6, "additive": 6}, "counters": {"target_passes": 6, "proposed": 0, "accepted": 0, "continued_tokens": 10, "spill_write_bytes": 0, "spill_read_bytes": 0}, "seconds": 112.3}
+{"phase": "v5_decode", "sizes": {"recurrent": 7, "additive": 7}, "counters": {"target_passes": 7, "proposed": 0, "accepted": 0, "continued_tokens": 12, "spill_write_bytes": 0, "spill_read_bytes": 0}, "seconds": 124.05}
+{"phase": "v5_decode", "sizes": {"recurrent": 8, "additive": 8}, "counters": {"target_passes": 8, "proposed": 0, "accepted": 0, "continued_tokens": 14, "spill_write_bytes": 0, "spill_read_bytes": 0}, "seconds": 135.74}
+{"phase": "v5_decode", "sizes": {"recurrent": 9, "additive": 9}, "counters": {"target_passes": 9, "proposed": 0, "accepted": 0, "continued_tokens": 16, "spill_write_bytes": 0, "spill_read_bytes": 0}, "seconds": 147.44}
+{"phase": "v5_decode", "sizes": {"recurrent": 10, "additive": 10}, "counters": {"target_passes": 10, "proposed": 0, "accepted": 0, "continued_tokens": 18, "spill_write_bytes": 0, "spill_read_bytes": 0}, "seconds": 159.37}
+{"phase": "guard_stop", "stage": "target_40", "pressure_level": 2, "free_percent": 37, "swap_mib": 2314.94, "swap_delta_mib": 0.0, "mlx_peak_mib": 1554.86}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 367, in <module>
+    run(args)
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 308, in run
+    chunk, recover = advance(active, segment, reader, guard, variants, neural, "target",
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/benchmarks/v5_decode.py", line 173, in advance
+    guard.check(f"{label}_{index}", health=index == 0)
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream_engine.py", line 27, in check
+    result = super().check(phase, health)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/windexs/Documents/Codex/2026-11-04/new-chat-2/work/windex-legal-v2/model/stream27.py", line 60, in check
+    raise RuntimeError("Experiment stopped by Studio memory guard")
+RuntimeError: Experiment stopped by Studio memory guard
