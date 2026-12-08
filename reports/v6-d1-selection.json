@@ -1,0 +1,1185 @@
+{
+  "recipe": {
+    "model": "0ebdb6ef34171d2ae3fb3eddc503b21a8e0444bae97f92cce44f5e6f33d7afbe",
+    "manifest_sha256": "c28777ef4b822cf6ff7c3badf5ba24c9269e96e17be676a4ec8ef1a6e930ddf2",
+    "replay_sha256": "d350566a297b1aed1c8dac7573db0217368c787191ca856da3a5f30e111a5cb3",
+    "seed": 83611,
+    "learning_rate": 0.0002,
+    "microbatch": 1,
+    "accumulation": 4,
+    "logits_chunk": 64,
+    "loss": "all_target_cross_entropy_with_eos",
+    "recurrent_width": 128,
+    "recurrent_iterations": 2,
+    "lora": {
+      "rank": 56,
+      "scale": 4.0,
+      "dropout": 0.0,
+      "keys": [
+        "self_attn.q_proj",
+        "self_attn.v_proj"
+      ]
+    }
+  },
+  "frozen_epoch": null,
+  "completed_steps": {
+    "recurrent": 375,
+    "lora": 375,
+    "additive": 375
+  },
+  "training_receipt_sha256": "cdb095ada7144f46ab0eef9327fd277223ea5ea4cb2d160d29720fd38b890a8e",
+  "arms": {
+    "recurrent": {
+      "selected_epoch": 3,
+      "selected_sha256": "aa7ef0ffb23e4467082187a081a6edd53ac292a279ee9cb67a3807289aae0caa",
+      "dev": {
+        "s2": {
+          "nll": 0.01074415119095569,
+          "tokens": {
+            "conclusion": 3361,
+            "quote": 2814,
+            "eos": 64
+          },
+          "argmax_correct": {
+            "conclusion": 3347,
+            "quote": 2810,
+            "eos": 64
+          },
+          "nll_by_part": {
+            "conclusion": 0.017134692038452592,
+            "quote": 0.0033476078161228627,
+            "eos": 0.0003576710088069035
+          },
+          "exact_teacher_forced_quotes": 60
+        },
+        "paired": {
+          "families_both_correct": 30,
+          "families": 31,
+          "macro_by_rule": 0.9722222222222222,
+          "by_rule": {
+            "commencement_date": [
+              10,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              11,
+              12
+            ]
+          },
+          "margins": {
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|31.12.2019|1951": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.84375
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.25
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|04.12.2013|390": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.0
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 1.03125
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|25.12.2023|3907-\u0440": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.34375
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.9375
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|23.06.2014|443": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.03125
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.4375
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|28.12.2022|2480": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.78125
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.15625
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|12.11.2010|2736": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.59375
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.125
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|12.02.2011|198-\u0440": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.46875
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 1.03125
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|05.07.2021|405": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.53125
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.625
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|16.01.1996|33": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.09375
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.4375
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|05.10.2006|780": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.46875
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.4375
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|06.11.2025|1752": [
+              {
+                "rule": "commencement_publication",
+                "margin": 17.25
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 18.25
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|11.08.2017|396": [
+              {
+                "rule": "commencement_publication",
+                "margin": 23.25
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 17.625
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|02.05.2012|202-\u0440\u043f": [
+              {
+                "rule": "commencement_publication",
+                "margin": 19.375
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 14.875
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|06.02.2008|138": [
+              {
+                "rule": "commencement_publication",
+                "margin": 18.0
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 14.5
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|15.07.2021|1207": [
+              {
+                "rule": "commencement_publication",
+                "margin": 15.5
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 17.5
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|15.02.2018|27\u043d": [
+              {
+                "rule": "commencement_publication",
+                "margin": 18.875
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 13.25
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|16.08.2023|260-\u0440\u043f": [
+              {
+                "rule": "commencement_publication",
+                "margin": 13.75
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 14.375
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|31.03.2000|616": [
+              {
+                "rule": "commencement_publication",
+                "margin": 19.375
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 18.875
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|11.09.2020|1405": [
+              {
+                "rule": "commencement_publication",
+                "margin": 19.625
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 13.5
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|22.04.2004|51": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 8.8125
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.3125
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|10.07.2008|195\u043f": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 8.96875
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.25
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|19.12.2011|606/1": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.25
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 4.5625
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|19.02.2021|410-\u0440": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 8.875
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 6.0625
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|29.06.1998|730": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.21875
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": -0.5
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|27.10.2025|1658": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.375
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 7.875
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|10.07.2008|195": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.09375
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.8125
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|29.07.2002|154": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.15625
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.5
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|06.10.1994|2469-\u0440": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.0625
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 0.4375
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|05.06.2003|613": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.5
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 3.0
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|15.09.2020|1433": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.59375
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 3.5
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|11.06.2020|201": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.1875
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 2.8125
+              }
+            ]
+          }
+        },
+        "replay": {
+          "nll": 1.8157258616990875,
+          "tokens": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "argmax_correct": {
+            "conclusion": 99,
+            "eos": 2
+          },
+          "nll_by_part": {
+            "conclusion": 1.6979926328272619,
+            "eos": 4.503967920939108
+          },
+          "exact_teacher_forced_quotes": 0
+        },
+        "memory": {
+          "stage": "v6_dev_and_replay",
+          "pressure_level": 1,
+          "free_percent": 69,
+          "swap_mib": 2434.25,
+          "swap_delta_mib": 0.0,
+          "mlx_peak_mib": 1768.94,
+          "process_peak_rss_mib": 1983.28,
+          "scratch_free_mib": 1627
+        }
+      },
+      "trained_target_tokens": 137778,
+      "steps": 375
+    },
+    "lora": {
+      "selected_epoch": 1,
+      "selected_sha256": "ea88d5081b89ebfc1012cf5e9296edf770e2ca8f0d26d5cb188af03b1298060d",
+      "dev": {
+        "s2": {
+          "nll": 0.012020640893582447,
+          "tokens": {
+            "conclusion": 3361,
+            "quote": 2814,
+            "eos": 64
+          },
+          "argmax_correct": {
+            "conclusion": 3345,
+            "quote": 2811,
+            "eos": 64
+          },
+          "nll_by_part": {
+            "conclusion": 0.01900119100178191,
+            "quote": 0.0039507325036294465,
+            "eos": 0.000256473638415855
+          },
+          "exact_teacher_forced_quotes": 61
+        },
+        "paired": {
+          "families_both_correct": 21,
+          "families": 31,
+          "macro_by_rule": 0.6666666666666666,
+          "by_rule": {
+            "commencement_date": [
+              0,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              12,
+              12
+            ]
+          },
+          "margins": {
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|31.12.2019|1951": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.53125
+              },
+              {
+                "rule": "commencement_date",
+                "margin": -1.5
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|04.12.2013|390": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.90625
+              },
+              {
+                "rule": "commencement_date",
+                "margin": -1.34375
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|25.12.2023|3907-\u0440": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.1875
+              },
+              {
+                "rule": "commencement_date",
+                "margin": -0.96875
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|23.06.2014|443": [
+              {
+                "rule": "commencement_date",
+                "margin": 4.59375
+              },
+              {
+                "rule": "commencement_date",
+                "margin": -2.4375
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|28.12.2022|2480": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.5625
+              },
+              {
+                "rule": "commencement_date",
+                "margin": -1.59375
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|12.11.2010|2736": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.71875
+              },
+              {
+                "rule": "commencement_date",
+                "margin": -2.0
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|12.02.2011|198-\u0440": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.375
+              },
+              {
+                "rule": "commencement_date",
+                "margin": -0.9375
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|05.07.2021|405": [
+              {
+                "rule": "commencement_date",
+                "margin": 4.21875
+              },
+              {
+                "rule": "commencement_date",
+                "margin": -2.21875
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|16.01.1996|33": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.6875
+              },
+              {
+                "rule": "commencement_date",
+                "margin": -1.40625
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|05.10.2006|780": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.71875
+              },
+              {
+                "rule": "commencement_date",
+                "margin": -1.71875
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|06.11.2025|1752": [
+              {
+                "rule": "commencement_publication",
+                "margin": 21.5625
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 22.25
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|11.08.2017|396": [
+              {
+                "rule": "commencement_publication",
+                "margin": 21.125
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 19.125
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|02.05.2012|202-\u0440\u043f": [
+              {
+                "rule": "commencement_publication",
+                "margin": 18.3125
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 21.5
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|06.02.2008|138": [
+              {
+                "rule": "commencement_publication",
+                "margin": 20.9375
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 20.75
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|15.07.2021|1207": [
+              {
+                "rule": "commencement_publication",
+                "margin": 13.375
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 17.75
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|15.02.2018|27\u043d": [
+              {
+                "rule": "commencement_publication",
+                "margin": 17.1875
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 21.0
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|16.08.2023|260-\u0440\u043f": [
+              {
+                "rule": "commencement_publication",
+                "margin": 17.125
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 14.625
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|31.03.2000|616": [
+              {
+                "rule": "commencement_publication",
+                "margin": 24.8125
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 18.5625
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|11.09.2020|1405": [
+              {
+                "rule": "commencement_publication",
+                "margin": 17.75
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 13.75
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|22.04.2004|51": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 0.375
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 5.9375
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|10.07.2008|195\u043f": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 0.75
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 5.8125
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|19.12.2011|606/1": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.875
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.125
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|19.02.2021|410-\u0440": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.25
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 8.75
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|29.06.1998|730": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.625
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 4.75
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|27.10.2025|1658": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 2.125
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 10.125
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|10.07.2008|195": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.1875
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 5.875
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|29.07.2002|154": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.125
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 6.0
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|06.10.1994|2469-\u0440": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.1875
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 5.25
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|05.06.2003|613": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.5
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 7.125
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|15.09.2020|1433": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.75
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 7.125
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|11.06.2020|201": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.4375
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 7.3125
+              }
+            ]
+          }
+        },
+        "replay": {
+          "nll": 1.8695836481594796,
+          "tokens": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "argmax_correct": {
+            "conclusion": 100,
+            "eos": 2
+          },
+          "nll_by_part": {
+            "conclusion": 1.689906683899221,
+            "eos": 5.972207665435387
+          },
+          "exact_teacher_forced_quotes": 0
+        },
+        "memory": {
+          "stage": "v6_dev_and_replay",
+          "pressure_level": 1,
+          "free_percent": 63,
+          "swap_mib": 2434.25,
+          "swap_delta_mib": -8.0,
+          "mlx_peak_mib": 1753.69,
+          "process_peak_rss_mib": 2111.81,
+          "scratch_free_mib": 1319
+        }
+      },
+      "trained_target_tokens": 45926,
+      "steps": 125
+    },
+    "additive": {
+      "selected_epoch": 3,
+      "selected_sha256": "b0e2613739beb61610d554cb926758d853a6ffd8dfb21c607185c373cf9bb3f6",
+      "dev": {
+        "s2": {
+          "nll": 0.01093427233863623,
+          "tokens": {
+            "conclusion": 3361,
+            "quote": 2814,
+            "eos": 64
+          },
+          "argmax_correct": {
+            "conclusion": 3347,
+            "quote": 2810,
+            "eos": 64
+          },
+          "nll_by_part": {
+            "conclusion": 0.017455761350219083,
+            "quote": 0.003385521765201042,
+            "eos": 0.0003633277404588853
+          },
+          "exact_teacher_forced_quotes": 60
+        },
+        "paired": {
+          "families_both_correct": 30,
+          "families": 31,
+          "macro_by_rule": 0.9722222222222222,
+          "by_rule": {
+            "commencement_date": [
+              10,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              11,
+              12
+            ]
+          },
+          "margins": {
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|31.12.2019|1951": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.8125
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.25
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|04.12.2013|390": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.0
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 1.09375
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|25.12.2023|3907-\u0440": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.34375
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.96875
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|23.06.2014|443": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.0
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.5
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|28.12.2022|2480": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.78125
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.15625
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|12.11.2010|2736": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.53125
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.1875
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|12.02.2011|198-\u0440": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.46875
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 1.125
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|05.07.2021|405": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.59375
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.65625
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|16.01.1996|33": [
+              {
+                "rule": "commencement_date",
+                "margin": 3.03125
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.46875
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|05.10.2006|780": [
+              {
+                "rule": "commencement_date",
+                "margin": 2.4375
+              },
+              {
+                "rule": "commencement_date",
+                "margin": 0.46875
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|06.11.2025|1752": [
+              {
+                "rule": "commencement_publication",
+                "margin": 17.625
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 18.75
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|11.08.2017|396": [
+              {
+                "rule": "commencement_publication",
+                "margin": 23.625
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 18.25
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|02.05.2012|202-\u0440\u043f": [
+              {
+                "rule": "commencement_publication",
+                "margin": 19.5
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 14.625
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|06.02.2008|138": [
+              {
+                "rule": "commencement_publication",
+                "margin": 18.5
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 14.875
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|15.07.2021|1207": [
+              {
+                "rule": "commencement_publication",
+                "margin": 15.125
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 17.5
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|15.02.2018|27\u043d": [
+              {
+                "rule": "commencement_publication",
+                "margin": 19.125
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 13.25
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|16.08.2023|260-\u0440\u043f": [
+              {
+                "rule": "commencement_publication",
+                "margin": 14.25
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 14.0
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|31.03.2000|616": [
+              {
+                "rule": "commencement_publication",
+                "margin": 19.25
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 19.25
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|11.09.2020|1405": [
+              {
+                "rule": "commencement_publication",
+                "margin": 19.875
+              },
+              {
+                "rule": "commencement_publication",
+                "margin": 14.0
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|22.04.2004|51": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 8.84375
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.5
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|10.07.2008|195\u043f": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.0
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.5625
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|19.12.2011|606/1": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.1875
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 4.9375
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|19.02.2021|410-\u0440": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 8.75
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 6.5625
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|29.06.1998|730": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.21875
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": -0.1875
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|27.10.2025|1658": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.46875
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 8.375
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|10.07.2008|195": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.3125
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 2.125
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|29.07.2002|154": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.0625
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 1.8125
+              }
+            ],
+            "act:\u0440\u0430\u0441\u043f\u043e\u0440\u044f\u0436\u0435\u043d\u0438\u0435|06.10.1994|2469-\u0440": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.125
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 0.6875
+              }
+            ],
+            "act:\u0443\u043a\u0430\u0437|05.06.2003|613": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.53125
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 3.625
+              }
+            ],
+            "act:\u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435|15.09.2020|1433": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.625
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 3.875
+              }
+            ],
+            "act:\u043f\u0440\u0438\u043a\u0430\u0437|11.06.2020|201": [
+              {
+                "rule": "numeric_threshold",
+                "margin": 9.3125
+              },
+              {
+                "rule": "numeric_threshold",
+                "margin": 3.3125
+              }
+            ]
+          }
+        },
+        "replay": {
+          "nll": 1.8125011207237294,
+          "tokens": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "argmax_correct": {
+            "conclusion": 98,
+            "eos": 2
+          },
+          "nll_by_part": {
+            "conclusion": 1.6881325726853866,
+            "eos": 4.65224963426589
+          },
+          "exact_teacher_forced_quotes": 0
+        },
+        "memory": {
+          "stage": "v6_dev_and_replay",
+          "pressure_level": 1,
+          "free_percent": 69,
+          "swap_mib": 2434.25,
+          "swap_delta_mib": 0.0,
+          "mlx_peak_mib": 1768.94,
+          "process_peak_rss_mib": 1983.28,
+          "scratch_free_mib": 1619
+        }
+      },
+      "trained_target_tokens": 137778,
+      "steps": 375
+    }
+  }
+}

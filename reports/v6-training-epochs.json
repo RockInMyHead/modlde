@@ -1,0 +1,469 @@
+{
+  "scope": "paired source families on selection dev; do not treat as confirmation of open legal quality",
+  "base": {
+    "step": 0,
+    "trained_target_tokens": 0,
+    "parameters": 1315841,
+    "changed_parameters": 0,
+    "weights_sha256": "df3d90b4403b613f54466c0b2d628e91ff3f5d5838295c339672fe6d4f47697c",
+    "dev_families_exact": 18,
+    "dev_families_total": 31,
+    "dev_by_rule": {
+      "commencement_date": [
+        7,
+        10
+      ],
+      "commencement_publication": [
+        9,
+        9
+      ],
+      "numeric_threshold": [
+        2,
+        12
+      ]
+    },
+    "dev_target_nll": 0.8998427233905071,
+    "teacher_forced_exact_quotes": 0,
+    "replay_nll": 1.3203258965736526,
+    "replay_argmax": {
+      "conclusion": 97,
+      "eos": 5
+    },
+    "replay_positions": {
+      "conclusion": 137,
+      "eos": 6
+    },
+    "peak_mlx_mib": 1231.38
+  },
+  "epochs": {
+    "1": {
+      "metrics": {
+        "recurrent": {
+          "step": 125,
+          "trained_target_tokens": 45926,
+          "parameters": 1315841,
+          "changed_parameters": 1315841,
+          "weights_sha256": "0445c26467f3e52fad9318f409b2bcf568cc5d919a63445e9d4fb98418b53ab9",
+          "dev_families_exact": 29,
+          "dev_families_total": 31,
+          "dev_by_rule": {
+            "commencement_date": [
+              10,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              10,
+              12
+            ]
+          },
+          "dev_target_nll": 0.01588068042132337,
+          "teacher_forced_exact_quotes": 59,
+          "replay_nll": 1.6944968086333223,
+          "replay_argmax": {
+            "conclusion": 98,
+            "eos": 2
+          },
+          "replay_positions": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "peak_mlx_mib": 1768.94
+        },
+        "lora": {
+          "step": 125,
+          "trained_target_tokens": 45926,
+          "parameters": 1318912,
+          "changed_parameters": 1318912,
+          "weights_sha256": "fd288f583c7d4103f7ba9ff983cad26973b97c4009dd478f2ef16a86659e8719",
+          "dev_families_exact": 21,
+          "dev_families_total": 31,
+          "dev_by_rule": {
+            "commencement_date": [
+              0,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              12,
+              12
+            ]
+          },
+          "dev_target_nll": 0.012020640893582447,
+          "teacher_forced_exact_quotes": 61,
+          "replay_nll": 1.8695836481594796,
+          "replay_argmax": {
+            "conclusion": 100,
+            "eos": 2
+          },
+          "replay_positions": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "peak_mlx_mib": 1753.69
+        },
+        "additive": {
+          "step": 125,
+          "trained_target_tokens": 45926,
+          "parameters": 1315841,
+          "changed_parameters": 1315841,
+          "weights_sha256": "f2e8926aa1cfede7e6945c234d38eea0f94c94c81e956d058c7b0e9318a3280d",
+          "dev_families_exact": 30,
+          "dev_families_total": 31,
+          "dev_by_rule": {
+            "commencement_date": [
+              10,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              11,
+              12
+            ]
+          },
+          "dev_target_nll": 0.015948364231424712,
+          "teacher_forced_exact_quotes": 59,
+          "replay_nll": 1.6989944558858017,
+          "replay_argmax": {
+            "conclusion": 97,
+            "eos": 2
+          },
+          "replay_positions": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "peak_mlx_mib": 1768.94
+        }
+      },
+      "versus_base": {
+        "recurrent": {
+          "wins": 11,
+          "losses": 0,
+          "ties": 20,
+          "exact_two_sided_sign_p": 0.0009765625
+        },
+        "lora": {
+          "wins": 10,
+          "losses": 7,
+          "ties": 14,
+          "exact_two_sided_sign_p": 0.629058837890625
+        },
+        "additive": {
+          "wins": 12,
+          "losses": 0,
+          "ties": 19,
+          "exact_two_sided_sign_p": 0.00048828125
+        }
+      },
+      "recurrent_vs_controls": {
+        "lora": {
+          "wins": 10,
+          "losses": 2,
+          "ties": 19,
+          "exact_two_sided_sign_p": 0.03857421875
+        },
+        "additive": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 30,
+          "exact_two_sided_sign_p": 1.0
+        }
+      }
+    },
+    "2": {
+      "metrics": {
+        "recurrent": {
+          "step": 250,
+          "trained_target_tokens": 91852,
+          "parameters": 1315841,
+          "changed_parameters": 1315841,
+          "weights_sha256": "e09df6ad1d15d4b5e9a19b82e403aca3670b22ee1cb225d7f117d617dba27429",
+          "dev_families_exact": 30,
+          "dev_families_total": 31,
+          "dev_by_rule": {
+            "commencement_date": [
+              10,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              11,
+              12
+            ]
+          },
+          "dev_target_nll": 0.011346872232617012,
+          "teacher_forced_exact_quotes": 59,
+          "replay_nll": 1.7923283107716947,
+          "replay_argmax": {
+            "conclusion": 99,
+            "eos": 2
+          },
+          "replay_positions": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "peak_mlx_mib": 1768.94
+        },
+        "lora": {
+          "step": 250,
+          "trained_target_tokens": 91852,
+          "parameters": 1318912,
+          "changed_parameters": 1318912,
+          "weights_sha256": "955e31843b2549baa098cdb42901bf71557226cffcd46b64bd7cc8e7ff733afb",
+          "dev_families_exact": 20,
+          "dev_families_total": 31,
+          "dev_by_rule": {
+            "commencement_date": [
+              0,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              11,
+              12
+            ]
+          },
+          "dev_target_nll": 0.010525755418615865,
+          "teacher_forced_exact_quotes": 61,
+          "replay_nll": 1.8836951773595234,
+          "replay_argmax": {
+            "conclusion": 98,
+            "eos": 2
+          },
+          "replay_positions": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "peak_mlx_mib": 1748.66
+        },
+        "additive": {
+          "step": 250,
+          "trained_target_tokens": 91852,
+          "parameters": 1315841,
+          "changed_parameters": 1315841,
+          "weights_sha256": "60cd822d33a09489b59ae168a5ed834dc3a7b55f8b60fbc4d504d972d2b8d96e",
+          "dev_families_exact": 30,
+          "dev_families_total": 31,
+          "dev_by_rule": {
+            "commencement_date": [
+              10,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              11,
+              12
+            ]
+          },
+          "dev_target_nll": 0.011554175167982829,
+          "teacher_forced_exact_quotes": 60,
+          "replay_nll": 1.798200680911029,
+          "replay_argmax": {
+            "conclusion": 98,
+            "eos": 2
+          },
+          "replay_positions": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "peak_mlx_mib": 1768.94
+        }
+      },
+      "versus_base": {
+        "recurrent": {
+          "wins": 12,
+          "losses": 0,
+          "ties": 19,
+          "exact_two_sided_sign_p": 0.00048828125
+        },
+        "lora": {
+          "wins": 9,
+          "losses": 7,
+          "ties": 15,
+          "exact_two_sided_sign_p": 0.803619384765625
+        },
+        "additive": {
+          "wins": 12,
+          "losses": 0,
+          "ties": 19,
+          "exact_two_sided_sign_p": 0.00048828125
+        }
+      },
+      "recurrent_vs_controls": {
+        "lora": {
+          "wins": 11,
+          "losses": 1,
+          "ties": 19,
+          "exact_two_sided_sign_p": 0.00634765625
+        },
+        "additive": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 31,
+          "exact_two_sided_sign_p": 1.0
+        }
+      }
+    },
+    "3": {
+      "metrics": {
+        "recurrent": {
+          "step": 375,
+          "trained_target_tokens": 137778,
+          "parameters": 1315841,
+          "changed_parameters": 1315841,
+          "weights_sha256": "bada0159bb14e370d9ed0b6e4fb4ff3bb6d6f60bc4a7631537dc8d954b56934e",
+          "dev_families_exact": 30,
+          "dev_families_total": 31,
+          "dev_by_rule": {
+            "commencement_date": [
+              10,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              11,
+              12
+            ]
+          },
+          "dev_target_nll": 0.01074415119095569,
+          "teacher_forced_exact_quotes": 60,
+          "replay_nll": 1.8157258616990875,
+          "replay_argmax": {
+            "conclusion": 99,
+            "eos": 2
+          },
+          "replay_positions": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "peak_mlx_mib": 1768.94
+        },
+        "lora": {
+          "step": 375,
+          "trained_target_tokens": 137778,
+          "parameters": 1318912,
+          "changed_parameters": 1318912,
+          "weights_sha256": "9f37aabaf59d786af83c9ca1d0c9490d29bbaae7f1a7196c3755dd0e1e421ca4",
+          "dev_families_exact": 20,
+          "dev_families_total": 31,
+          "dev_by_rule": {
+            "commencement_date": [
+              0,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              11,
+              12
+            ]
+          },
+          "dev_target_nll": 0.009969377929060365,
+          "teacher_forced_exact_quotes": 60,
+          "replay_nll": 2.0427536686379617,
+          "replay_argmax": {
+            "conclusion": 101,
+            "eos": 2
+          },
+          "replay_positions": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "peak_mlx_mib": 1748.67
+        },
+        "additive": {
+          "step": 375,
+          "trained_target_tokens": 137778,
+          "parameters": 1315841,
+          "changed_parameters": 1315841,
+          "weights_sha256": "04127867988e4eb719cdc65c5e7c44057ea697bb586b8d97a2f8366ff366ecf9",
+          "dev_families_exact": 30,
+          "dev_families_total": 31,
+          "dev_by_rule": {
+            "commencement_date": [
+              10,
+              10
+            ],
+            "commencement_publication": [
+              9,
+              9
+            ],
+            "numeric_threshold": [
+              11,
+              12
+            ]
+          },
+          "dev_target_nll": 0.01093427233863623,
+          "teacher_forced_exact_quotes": 60,
+          "replay_nll": 1.8125011207237294,
+          "replay_argmax": {
+            "conclusion": 98,
+            "eos": 2
+          },
+          "replay_positions": {
+            "conclusion": 137,
+            "eos": 6
+          },
+          "peak_mlx_mib": 1768.94
+        }
+      },
+      "versus_base": {
+        "recurrent": {
+          "wins": 12,
+          "losses": 0,
+          "ties": 19,
+          "exact_two_sided_sign_p": 0.00048828125
+        },
+        "lora": {
+          "wins": 9,
+          "losses": 7,
+          "ties": 15,
+          "exact_two_sided_sign_p": 0.803619384765625
+        },
+        "additive": {
+          "wins": 12,
+          "losses": 0,
+          "ties": 19,
+          "exact_two_sided_sign_p": 0.00048828125
+        }
+      },
+      "recurrent_vs_controls": {
+        "lora": {
+          "wins": 11,
+          "losses": 1,
+          "ties": 19,
+          "exact_two_sided_sign_p": 0.00634765625
+        },
+        "additive": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 31,
+          "exact_two_sided_sign_p": 1.0
+        }
+      }
+    }
+  }
+}
