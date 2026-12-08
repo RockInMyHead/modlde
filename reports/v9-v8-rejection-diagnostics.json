@@ -1,0 +1,109 @@
+{
+  "matched_replies": 12,
+  "terminal_rejections": 10,
+  "first_retry_reasons_for_rejections": {
+    "numeric, language or limit": 3,
+    "unverified quotation in answer": 2,
+    "quote index": 4,
+    "json": 1
+  },
+  "replies": [
+    {
+      "id": "e33b2ea557a8",
+      "first_retry_reason": "numeric, language or limit",
+      "terminal_rejection": true,
+      "final_finish": "stop",
+      "terminal_cause": "UNKNOWN_REJECTION",
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "64221519f714",
+      "first_retry_reason": "unverified quotation in answer",
+      "terminal_rejection": true,
+      "final_finish": "stop",
+      "terminal_cause": "UNKNOWN_REJECTION",
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "b9196c75a7b7",
+      "first_retry_reason": "numeric, language or limit",
+      "terminal_rejection": true,
+      "final_finish": "stop",
+      "terminal_cause": "UNKNOWN_REJECTION",
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "29ca3b2dd49b",
+      "first_retry_reason": "quote index",
+      "terminal_rejection": false,
+      "final_finish": "stop",
+      "terminal_cause": null,
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "afce35aed429",
+      "first_retry_reason": "quote index",
+      "terminal_rejection": true,
+      "final_finish": "stop",
+      "terminal_cause": "UNKNOWN_REJECTION",
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "1bca73870ac3",
+      "first_retry_reason": null,
+      "terminal_rejection": false,
+      "final_finish": "stop",
+      "terminal_cause": null,
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "a53945af025d",
+      "first_retry_reason": "quote index",
+      "terminal_rejection": true,
+      "final_finish": "stop",
+      "terminal_cause": "UNKNOWN_REJECTION",
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "3dd6e288c42b",
+      "first_retry_reason": "json",
+      "terminal_rejection": true,
+      "final_finish": "stop",
+      "terminal_cause": "UNKNOWN_REJECTION",
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "15dbff7a35e3",
+      "first_retry_reason": "quote index",
+      "terminal_rejection": true,
+      "final_finish": "stop",
+      "terminal_cause": "UNKNOWN_REJECTION",
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "04e92f846f1f",
+      "first_retry_reason": "quote index",
+      "terminal_rejection": true,
+      "final_finish": "stop",
+      "terminal_cause": "UNKNOWN_REJECTION",
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "9e03a79835c6",
+      "first_retry_reason": "numeric, language or limit",
+      "terminal_rejection": true,
+      "final_finish": "stop",
+      "terminal_cause": "UNKNOWN_REJECTION",
+      "raw_draft_retained_in_v8": false
+    },
+    {
+      "id": "d936236cd3b4",
+      "first_retry_reason": "unverified quotation in answer",
+      "terminal_rejection": true,
+      "final_finish": "stop",
+      "terminal_cause": "UNKNOWN_REJECTION",
+      "raw_draft_retained_in_v8": false
+    }
+  ],
+  "alignment": "same order, exact token count, finish, TTFT, wall time tolerance 0.2 s"
+}

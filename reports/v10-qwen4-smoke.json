@@ -1,0 +1,296 @@
+{
+  "state": "complete",
+  "memory_before_load": {
+    "rss_mib": 40.65625,
+    "pressure": 1,
+    "free_percent": 84,
+    "swap_delta_mib": 0.0
+  },
+  "device": {
+    "device_name": "Apple M5 Max",
+    "max_recommended_working_set_size": 30150672384,
+    "memory_size": 38654705664,
+    "architecture": "applegpu_g17s",
+    "max_buffer_length": 22613000192,
+    "resource_limit": 499000
+  },
+  "contexts": [
+    {
+      "completion_limit": 1,
+      "target_prompt_tokens": 512,
+      "tokenized_prompt_tokens": 506,
+      "answer": "Э",
+      "usage": {
+        "prompt_tokens": 506,
+        "completion_tokens": 1,
+        "total_tokens": 507,
+        "input_tokens": 506,
+        "output_tokens": 1,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 3.86,
+        "time_to_first_visible_token": 3.86,
+        "total_time": 3.86,
+        "prompt_eval_duration": 3.86,
+        "generation_duration": 0.0,
+        "prompt_tokens_per_second": 131.14,
+        "generation_tokens_per_second": 965.02
+      },
+      "server_prefill_tps_aggregate": 131.1,
+      "server_generation_tps_aggregate": 965.0,
+      "visible_ttft_seconds": 3.8683205409906805,
+      "seconds": 3.870338415988954,
+      "mlx_active_bytes": 17572321788,
+      "mlx_peak_bytes": 18450149274,
+      "watchdog": {
+        "rss_mib": 5845.9375,
+        "pressure": 1,
+        "free_percent": 43,
+        "swap_delta_mib": 0.0
+      }
+    },
+    {
+      "completion_limit": 32,
+      "target_prompt_tokens": 512,
+      "tokenized_prompt_tokens": 506,
+      "answer": "Этот запрос измеряет максимальное количество одинаковых токенов, которое модель способна обработать и удержать в рамках одного контекстного окна без потери связ",
+      "usage": {
+        "prompt_tokens": 506,
+        "completion_tokens": 32,
+        "total_tokens": 538,
+        "input_tokens": 506,
+        "output_tokens": 32,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 0.18,
+        "time_to_first_visible_token": 0.18,
+        "total_time": 0.47,
+        "prompt_eval_duration": 0.18,
+        "generation_duration": 0.29,
+        "prompt_tokens_per_second": 2858.57,
+        "generation_tokens_per_second": 109.15
+      },
+      "server_prefill_tps_aggregate": 250.8,
+      "server_generation_tps_aggregate": 112.2,
+      "visible_ttft_seconds": 0.1794348339899443,
+      "seconds": 0.47302683399175294,
+      "mlx_active_bytes": 17572321788,
+      "mlx_peak_bytes": 18431828476,
+      "watchdog": {
+        "rss_mib": 5870.453125,
+        "pressure": 1,
+        "free_percent": 43,
+        "swap_delta_mib": 0.0
+      }
+    },
+    {
+      "completion_limit": 128,
+      "target_prompt_tokens": 512,
+      "tokenized_prompt_tokens": 506,
+      "answer": "Этот запрос измеряет максимальное количество одинаковых токенов, которое модель способна обработать и удержать в рамках одного контекстного окна без потери связности.",
+      "usage": {
+        "prompt_tokens": 506,
+        "completion_tokens": 34,
+        "total_tokens": 540,
+        "input_tokens": 506,
+        "output_tokens": 34,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 0.17,
+        "time_to_first_visible_token": 0.17,
+        "total_time": 0.48,
+        "prompt_eval_duration": 0.17,
+        "generation_duration": 0.31,
+        "prompt_tokens_per_second": 2948.97,
+        "generation_tokens_per_second": 109.94
+      },
+      "server_prefill_tps_aggregate": 360.8,
+      "server_generation_tps_aggregate": 111.0,
+      "visible_ttft_seconds": 0.17408149997936562,
+      "seconds": 0.48383670797920786,
+      "mlx_active_bytes": 17572321788,
+      "mlx_peak_bytes": 18431828476,
+      "watchdog": {
+        "rss_mib": 5872.6875,
+        "pressure": 1,
+        "free_percent": 43,
+        "swap_delta_mib": 0.0
+      }
+    },
+    {
+      "completion_limit": 512,
+      "target_prompt_tokens": 512,
+      "tokenized_prompt_tokens": 506,
+      "answer": "Этот запрос измеряет максимальное количество одинаковых токенов, которое модель способна обработать и удержать в рамках одного контекстного окна без потери связности.",
+      "usage": {
+        "prompt_tokens": 506,
+        "completion_tokens": 34,
+        "total_tokens": 540,
+        "input_tokens": 506,
+        "output_tokens": 34,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 0.17,
+        "time_to_first_visible_token": 0.17,
+        "total_time": 0.48,
+        "prompt_eval_duration": 0.17,
+        "generation_duration": 0.31,
+        "prompt_tokens_per_second": 2957.85,
+        "generation_tokens_per_second": 110.71
+      },
+      "server_prefill_tps_aggregate": 462.3,
+      "server_generation_tps_aggregate": 110.9,
+      "visible_ttft_seconds": 0.17345649999333546,
+      "seconds": 0.48086808298830874,
+      "mlx_active_bytes": 17572321788,
+      "mlx_peak_bytes": 18431844860,
+      "watchdog": {
+        "rss_mib": 5872.765625,
+        "pressure": 1,
+        "free_percent": 43,
+        "swap_delta_mib": 0.0
+      }
+    },
+    {
+      "completion_limit": 128,
+      "target_prompt_tokens": 4096,
+      "tokenized_prompt_tokens": 4090,
+      "answer": "Этот запрос измеряет максимальное количество одинаковых токенов, которое модель способна обработать в рамках одного ввода без потери связности и понимания смысла.",
+      "usage": {
+        "prompt_tokens": 4090,
+        "completion_tokens": 32,
+        "total_tokens": 4122,
+        "input_tokens": 4090,
+        "output_tokens": 32,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 2.13,
+        "time_to_first_visible_token": 2.13,
+        "total_time": 2.97,
+        "prompt_eval_duration": 2.13,
+        "generation_duration": 0.84,
+        "prompt_tokens_per_second": 1917.48,
+        "generation_tokens_per_second": 38.27
+      },
+      "server_prefill_tps_aggregate": 939.0,
+      "server_generation_tps_aggregate": 76.1,
+      "visible_ttft_seconds": 2.135807417012984,
+      "seconds": 2.972732292022556,
+      "mlx_active_bytes": 17572331996,
+      "mlx_peak_bytes": 19046074778,
+      "watchdog": {
+        "rss_mib": 5891.40625,
+        "pressure": 1,
+        "free_percent": 43,
+        "swap_delta_mib": 0.0
+      }
+    },
+    {
+      "completion_limit": 128,
+      "target_prompt_tokens": 8192,
+      "tokenized_prompt_tokens": 8192,
+      "answer": "Этот запрос измеряет максимальное количество одинаковых токенов, которое модель способна обработать за один проход, то есть ёмкость её контекстного окна.",
+      "usage": {
+        "prompt_tokens": 8192,
+        "completion_tokens": 34,
+        "total_tokens": 8226,
+        "input_tokens": 8192,
+        "output_tokens": 34,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 1.88,
+        "time_to_first_visible_token": 1.88,
+        "total_time": 2.42,
+        "prompt_eval_duration": 1.88,
+        "generation_duration": 0.54,
+        "prompt_tokens_per_second": 4354.78,
+        "generation_tokens_per_second": 62.76
+      },
+      "server_prefill_tps_aggregate": 1704.6,
+      "server_generation_tps_aggregate": 73.0,
+      "visible_ttft_seconds": 1.8846132080070674,
+      "seconds": 2.4268017080030404,
+      "mlx_active_bytes": 17572332002,
+      "mlx_peak_bytes": 19054096106,
+      "watchdog": {
+        "rss_mib": 5897.859375,
+        "pressure": 1,
+        "free_percent": 43,
+        "swap_delta_mib": 0.0
+      }
+    },
+    {
+      "completion_limit": 128,
+      "target_prompt_tokens": 16384,
+      "tokenized_prompt_tokens": 16382,
+      "answer": "Этот запрос измеряет максимальное количество одинаковых токенов, которое модель способна обработать в рамках одного ввода, то есть ёмкость её контекстного окна.",
+      "usage": {
+        "prompt_tokens": 16382,
+        "completion_tokens": 35,
+        "total_tokens": 16417,
+        "input_tokens": 16382,
+        "output_tokens": 35,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 3.6,
+        "time_to_first_visible_token": 3.6,
+        "total_time": 4.2,
+        "prompt_eval_duration": 3.6,
+        "generation_duration": 0.6,
+        "prompt_tokens_per_second": 4553.75,
+        "generation_tokens_per_second": 58.06
+      },
+      "server_prefill_tps_aggregate": 2559.5,
+      "server_generation_tps_aggregate": 69.9,
+      "visible_ttft_seconds": 3.6022715830185916,
+      "seconds": 4.205673542019213,
+      "mlx_active_bytes": 17572332004,
+      "mlx_peak_bytes": 19267827392,
+      "watchdog": {
+        "rss_mib": 5901.171875,
+        "pressure": 1,
+        "free_percent": 42,
+        "swap_delta_mib": 0.0
+      }
+    }
+  ],
+  "first_calibration_including_load_seconds": 4.539726584014716,
+  "post_load": {
+    "watchdog": {
+      "rss_mib": 5925.1875,
+      "pressure": 1,
+      "free_percent": 64,
+      "swap_delta_mib": 0.0
+    },
+    "mlx_active_bytes": 17571612842,
+    "mlx_peak_bytes": 17806493858
+  }
+}

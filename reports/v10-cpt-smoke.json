@@ -1,0 +1,39 @@
+{
+  "train_tokens": 48,
+  "validation_tokens": 48,
+  "optimizer_steps": 1,
+  "train_id": "ruslawod:102080547:d2e9baea4d8a156a152a",
+  "dev_id": "ruslawod:609074866:38cb6372dbb754f56805",
+  "changed_parameters": {
+    "56": 131072,
+    "57": 131072,
+    "58": 131072,
+    "59": 106496,
+    "60": 131072,
+    "61": 131072,
+    "62": 131072,
+    "63": 106496
+  },
+  "train_nll": 1.3992362022399902,
+  "held_nll_before": 1.4013442993164062,
+  "held_nll_after": 1.4087837934494019,
+  "reload_verified": true,
+  "checkpoint_sha256": "253e423d387c7069b9331c6b04e6bc705241cade1ad1014b9c37b42d058d4248",
+  "memory": {
+    "stage": "cpt_complete",
+    "pressure_level": 1,
+    "free_percent": 47,
+    "swap_mib": 1556.81,
+    "swap_delta_mib": 0.0,
+    "mlx_peak_mib": 1118.95,
+    "process_peak_rss_mib": 1301.05,
+    "scratch_free_mib": 225169
+  },
+  "seconds": 13.961594791995594,
+  "ssd": {
+    "identity": "bf2e73298e594dfc2e298bc8385d0f507a29b534cfa2f4d76c58a6a2688dfadf",
+    "boundary": 56,
+    "bytes": 983208,
+    "total_written": 55059648
+  }
+}

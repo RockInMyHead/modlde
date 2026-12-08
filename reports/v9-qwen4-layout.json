@@ -1,0 +1,18 @@
+{
+  "revision": "95e250a45e26d247056b33964ccea908bc3ac1cf",
+  "types": [
+    "Qwen4MoeForConditionalGeneration"
+  ],
+  "tensor_group_bytes": {
+    "all": 30855385722,
+    "ngram": 12800286722,
+    "mtp": 485256832
+  },
+  "tensor_group_counts": {
+    "all": 3260,
+    "ngram": 385,
+    "mtp": 76
+  },
+  "file_count": 7,
+  "residency_status": "header_only"
+}

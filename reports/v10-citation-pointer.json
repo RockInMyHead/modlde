@@ -1,0 +1,26 @@
+{
+  "real_pipeline_spans": [
+    {
+      "id": "29ca3b2dd49b",
+      "offsets": [
+        23719,
+        23927
+      ],
+      "sha256": "271406ce73cd91bde66197c8f3dbf2aea6e3a489414d7e1990e763a6581f52ea",
+      "literal": true,
+      "proves_entire_answer": null
+    },
+    {
+      "id": "1bca73870ac3",
+      "offsets": [
+        23476,
+        23657
+      ],
+      "sha256": "5392e3517b4c7a2dc9df5709b92fd9fafb7fa7cba98125c2d353a77aa6677164",
+      "literal": true,
+      "proves_entire_answer": null
+    }
+  ],
+  "status": "verified_exact_pointer_resolution_on_existing_real_outputs",
+  "new_model_selection_comparison": "not_reached_after_quality_gate"
+}

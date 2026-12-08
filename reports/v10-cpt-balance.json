@@ -1,0 +1,54 @@
+{
+  "pilot": [
+    {
+      "budget": 10000,
+      "tokens": 10000,
+      "documents": 32,
+      "max_document_tokens": 496,
+      "kinds": {
+        "Закон": 2942,
+        "Постановление": 2327,
+        "Письмо": 1094,
+        "Приказ": 2165,
+        "Решение": 606,
+        "Договор": 866
+      },
+      "sha256": "0442e200ae869740c15aadfd485c331be626ec2d845e5b1b497aa5203b02382e"
+    },
+    {
+      "budget": 50000,
+      "tokens": 50000,
+      "documents": 32,
+      "max_document_tokens": 2874,
+      "kinds": {
+        "Закон": 16205,
+        "Постановление": 4960,
+        "Письмо": 4146,
+        "Приказ": 14917,
+        "Решение": 2506,
+        "Договор": 7266
+      },
+      "sha256": "1795c2946ac397488a71557fbfcdffafc8bf2b543a352579f119a4e9733a2b13"
+    },
+    {
+      "budget": 100000,
+      "tokens": 100000,
+      "documents": 32,
+      "max_document_tokens": 6000,
+      "kinds": {
+        "Закон": 38797,
+        "Постановление": 4960,
+        "Письмо": 7466,
+        "Приказ": 28271,
+        "Решение": 2506,
+        "Договор": 18000
+      },
+      "sha256": "db0b6688a70ae47beda415f3ce7d023a9a708a4fe1134ad5bb371aa0a9ca7295"
+    }
+  ],
+  "exact_normalized_line_dedup": true,
+  "lexical_near_duplicates_removed": 100,
+  "semantic_paraphrase_dedup": "pending",
+  "editorial_lines_excluded": 14,
+  "source_sha256": "0d6f900e6f27de768dd74163f1dccc4b6cb59f54594e07453222dd911fd7c2b8"
+}

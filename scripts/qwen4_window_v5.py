@@ -58,7 +58,11 @@ def inspect(root):
     ppid = int(command("/bin/ps","-p",str(pid),"-o","ppid="))
     parent = command("/bin/ps","-ww","-p",str(ppid),"-o","command=")
     executable = command("/bin/ps","-p",str(pid),"-o","comm=")
-    if fingerprint["launcher"] not in parent.split() or executable != str(root/"venv/bin/python"):
+    launcher_matches = fingerprint["launcher"] in parent.split()
+    if not launcher_matches and "bin/start-chat" in parent.split():
+        proc_cwd = command("/usr/sbin/lsof", "-a", "-p", str(ppid), "-d", "cwd", "-Fn").splitlines()
+        launcher_matches = f"n{root / 'app'}" in proc_cwd
+    if not launcher_matches or executable != str(root/"venv/bin/python"):
         raise RuntimeError("The listener and its parent do not match the reviewed native launcher")
     ready = status()
     if not ready:
@@ -85,9 +89,9 @@ def alive(pid):
     return True
 
 
-def terminate(pid):
+def terminate(pid, sig=signal.SIGTERM):
     try:
-        os.kill(pid, signal.SIGTERM)
+        os.kill(pid, sig)
     except ProcessLookupError:
         pass
 
@@ -138,9 +142,15 @@ def window(args, observed):
             raise RuntimeError("Production identity changed immediately before stopping")
         check_interrupted()
         attempted = True
-        terminate(observed["parent_pid"])
+        # Stop the verified restart wrapper before signalling its model process.
+        terminate(observed["parent_pid"], signal.SIGKILL)
         if listener() == observed["listener_pid"]:
             terminate(observed["listener_pid"])
+            try:
+                wait_for(lambda: listener() != observed["listener_pid"], 5, check_interrupted)
+            except TimeoutError:
+                if listener() == observed["listener_pid"]:
+                    terminate(observed["listener_pid"], signal.SIGKILL)
         wait_for(lambda: listener() is None and original_stopped(observed), 20, check_interrupted)
         drained = True
         swap_before = swap_mib()
@@ -166,7 +176,7 @@ def window(args, observed):
 def restore(args, observed, log, drained):
     if files(args.root) != observed["files"]:
         raise RuntimeError("Production files changed. Verify the pinned launcher and checkpoint before recovery.")
-    if not drained:
+    if not drained and listener() is None:
         wait_for(lambda: original_stopped(observed), 20)
     if listener() is None:
         subprocess.Popen([observed["files"]["launcher"]], cwd=args.root, stdin=subprocess.DEVNULL,

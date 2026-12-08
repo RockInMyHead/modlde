@@ -1,0 +1,47 @@
+{
+  "paired": 0,
+  "off_state": "failed",
+  "on_state": "stopped_by_watchdog",
+  "medians": {
+    "off_ttft": null,
+    "on_ttft": null,
+    "off_tokens_per_second": null,
+    "on_tokens_per_second": null,
+    "off_peak_bytes": null,
+    "on_peak_bytes": null
+  },
+  "cases": [],
+  "on_watchdog": {
+    "rss_mib": 749.03125,
+    "pressure": 2,
+    "free_percent": 43,
+    "swap_delta_mib": 11.37
+  },
+  "off_completed": 10,
+  "off_exact_quotes": 0,
+  "off_median_ttft": 1.0935989994904958,
+  "off_median_decode_rate": 106.39046551597852,
+  "off_median_total": 5.905123270989861,
+  "off_tokens": [
+    512,
+    512,
+    512,
+    512,
+    512,
+    512,
+    512,
+    512,
+    512,
+    512
+  ],
+  "mtp_verified_by_runtime": true,
+  "acceptance_rate": null,
+  "human_review": false,
+  "blind_off_grade": {
+    "reviewer": "GPT-6.2 Astra",
+    "drafts": 10,
+    "clear_correct_outcomes": 7,
+    "full_answers": 0,
+    "literal_relevant_operative_citations": 0
+  }
+}

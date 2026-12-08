@@ -1,0 +1,19 @@
+{
+  "source_sha256": "3a052f028ce6137b65a3c30560195c07037a05701dedc32a12c41a9dc27df8b2",
+  "queue_sha256": "fba0aff96fdc3261bd18fdf4733df62c85d6b3ae0a1f747bb6b1bfed06712cb6",
+  "candidate_count": 52,
+  "qualified": 0,
+  "protected_families": 121,
+  "protected_document_hashes": 500,
+  "proposed_outcomes": {
+    "dismissed": 35,
+    "granted": 15,
+    "mixed_or_partial": 2
+  },
+  "pool": {
+    "dismissed": 116,
+    "granted": 15,
+    "mixed_or_partial": 2,
+    "remand": 1
+  }
+}

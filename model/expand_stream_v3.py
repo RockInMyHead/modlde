@@ -61,10 +61,10 @@ def forward_case(checkpoint, adapted, modes, indices, hidden, states, args, guar
     return hidden
 
 
-def case_gradient(checkpoint, adapted, modes, indices, row, hidden, norm, head, directory, args, guard):
+def case_gradient(checkpoint, adapted, modes, indices, row, hidden, norm, head, directory, args, guard, loss=objective):
     boundary = ActivationStore(directory / "boundaries")
     final = forward_case(checkpoint, adapted, modes, indices, hidden, boundary, args, guard)
-    value, directions = mx.vjp(lambda result: objective(head, norm, result, row), [final], [mx.array(1.0)])
+    value, directions = mx.vjp(lambda result: loss(head, norm, result, row), [final], [mx.array(1.0)])
     direction, = directions
     mx.eval(value, direction)
     del final

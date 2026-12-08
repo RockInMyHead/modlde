@@ -1,0 +1,23 @@
+{
+  "documents": 32,
+  "distinct_families": 32,
+  "total_tokens": 760550,
+  "min": 335,
+  "median": 4992.0,
+  "max": 390717,
+  "largest_fraction": 0.513729537834462,
+  "tokens_by_type": {
+    "Постановление": 5901,
+    "Приказ": 135987,
+    "Письмо": 76790,
+    "Закон": 76634,
+    "Решение": 2970,
+    "Договор": 462268
+  },
+  "duplicate_normalized_texts": 0,
+  "replacement_character_documents": 0,
+  "editorial_marker_documents": 4,
+  "dev_family_overlap": 0,
+  "test_family_overlap": 0,
+  "rights_and_near_duplicate_review": "pending"
+}

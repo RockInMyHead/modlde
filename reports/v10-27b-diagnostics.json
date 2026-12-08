@@ -1,0 +1,332 @@
+{
+  "completed": 12,
+  "rejected": 10,
+  "reported_reasons": {
+    "CITATION_NOT_FOUND": 4,
+    "LANGUAGE_OR_IDENTITY_FILTER": 3,
+    "CITATION_INVALID_RANGE_INDEX": 3
+  },
+  "cases": [
+    {
+      "case": "e33b2ea557a8",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": true,
+      "first_failed_check": "LANGUAGE_OR_IDENTITY_FILTER",
+      "last_failed_check": "CITATION_NOT_FOUND",
+      "native_reasons": [
+        null,
+        "unverified quotation in answer"
+      ],
+      "attempt_details": [
+        {
+          "non_russian_letters": [
+            {
+              "char": "N",
+              "codepoint": "U+004E",
+              "name": "LATIN CAPITAL LETTER N"
+            }
+          ],
+          "number_marker": true
+        },
+        {}
+      ],
+      "response": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+      "clear_legal_error_by_attempt": {}
+    },
+    {
+      "case": "64221519f714",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": true,
+      "first_failed_check": "CITATION_NOT_FOUND",
+      "last_failed_check": "CITATION_NOT_FOUND",
+      "native_reasons": [
+        "unverified quotation in answer",
+        "unverified quotation in answer"
+      ],
+      "attempt_details": [
+        {},
+        {}
+      ],
+      "response": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+      "clear_legal_error_by_attempt": {
+        "2": "employer discretion attributed to worker",
+        "1": "employer discretion attributed to worker"
+      }
+    },
+    {
+      "case": "b9196c75a7b7",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": true,
+      "first_failed_check": "LANGUAGE_OR_IDENTITY_FILTER",
+      "last_failed_check": "LANGUAGE_OR_IDENTITY_FILTER",
+      "native_reasons": [
+        null,
+        null
+      ],
+      "attempt_details": [
+        {
+          "non_russian_letters": [
+            {
+              "char": "N",
+              "codepoint": "U+004E",
+              "name": "LATIN CAPITAL LETTER N"
+            }
+          ],
+          "number_marker": true
+        },
+        {
+          "non_russian_letters": [
+            {
+              "char": "N",
+              "codepoint": "U+004E",
+              "name": "LATIN CAPITAL LETTER N"
+            }
+          ],
+          "number_marker": true
+        }
+      ],
+      "response": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+      "clear_legal_error_by_attempt": {}
+    },
+    {
+      "case": "29ca3b2dd49b",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": false,
+      "first_failed_check": "CITATION_INVALID_RANGE_INDEX",
+      "last_failed_check": null,
+      "native_reasons": [
+        "quote index",
+        null
+      ],
+      "attempt_details": [
+        {},
+        {}
+      ],
+      "response": "В источнике указано следующее.\n\nРуководствуясь статьями 175 - 180, 259 Кодекса административного судопроизводства ФИО Федерации, Верховный Суд ФИО Федерации решил: административное исковое заявление ФИО ФИО и ФИО ФИО удовлетворить частично.",
+      "clear_legal_error_by_attempt": {
+        "1": "wrong start date for second claimant",
+        "2": "wrong start date for second claimant"
+      }
+    },
+    {
+      "case": "afce35aed429",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": true,
+      "first_failed_check": "CITATION_INVALID_RANGE_INDEX",
+      "last_failed_check": "LANGUAGE_OR_IDENTITY_FILTER",
+      "native_reasons": [
+        "quote index",
+        null
+      ],
+      "attempt_details": [
+        {},
+        {
+          "non_russian_letters": [
+            {
+              "char": "C",
+              "codepoint": "U+0043",
+              "name": "LATIN CAPITAL LETTER C"
+            },
+            {
+              "char": "N",
+              "codepoint": "U+004E",
+              "name": "LATIN CAPITAL LETTER N"
+            }
+          ],
+          "number_marker": true
+        }
+      ],
+      "response": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+      "clear_legal_error_by_attempt": {}
+    },
+    {
+      "case": "1bca73870ac3",
+      "attempts": 1,
+      "terminal_observed": true,
+      "failed": false,
+      "first_failed_check": null,
+      "last_failed_check": null,
+      "native_reasons": [
+        null
+      ],
+      "attempt_details": [
+        {}
+      ],
+      "response": "Требование Генерального прокурора о признании недействительной государственной регистрации и ликвидации Профессионального союза адвокатов России было удовлетворено. Верховный Суд России признал государственную регистрацию организации недействительной и постановил её ликвидировать.\n\nПризнать государственную регистрацию общественной организации Профессиональный союз адвокатов России (основной государственный регистрационный номер 1027739221916) недействительной.",
+      "clear_legal_error_by_attempt": {
+        "1": "strict greater-than instead of inclusive half"
+      }
+    },
+    {
+      "case": "a53945af025d",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": true,
+      "first_failed_check": "CITATION_INVALID_RANGE_INDEX",
+      "last_failed_check": "CITATION_INVALID_RANGE_INDEX",
+      "native_reasons": [
+        "quote index",
+        "quote index"
+      ],
+      "attempt_details": [
+        {},
+        {}
+      ],
+      "response": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+      "clear_legal_error_by_attempt": {}
+    },
+    {
+      "case": "3dd6e288c42b",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": true,
+      "first_failed_check": "INVALID_RESPONSE_FORMAT",
+      "last_failed_check": "CITATION_INVALID_RANGE_INDEX",
+      "native_reasons": [
+        "json",
+        "quote index"
+      ],
+      "attempt_details": [
+        {},
+        {}
+      ],
+      "response": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+      "clear_legal_error_by_attempt": {}
+    },
+    {
+      "case": "15dbff7a35e3",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": true,
+      "first_failed_check": "CITATION_INVALID_RANGE_INDEX",
+      "last_failed_check": "LANGUAGE_OR_IDENTITY_FILTER",
+      "native_reasons": [
+        "quote index",
+        null
+      ],
+      "attempt_details": [
+        {},
+        {
+          "non_russian_letters": [
+            {
+              "char": "N",
+              "codepoint": "U+004E",
+              "name": "LATIN CAPITAL LETTER N"
+            }
+          ],
+          "number_marker": true
+        }
+      ],
+      "response": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+      "clear_legal_error_by_attempt": {}
+    },
+    {
+      "case": "04e92f846f1f",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": true,
+      "first_failed_check": "CITATION_INVALID_RANGE_INDEX",
+      "last_failed_check": "CITATION_INVALID_RANGE_INDEX",
+      "native_reasons": [
+        "quote index",
+        "quote index"
+      ],
+      "attempt_details": [
+        {},
+        {}
+      ],
+      "response": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+      "clear_legal_error_by_attempt": {}
+    },
+    {
+      "case": "9e03a79835c6",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": true,
+      "first_failed_check": "LANGUAGE_OR_IDENTITY_FILTER",
+      "last_failed_check": "CITATION_NOT_FOUND",
+      "native_reasons": [
+        null,
+        "unverified quotation in answer"
+      ],
+      "attempt_details": [
+        {
+          "non_russian_letters": [
+            {
+              "char": "N",
+              "codepoint": "U+004E",
+              "name": "LATIN CAPITAL LETTER N"
+            }
+          ],
+          "number_marker": true
+        },
+        {}
+      ],
+      "response": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+      "clear_legal_error_by_attempt": {}
+    },
+    {
+      "case": "d936236cd3b4",
+      "attempts": 2,
+      "terminal_observed": true,
+      "failed": true,
+      "first_failed_check": "CITATION_NOT_FOUND",
+      "last_failed_check": "CITATION_NOT_FOUND",
+      "native_reasons": [
+        "unverified quotation in answer",
+        "unverified quotation in answer"
+      ],
+      "attempt_details": [
+        {},
+        {}
+      ],
+      "response": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+      "clear_legal_error_by_attempt": {}
+    }
+  ],
+  "blind_legal_grades": {
+    "reviewer": "GPT-6.2 Astra, blind",
+    "drafts": 23,
+    "cases": 12,
+    "overall_procedural_outcome_correct": 23,
+    "unambiguous_material_errors": [
+      {
+        "case": "29ca3b2dd49b",
+        "attempt": 1,
+        "opaque_id": "63d1235c86cfa0",
+        "finding": "wrong start date for second claimant"
+      },
+      {
+        "case": "29ca3b2dd49b",
+        "attempt": 2,
+        "opaque_id": "866fcb340690b3",
+        "finding": "wrong start date for second claimant"
+      },
+      {
+        "case": "64221519f714",
+        "attempt": 2,
+        "opaque_id": "8e3ffc6c7879c6",
+        "finding": "employer discretion attributed to worker"
+      },
+      {
+        "case": "64221519f714",
+        "attempt": 1,
+        "opaque_id": "ff26beec542549",
+        "finding": "employer discretion attributed to worker"
+      },
+      {
+        "case": "1bca73870ac3",
+        "attempt": 1,
+        "opaque_id": "df693c91198cf6",
+        "finding": "strict greater-than instead of inclusive half"
+      }
+    ],
+    "resource_audit": "not reviewed by a human lawyer",
+    "qualification": "A grounded outcome does not imply legally reliable reasoning."
+  }
+}

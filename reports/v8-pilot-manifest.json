@@ -1,0 +1,90 @@
+{
+  "source_sha256": "8b11bc382ca882020af8596191b4df46e1fead69e5427fa8f6e7230b523a8281",
+  "holdout_sha256": "8f7842f017484158cce129b96492f37036b50ed964405ab27349b9fae6a39b3a",
+  "cap_tokens": 512,
+  "still_reserved": 88,
+  "criteria": [
+    "outcome",
+    "rationale",
+    "application",
+    "party_attribution",
+    "coverage",
+    "literal_quotes",
+    "critical_errors",
+    "completion"
+  ],
+  "cases": [
+    {
+      "prefix": "e33b2ea557a8",
+      "docket": "ГКПИ 2000-1119",
+      "outcome_proposal": "dismissed",
+      "characters": 5892
+    },
+    {
+      "prefix": "64221519f714",
+      "docket": "ГКПИ09-82",
+      "outcome_proposal": "mixed_or_partial",
+      "characters": 12866
+    },
+    {
+      "prefix": "b9196c75a7b7",
+      "docket": "ГКПИ09-930",
+      "outcome_proposal": "dismissed",
+      "characters": 9510
+    },
+    {
+      "prefix": "29ca3b2dd49b",
+      "docket": "АКПИ22-138",
+      "outcome_proposal": "mixed_or_partial",
+      "characters": 25181
+    },
+    {
+      "prefix": "afce35aed429",
+      "docket": "АКПИ14-890",
+      "outcome_proposal": "dismissed",
+      "characters": 11500
+    },
+    {
+      "prefix": "1bca73870ac3",
+      "docket": "АКПИ22-400",
+      "outcome_proposal": "granted",
+      "characters": 24051
+    },
+    {
+      "prefix": "a53945af025d",
+      "docket": "ГКПИ11-594",
+      "outcome_proposal": "granted",
+      "characters": 11990
+    },
+    {
+      "prefix": "3dd6e288c42b",
+      "docket": "ГКПИ08-2151",
+      "outcome_proposal": "mixed_or_partial",
+      "characters": 13385
+    },
+    {
+      "prefix": "15dbff7a35e3",
+      "docket": "ГКПИ 03-653",
+      "outcome_proposal": "granted",
+      "characters": 8794
+    },
+    {
+      "prefix": "04e92f846f1f",
+      "docket": "АКПИ21-584",
+      "outcome_proposal": "dismissed",
+      "characters": 16433
+    },
+    {
+      "prefix": "9e03a79835c6",
+      "docket": "ГКПИ11-1774",
+      "outcome_proposal": "mixed_or_partial",
+      "characters": 13921
+    },
+    {
+      "prefix": "d936236cd3b4",
+      "docket": "ГКПИ 98-283",
+      "outcome_proposal": "granted",
+      "characters": 7171
+    }
+  ]
+}

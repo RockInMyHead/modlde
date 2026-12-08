@@ -1,5 +1,6 @@
 """Read-only preflight and isolated MLX-LM probe for the pinned text-only Qwen4."""
 import argparse
+import fcntl
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -43,6 +44,8 @@ def verify_assets(bundle, model_dir, tokenizer_manifest):
         if path.stat().st_size != size:
             raise ValueError(f"{filename} is incomplete")
         with path.open("rb") as stream:
+            if hasattr(fcntl, "F_NOCACHE"):
+                fcntl.fcntl(stream.fileno(), fcntl.F_NOCACHE, 1)
             digest = sha256()
             while chunk := stream.read(4 * 1024**2):
                 digest.update(chunk)
@@ -155,7 +158,7 @@ def probe(args, report):
             slices = answer_slices(tokenizer, generated_ids, eos_probability, finish, row["quote"], limits)
             payload.update(answer=text, exact_requested_quote=row["quote"] in text, finish=finish,
                            generation_tokens=len(generated_ids))
-            report.setdefault("responses", []).append({"case": row["prefix"], "arm": "qwen4", "answer": text,
+            report.setdefault("responses", []).append({"case": row["prefix"], "arm": getattr(args, "arm", "qwen4"), "answer": text,
                 "token_ids": generated_ids, "eos_probability": eos_probability, "finish": finish, "slices": slices})
         report.setdefault("cases", []).append(payload)
         write_report(args.output, report)

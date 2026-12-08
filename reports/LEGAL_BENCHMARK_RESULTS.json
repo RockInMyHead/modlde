@@ -1,0 +1,259 @@
+{
+  "holdout_sha256": "8f7842f017484158cce129b96492f37036b50ed964405ab27349b9fae6a39b3a",
+  "holdout_size": 12,
+  "paired_winner": null,
+  "native": {
+    "factory27": {
+      "state": "not_run"
+    },
+    "active27": {
+      "state": "not_run"
+    },
+    "v6_additive": {
+      "state": "not_run"
+    },
+    "qwen4": {
+      "state": "memory_guard_before_load_completed",
+      "attempts": [
+        {
+          "returned_cases": 0,
+          "load_seconds": null,
+          "complete": false,
+          "weights_verified": true,
+          "events": [
+            {
+              "probe_resource_limit": {
+                "rss_mib": 5444.875,
+                "pressure": 1,
+                "free_percent": 25,
+                "swap_delta_mib": -556.87
+              }
+            },
+            {
+              "restored": {
+                "ready": true,
+                "model": "Виндекс-Юрист",
+                "parameters_billion": 27,
+                "ranks": 1,
+                "context_tokens": 76288,
+                "verified_dating": true,
+                "memory_turns": 32
+              },
+              "listener_pid": 15639
+            }
+          ]
+        },
+        {
+          "returned_cases": 0,
+          "load_seconds": null,
+          "complete": false,
+          "weights_verified": true,
+          "events": [
+            {
+              "probe_resource_limit": {
+                "rss_mib": 8743.25,
+                "pressure": 1,
+                "free_percent": 25,
+                "swap_delta_mib": 0.0
+              }
+            },
+            {
+              "restored": {
+                "ready": true,
+                "model": "Виндекс-Юрист",
+                "parameters_billion": 27,
+                "ranks": 1,
+                "context_tokens": 76288,
+                "verified_dating": true,
+                "memory_turns": 32
+              },
+              "listener_pid": 16129
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "integrated_production_http": {
+    "state": "complete",
+    "cases": [
+      {
+        "id": "e33b2ea557a8",
+        "wall_seconds": 30.041820875,
+        "state": "rejected",
+        "generated_tokens": 287,
+        "server_ttft_seconds": 22.18,
+        "generation_tps": 36.7,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": false,
+        "quote_only_after_failed_explanation": true,
+        "answer": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+        "quote": null
+      },
+      {
+        "id": "64221519f714",
+        "wall_seconds": 33.060749584,
+        "state": "rejected",
+        "generated_tokens": 341,
+        "server_ttft_seconds": 23.403,
+        "generation_tps": 35.4,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": false,
+        "quote_only_after_failed_explanation": true,
+        "answer": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+        "quote": null
+      },
+      {
+        "id": "b9196c75a7b7",
+        "wall_seconds": 22.978598082999994,
+        "state": "rejected",
+        "generated_tokens": 217,
+        "server_ttft_seconds": 17.092,
+        "generation_tps": 37.0,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": false,
+        "quote_only_after_failed_explanation": true,
+        "answer": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+        "quote": null
+      },
+      {
+        "id": "29ca3b2dd49b",
+        "wall_seconds": 43.392472541000004,
+        "state": "visible",
+        "generated_tokens": 250,
+        "server_ttft_seconds": 34.404,
+        "generation_tps": 27.9,
+        "finish": "stop",
+        "canonical_quote_in_answer": true,
+        "structured_quote_is_literal": true,
+        "quote_only_after_failed_explanation": true,
+        "answer": "В источнике указано следующее.\n\nРуководствуясь статьями 175 - 180, 259 Кодекса административного судопроизводства ФИО Федерации, Верховный Суд ФИО Федерации решил: административное исковое заявление ФИО ФИО и ФИО ФИО удовлетворить частично.",
+        "quote": "Руководствуясь статьями 175 - 180, 259 Кодекса административного судопроизводства ФИО Федерации, Верховный Суд ФИО Федерации решил: административное исковое заявление ФИО ФИО и ФИО ФИО удовлетворить частично."
+      },
+      {
+        "id": "afce35aed429",
+        "wall_seconds": 28.319326332999992,
+        "state": "rejected",
+        "generated_tokens": 288,
+        "server_ttft_seconds": 19.707,
+        "generation_tps": 33.5,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": false,
+        "quote_only_after_failed_explanation": true,
+        "answer": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+        "quote": null
+      },
+      {
+        "id": "1bca73870ac3",
+        "wall_seconds": 21.512857792000005,
+        "state": "visible",
+        "generated_tokens": 378,
+        "server_ttft_seconds": 9.626,
+        "generation_tps": 31.9,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": true,
+        "quote_only_after_failed_explanation": false,
+        "answer": "Требование Генерального прокурора о признании недействительной государственной регистрации и ликвидации Профессионального союза адвокатов России было удовлетворено. Верховный Суд России признал государственную регистрацию организации недействительной и постановил её ликвидировать.\n\nПризнать государственную регистрацию общественной организации Профессиональный союз адвокатов России (основной государственный регистрационный номер 1027739221916) недействительной.",
+        "quote": "Признать государственную регистрацию общественной организации Профессиональный союз адвокатов России (основной государственный регистрационный номер 1027739221916) недействительной."
+      },
+      {
+        "id": "a53945af025d",
+        "wall_seconds": 27.411049458000008,
+        "state": "rejected",
+        "generated_tokens": 212,
+        "server_ttft_seconds": 21.68,
+        "generation_tps": 37.1,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": false,
+        "quote_only_after_failed_explanation": true,
+        "answer": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+        "quote": null
+      },
+      {
+        "id": "3dd6e288c42b",
+        "wall_seconds": 32.16303725,
+        "state": "rejected",
+        "generated_tokens": 282,
+        "server_ttft_seconds": 23.482,
+        "generation_tps": 32.6,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": false,
+        "quote_only_after_failed_explanation": true,
+        "answer": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+        "quote": null
+      },
+      {
+        "id": "15dbff7a35e3",
+        "wall_seconds": 23.24870633400002,
+        "state": "rejected",
+        "generated_tokens": 212,
+        "server_ttft_seconds": 16.777,
+        "generation_tps": 32.8,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": false,
+        "quote_only_after_failed_explanation": true,
+        "answer": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+        "quote": null
+      },
+      {
+        "id": "04e92f846f1f",
+        "wall_seconds": 33.06238195899999,
+        "state": "rejected",
+        "generated_tokens": 274,
+        "server_ttft_seconds": 25.222,
+        "generation_tps": 35.0,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": false,
+        "quote_only_after_failed_explanation": true,
+        "answer": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+        "quote": null
+      },
+      {
+        "id": "9e03a79835c6",
+        "wall_seconds": 35.308633999999984,
+        "state": "rejected",
+        "generated_tokens": 290,
+        "server_ttft_seconds": 25.998,
+        "generation_tps": 31.2,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": false,
+        "quote_only_after_failed_explanation": true,
+        "answer": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+        "quote": null
+      },
+      {
+        "id": "d936236cd3b4",
+        "wall_seconds": 24.65076425000001,
+        "state": "rejected",
+        "generated_tokens": 263,
+        "server_ttft_seconds": 17.297,
+        "generation_tps": 35.8,
+        "finish": "stop",
+        "canonical_quote_in_answer": false,
+        "structured_quote_is_literal": false,
+        "quote_only_after_failed_explanation": true,
+        "answer": "Не удалось дать проверенный ответ по-русски. Уточни вопрос или приложи подходящий документ.",
+        "quote": null
+      }
+    ],
+    "rejected": 10,
+    "http_errors": 0,
+    "visible": 2,
+    "structured_literal_quotes": 2,
+    "full_canonical_quotes": 1,
+    "median_wall_seconds": 29.180573603999996,
+    "median_server_ttft_seconds": 21.93,
+    "median_generation_tps": 34.25,
+    "raw_model_quality": null
+  }
+}

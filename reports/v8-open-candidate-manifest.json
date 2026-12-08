@@ -1,0 +1,27 @@
+{
+  "target": 100,
+  "candidates": 4,
+  "qualified": 0,
+  "protected_groups": 565,
+  "excluded_sets": {
+    "data-v6/court/court-100.json": "4ec31cd91bc86925c8d7a0e1a5438d0666eadb6657a87fa5f66bcf3e122464a5",
+    "data-v6/court-full/court-100.json": "7ed20d673ee78e9c341312803e67cb1f93f304d8f423b6a8adb44b713be87586",
+    "data-v6/court-reserve/court-105.json": "3809b8aa0f135e5416da28bc35e7dc0779539af8d1c2c848ea3d90be42485eae",
+    "data-v6/court-qualified.json": "f0b2cbe91145463e50f972d9c4f650e45765e5744f4c95db82e6e0fdb50d5585",
+    "external-eval/court-open-review.jsonl": "a50f0270ef5dcb67c59bcff4c7441f8f606f8d53c70a7fcd00c569bb8ea2f1fe",
+    "external-eval/court-reviewed-v3.jsonl": "295b28cb330852738823a1a797fd85f39f4a8038a5fdb710edc6ae1d847c722e",
+    "external-eval/court-reviewed.jsonl": "816ceab05a901ff0d4be1e3606f5dfc2cb79d984419a18cc77ac39ccc171f86f"
+  },
+  "source_sha256": "3a052f028ce6137b65a3c30560195c07037a05701dedc32a12c41a9dc27df8b2",
+  "candidate_sha256": "48f0d3263e086feddd3284ae3645eab12f7297806c1520df6b71fd589b8f4254",
+  "categories": {
+    "sud_resh_zhil_pravo": 2,
+    "sud_resh_trud_pravo": 1,
+    "sud_resh_fin_pravo": 1
+  },
+  "annotated_drafts": 4,
+  "outcome_balance": {
+    "dismissed": 4
+  },
+  "annotated_sha256": "59b96243dc674ca5a7e6baeb686cb39bb72904de77c1133edf147cd4730ccafb"
+}
