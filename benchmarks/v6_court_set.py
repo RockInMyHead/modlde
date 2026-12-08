@@ -128,16 +128,17 @@ def run(args):
         group.sort(key=lambda row:sha256(("v6:"+row["case_group"]).encode()).digest(),reverse=True)
     chosen = [*initial]
     outcomes, categories = Counter(), Counter()
-    while len(chosen)<100 and any(indexed.values()):
+    target=100+args.reserve
+    while len(chosen)<target and any(indexed.values()):
         key = min((key for key,rows in indexed.items() if rows),key=lambda key:(outcomes[key[0]],categories[key[1]],key))
         chosen.append(indexed[key].pop())
         outcomes[key[0]] += 1
         categories[key[1]] += 1
-    if len(chosen)<100 or len({row["case_group"] for row in chosen})!=len(chosen):
+    if len(chosen)<target or len({row["case_group"] for row in chosen})!=len(chosen):
         raise ValueError("Insufficient disjoint downloaded court candidates")
     args.output.mkdir(parents=True,exist_ok=True)
     audits={}
-    for size in (30,100):
+    for size in ((30,100,target) if args.reserve else (30,100)):
         cutoff = chosen[:size]
         destination = args.output/f"court-{size}.json"
         destination.write_text(json.dumps({"rubric":RUBRIC,"source_manifest":original,"cases":cutoff},ensure_ascii=False,indent=2)+"\n")
@@ -154,4 +155,5 @@ if __name__ == "__main__":
     for name in ("archive","prepared","output","report"):
         cli.add_argument(name,type=Path)
     cli.add_argument("--prior",nargs="*",type=Path,default=[])
+    cli.add_argument("--reserve",type=int,choices=range(16),default=0)
     run(cli.parse_args())

@@ -31,12 +31,19 @@ def run(args):
             raise ValueError(f"Missing independently qualified criteria for {case['prefix']}")
         if sha256(case["document"].encode()).hexdigest()!=case["source_sha256"]:
             raise ValueError("The complete legal source no longer matches the reviewed archive")
+        reviewer=verify.get("reviewer","independent model")
         held.append(case|{"criteria":verify["criteria"],"critical":verify["critical"],
-                          "review_state":"independent model review of the complete court source"})
+                          "review_state":f"{reviewer} against the complete court source"})
     if len({case["case_group"] for case in held})!=len(held):
         raise ValueError("A qualified docket appears more than once")
+    if args.target is not None:
+        if len(held)<args.target:
+            raise ValueError(f"{len(held)} cases qualified, need {args.target}")
+        held=held[:args.target]
     args.output.write_text(json.dumps(candidate|{"cases":held},ensure_ascii=False,indent=2)+"\n")
-    result={"held_cases":len(held),"new_independently_reviewed":sum("review_state" in case for case in held),
+    result={"held_cases":len(held),"new_independently_reviewed":sum(
+                case.get("review_state","").startswith("independent model") for case in held),
+            "new_primary_model_reviewed":sum(case.get("review_state","").startswith("primary model") for case in held),
             "rejected_or_quote_not_qualified":[key for key,v in reviews.items() if not (v["usable"] and v["quote_ok"])],
             "source_sha256":sha256(raw).hexdigest(),"review_artifacts":manifests,
             "frozen_holdout_sha256":sha256(args.output.read_bytes()).hexdigest(),
@@ -50,4 +57,5 @@ if __name__=="__main__":
     for key in ("candidates","output","report"):
         cli.add_argument(key,type=Path)
     cli.add_argument("reviews",nargs="+",type=Path)
+    cli.add_argument("--target",type=int,choices=(30,100))
     run(cli.parse_args())

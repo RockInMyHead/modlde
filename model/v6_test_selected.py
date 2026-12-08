@@ -54,7 +54,7 @@ def run(args):
                 record["quote_seen"]=original.get("quote") in train_quotes
             pairs=contrasts(tokenizer,load_rows(args.data,manifest,"test","s3"))
         swap=[] if not args.source_swap else contrasts(tokenizer,[json.loads(line) for line in args.source_swap.read_text().splitlines()])
-        store=ShardedPrefix(args.output/"prefix",[*test,*pairs,*swap],checkpoint.fingerprint)
+        store=ShardedPrefix(args.prefix or args.output/"prefix",[*test,*pairs,*swap],checkpoint.fingerprint)
         store.build(checkpoint,StageReader(checkpoint,args.cache,0),guard)
         norm,head=checkpoint.norm_and_head()
         result={"base_fingerprint":checkpoint.fingerprint,"selection_sha256":hashed(selector),
@@ -94,5 +94,6 @@ if __name__=="__main__":
     cli.add_argument("--arms",nargs="+",choices=MATCHED_ARMS,default=MATCHED_ARMS)
     cli.add_argument("--source-swap",type=Path)
     cli.add_argument("--swap-manifest",type=Path)
+    cli.add_argument("--prefix",type=Path)
     cli.add_argument("--swap-only",action="store_true")
     run(cli.parse_args())

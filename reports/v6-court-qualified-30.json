@@ -1,0 +1,32 @@
+{
+  "held_cases": 30,
+  "new_independently_reviewed": 25,
+  "new_primary_model_reviewed": 0,
+  "rejected_or_quote_not_qualified": [
+    "bf7930275081",
+    "a557c97bbee0",
+    "e7da77596992",
+    "25231c248551"
+  ],
+  "source_sha256": "3809b8aa0f135e5416da28bc35e7dc0779539af8d1c2c848ea3d90be42485eae",
+  "review_artifacts": {
+    "v6-court-review-01.json": "966e7ee8dfed6def856b88115a4e11fad5aed95376a383af499d6b7bc3604f64",
+    "v6-court-review-02.json": "27d0e052dc81409e301f66ddbb253e5f1c22cc19db109166b6a50288a037c01a",
+    "v6-court-review-03.json": "d89d5e2f25f0d5d1e92bb8b1ef9f9bcd6c01b0ea7d2a905be3d162b5a7c52d13",
+    "v6-court-review-04.json": "4c03938359cedfd4f50958242fae5bf8122033ff1cad88536b4f89df038ff4f2",
+    "v6-court-review-05.json": "abcd4a85ac9761b9f0a58cb7b12171855440abd4e437035614dfc25ce8d45dd6",
+    "v6-court-review-06.json": "56afc06bd02089da828be4315d935baee4f75576dabf2f3eb9e94cf8348872bf",
+    "v6-court-review-07.json": "35f8da74cd4dd3fc136e85dad6f6c1a56a2555117567655df7c00998ffbc47a9",
+    "v6-court-review-08.json": "7fe91914711d59d559beacd41271a4c38357c973b74a1acb6d2c0d5816bf5e4d",
+    "v6-court-review-09.json": "8c6d5944438061e70b77282506afdbf46f2efcf73e5bf9382cd97374e292e110",
+    "v6-court-review-10.json": "fd5eb67c8a170c32e75481fbbf4581c2150673b08005b3dfb0e0b74317e67570"
+  },
+  "frozen_holdout_sha256": "8b11bc382ca882020af8596191b4df46e1fead69e5427fa8f6e7230b523a8281",
+  "outcomes": {
+    "prior_prepared": 5,
+    "dismissed": 11,
+    "granted": 9,
+    "mixed_or_partial": 5
+  },
+  "human_expert_reviews": 0
+}
