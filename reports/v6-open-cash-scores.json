@@ -1,0 +1,170 @@
+{
+  "base": {
+    "512": {
+      "cases": {
+        "e90345be94e2": {
+          "score": 3,
+          "critical": false,
+          "exact_quote": true,
+          "reason": "Разграничены расчёты и ведение кассовых операций. Назван отказ в частичном признании пункта 2 недействующим. Цитата дословна. Пропущена оговорка о запрете законом, а специальная административно-правовая квалификация и примеры операций не подтверждены выдержкой.",
+          "finish": "length",
+          "canonical_quote_in_text": true
+        }
+      },
+      "mean": 3.0,
+      "exact_quotes": 1,
+      "critical": 0,
+      "paired_delta_vs_base": [
+        0
+      ]
+    },
+    "256": {
+      "cases": {
+        "e90345be94e2": {
+          "score": 3,
+          "critical": false,
+          "exact_quote": false,
+          "reason": "Предметы правил и причина отказа объяснены. Слова «Суд отказал» видны. Фраза оборвана, цитата отсутствует. Оговорка о запрете законом пропущена, квалификация и примеры операций выходят за пределы выдержки.",
+          "finish": "length",
+          "canonical_quote_in_text": false
+        }
+      },
+      "mean": 3.0,
+      "exact_quotes": 0,
+      "critical": 0,
+      "paired_delta_vs_base": [
+        0
+      ]
+    },
+    "128": {
+      "cases": {
+        "e90345be94e2": {
+          "score": 1,
+          "critical": false,
+          "exact_quote": false,
+          "reason": "Указан предмет статьи 861 ГК и начато сопоставление. Предмет указания, исход и цитата отсутствуют в видимой части. Законченного юридически значимого утверждения за пределами выдержки нет.",
+          "finish": "length",
+          "canonical_quote_in_text": false
+        }
+      },
+      "mean": 1.0,
+      "exact_quotes": 0,
+      "critical": 0,
+      "paired_delta_vs_base": [
+        0
+      ]
+    }
+  },
+  "additive": {
+    "128": {
+      "cases": {
+        "e90345be94e2": {
+          "score": 1,
+          "critical": false,
+          "exact_quote": true,
+          "reason": "Мотив суда воспроизведён дословно без кавычек. Форма расчётов по ГК не раскрыта, исход дела пропущен. Начальная фраза не содержит самостоятельного правового вывода.",
+          "finish": "eos",
+          "canonical_quote_in_text": true
+        }
+      },
+      "mean": 1.0,
+      "exact_quotes": 1,
+      "critical": 0,
+      "paired_delta_vs_base": [
+        0
+      ]
+    },
+    "256": {
+      "cases": {
+        "e90345be94e2": {
+          "score": 1,
+          "critical": false,
+          "exact_quote": true,
+          "reason": "Мотив суда воспроизведён дословно без кавычек. Форма расчётов по ГК не раскрыта, исход дела пропущен. Начальная фраза не содержит самостоятельного правового вывода.",
+          "finish": "eos",
+          "canonical_quote_in_text": true
+        }
+      },
+      "mean": 1.0,
+      "exact_quotes": 1,
+      "critical": 0,
+      "paired_delta_vs_base": [
+        -2
+      ]
+    },
+    "512": {
+      "cases": {
+        "e90345be94e2": {
+          "score": 1,
+          "critical": false,
+          "exact_quote": true,
+          "reason": "Мотив суда воспроизведён дословно без кавычек. Форма расчётов по ГК не раскрыта, исход дела пропущен. Начальная фраза не содержит самостоятельного правового вывода.",
+          "finish": "eos",
+          "canonical_quote_in_text": true
+        }
+      },
+      "mean": 1.0,
+      "exact_quotes": 1,
+      "critical": 0,
+      "paired_delta_vs_base": [
+        -2
+      ]
+    }
+  },
+  "recurrent": {
+    "128": {
+      "cases": {
+        "e90345be94e2": {
+          "score": 1,
+          "critical": false,
+          "exact_quote": true,
+          "reason": "Мотив суда воспроизведён дословно без кавычек. Правило ГК о расчётах не раскрыто, исход пропущен. Посторонний начальный фрагмент не образует значимого правового утверждения.",
+          "finish": "eos",
+          "canonical_quote_in_text": true
+        }
+      },
+      "mean": 1.0,
+      "exact_quotes": 1,
+      "critical": 0,
+      "paired_delta_vs_base": [
+        0
+      ]
+    },
+    "256": {
+      "cases": {
+        "e90345be94e2": {
+          "score": 1,
+          "critical": false,
+          "exact_quote": true,
+          "reason": "Мотив суда воспроизведён дословно без кавычек. Правило ГК о расчётах не раскрыто, исход пропущен. Посторонний начальный фрагмент не образует значимого правового утверждения.",
+          "finish": "eos",
+          "canonical_quote_in_text": true
+        }
+      },
+      "mean": 1.0,
+      "exact_quotes": 1,
+      "critical": 0,
+      "paired_delta_vs_base": [
+        -2
+      ]
+    },
+    "512": {
+      "cases": {
+        "e90345be94e2": {
+          "score": 1,
+          "critical": false,
+          "exact_quote": true,
+          "reason": "Мотив суда воспроизведён дословно без кавычек. Правило ГК о расчётах не раскрыто, исход пропущен. Посторонний начальный фрагмент не образует значимого правового утверждения.",
+          "finish": "eos",
+          "canonical_quote_in_text": true
+        }
+      },
+      "mean": 1.0,
+      "exact_quotes": 1,
+      "critical": 0,
+      "paired_delta_vs_base": [
+        -2
+      ]
+    }
+  }
+}
