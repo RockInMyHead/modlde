@@ -24,6 +24,8 @@ def run(args):
         raise ValueError("D1 test is from another qualified recipe")
     if args.swap_only and not args.source_swap:
         raise ValueError("A source-swap-only run needs a frozen swap dataset")
+    if args.feedback_ablation and (not args.swap_only or "recurrent" not in args.arms):
+        raise ValueError("The fixed-feedback ablation requires a pinned swap dataset and the recurrent arm")
     if not args.swap_only and selected.get("completed_steps")!={arm:375 for arm in MATCHED_ARMS}:
         raise ValueError("Freeze the dev selections after all three matched D1 epochs before opening D1 test")
     if args.source_swap:
@@ -82,6 +84,12 @@ def run(args):
                                  "paired":eval_contrasts(motion,head,norm,pairs,store,len(test)) if pairs else None,
                                  "source_swap":eval_contrasts(motion,head,norm,swap,store,len(test)+len(pairs)) if swap else None,
                                  "memory":guard.check("v6_frozen_test",health=True)}
+            if arm=="recurrent" and args.feedback_ablation:
+                # Keep the trained parameters and iteration count, but read h0 at the second step.
+                module.fixed_input=True
+                result["feedback_ablation"]={"unchanged_weights_sha256":info["selected_sha256"],
+                                              "fixed_input_source_swap":eval_contrasts(motion,head,norm,swap,store,0),
+                                              "memory":guard.check("v6_fixed_feedback",health=True)}
             atomic_json(args.output/"result.json",result)
             del module,motion
             mx.clear_cache()
@@ -96,4 +104,5 @@ if __name__=="__main__":
     cli.add_argument("--swap-manifest",type=Path)
     cli.add_argument("--prefix",type=Path)
     cli.add_argument("--swap-only",action="store_true")
+    cli.add_argument("--feedback-ablation",action="store_true")
     run(cli.parse_args())
